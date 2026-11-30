@@ -201,6 +201,21 @@
    "modelo": "claude-opus-5-5",
    "gerado_em": "2026-11-10T12:21:27+00:00"
   },
+  "PEC 1/2025": {
+   "titulo": "Correção anual do fundo que financia a segurança pública do Distrito Federal",
+   "o_que_muda": "Os recursos que a União repassa ao Fundo Constitucional do Distrito Federal (FCDF) passam a ser corrigidos todo ano pela variação da receita corrente líquida (RCL) da União. A RCL é a receita da União após descontos previstos em lei. A variação considera a RCL dos doze meses encerrados em junho do ano anterior ao repasse. O texto muda o art. 21, inciso XIV, da Constituição, e vale desde a publicação.",
+   "quem_e_afetado": "O Governo do Distrito Federal e as polícias civil, penal e militar e o corpo de bombeiros do DF, financiados pelo fundo, além da União, que faz os repasses.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 3669,
+    "saida": 278
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "536c8a450994e755",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-11-30T22:12:00+00:00"
+  },
   "PEC 137/2019": {
    "titulo": "Define a educação como vetor do progresso do País na Constituição",
    "o_que_muda": "Muda o artigo 205 da Constituição para dizer que a educação é \"vetor do progresso do País\". O texto mantém que a educação é direito de todos e dever do Estado e da família. Ela será promovida e incentivada com a colaboração da sociedade, visando ao pleno desenvolvimento da pessoa, ao preparo para a cidadania e à qualificação para o trabalho. A emenda entra em vigor na data de sua publicação.",
@@ -792,6 +807,21 @@
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-11-11T17:02:24+00:00"
   },
+  "PL 2896/2022": {
+   "titulo": "Limite de gastos com publicidade e patrocínio de estatais em ano de eleição",
+   "o_que_muda": "Muda o art. 93 da Lei das Estatais: o limite de gastos com publicidade e patrocínio passa a ser de até 2% da receita operacional bruta do ano anterior. Em ano de eleição, a publicidade institucional no primeiro semestre não pode passar de 6 vezes a média mensal dos 3 últimos anos antes da eleição, corrigida pelo IPCA. Publicidade de produtos e serviços com concorrência no mercado e patrocínios continuam permitidos, dentro do limite de 2%. Os limites passam a ser apurados pelo regime de competência.",
+   "quem_e_afetado": "Empresas públicas, sociedades de economia mista e suas subsidiárias, da União, dos Estados, do Distrito Federal e dos Municípios, além de seus conselhos de administração e diretorias.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 5978,
+    "saida": 330
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "c1105a480ce2034c",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-11-30T22:12:05+00:00"
+  },
   "PL 294/2015": {
    "titulo": "Inclui ministros de religiões de matriz africana como segurados da Previdência",
    "o_que_muda": "O projeto inclui expressamente o ministro de confissão religiosa de matriz africana entre os segurados individuais da Previdência Social. Para isso, altera a Lei 8.212/1991 (art. 12, inciso V, alínea c) e a Lei 8.213/1991 (art. 11, inciso V, alínea c). Os textos passam a citar \"o ministro de confissão religiosa, inclusive o de matriz africana\". A lei entraria em vigor na data de sua publicação.",
@@ -839,6 +869,21 @@
    "fonte_hash": "fe4fd43bc827ba46",
    "modelo": "claude-opus-5-5",
    "gerado_em": "2026-11-10T12:17:45+00:00"
+  },
+  "PL 3446/2019": {
+   "titulo": "Equoterapia no SUS mediante prescrição médica",
+   "o_que_muda": "O projeto determina que o SUS forneça equoterapia (terapia com uso de cavalos) quando houver prescrição médica de acordo com os Protocolos Clínicos e Diretrizes Terapêuticas do Ministério da Saúde. Para isso, acrescenta o artigo 3º-A à Lei nº 13.830/2019. A lei passaria a valer 180 dias após a publicação.",
+   "quem_e_afetado": "Usuários do SUS com prescrição médica para equoterapia, e o Sistema Único de Saúde, que passaria a ter de oferecer esse tratamento.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 2721,
+    "saida": 240
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "bf7267f2998a4e07",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-11-30T22:12:08+00:00"
   },
   "PL 3507/2026": {
    "titulo": "Artesanato tradicional do Maranhão reconhecido como cultura nacional",
@@ -1544,6 +1589,21 @@
    "fonte_hash": "a971d429892d45ce",
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-11-19T18:06:35+00:00"
+  },
+  "PLP 80/2026": {
+   "titulo": "Prorroga até 2032 a isenção do adicional de frete naval no Norte e Nordeste",
+   "o_que_muda": "Prorroga até 8 de janeiro de 2032 a não cobrança do Adicional ao Frete para Renovação da Marinha Mercante (AFRMM) em transportes com origem ou destino em porto do Norte ou Nordeste. Vale para navegação de cabotagem (entre portos do país), fluvial e em lagos. Altera o art. 24 da Lei 14.301/2022 e entra em vigor na data da publicação.",
+   "quem_e_afetado": "Empresas que transportam cargas por navio ou barco com origem ou destino em portos do Norte e Nordeste, e quem contrata esses fretes. Também afeta o Fundo da Marinha Mercante, financiado por esse adicional.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 4448,
+    "saida": 292
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "4b263b959765d5b8",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-11-30T22:12:13+00:00"
   },
   "PRC 113/2023": {
    "titulo": "Túnel entre os anexos II e IV da Câmara passa a se chamar José Richa",
