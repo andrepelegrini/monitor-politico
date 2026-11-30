@@ -1,7 +1,17 @@
 {
- "coletado_em": "2026-11-19T03:06:57+00:00",
+ "coletado_em": "2026-11-30T21:05:36+00:00",
  "inicio": "2023-02-01",
  "normas": [
+  {
+   "id": "2438787",
+   "sigla": "PL 2234/2024",
+   "norma": "Lei Ordinária 15555/2026",
+   "data": "2026-11-26",
+   "principal": [
+    "74856"
+   ],
+   "coautoria": []
+  },
   {
    "id": "2648807",
    "sigla": "PL 5649/2026",
@@ -681,6 +691,7 @@
    ],
    "coautoria": [
     "221328",
+    "204571",
     "220542",
     "178881",
     "204356",
@@ -1664,6 +1675,7 @@
     "204444"
    ],
    "coautoria": [
+    "204571",
     "204367",
     "204404"
    ]
@@ -4378,337 +4390,345 @@
   "204379": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 848,
-   "presencas": 343,
-   "dias": 405,
+   "votos": 858,
+   "presencas": 345,
+   "dias": 409,
    "relatorias": 13
   },
   "220714": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 1043,
-   "presencas": 387,
-   "dias": 404,
+   "votos": 1055,
+   "presencas": 391,
+   "dias": 408,
    "relatorias": 6
   },
   "221328": {
    "principal": 0,
    "coautoria": 2,
-   "votos": 949,
-   "presencas": 378,
-   "dias": 390,
+   "votos": 961,
+   "presencas": 382,
+   "dias": 394,
    "relatorias": 8
   },
   "204560": {
    "principal": 0,
    "coautoria": 1,
-   "votos": 662,
-   "presencas": 310,
-   "dias": 405,
+   "votos": 671,
+   "presencas": 312,
+   "dias": 409,
    "relatorias": 1
   },
   "204528": {
    "principal": 0,
    "coautoria": 4,
-   "votos": 1041,
-   "presencas": 393,
-   "dias": 405,
-   "relatorias": 87
+   "votos": 1053,
+   "presencas": 397,
+   "dias": 409,
+   "relatorias": 89
   },
   "121948": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 1009,
-   "presencas": 393,
-   "dias": 405,
+   "votos": 1021,
+   "presencas": 397,
+   "dias": 409,
    "relatorias": 1
   },
   "74646": {
    "principal": 1,
    "coautoria": 0,
-   "votos": 587,
-   "presencas": 343,
-   "dias": 405,
+   "votos": 591,
+   "presencas": 346,
+   "dias": 409,
    "relatorias": 2
   },
   "160508": {
    "principal": 0,
    "coautoria": 2,
-   "votos": 61,
-   "presencas": 70,
-   "dias": 77,
-   "relatorias": 3
+   "votos": 71,
+   "presencas": 74,
+   "dias": 81,
+   "relatorias": 4
   },
   "136811": {
    "principal": 3,
    "coautoria": 1,
-   "votos": 845,
-   "presencas": 378,
-   "dias": 405,
-   "relatorias": 28
+   "votos": 852,
+   "presencas": 382,
+   "dias": 409,
+   "relatorias": 23
   },
   "178835": {
    "principal": 2,
    "coautoria": 3,
-   "votos": 966,
-   "presencas": 396,
-   "dias": 405,
+   "votos": 974,
+   "presencas": 399,
+   "dias": 409,
    "relatorias": 51
   },
   "160527": {
    "principal": 1,
    "coautoria": 1,
-   "votos": 636,
-   "presencas": 349,
-   "dias": 405,
+   "votos": 646,
+   "presencas": 352,
+   "dias": 409,
    "relatorias": 47
   },
   "204495": {
    "principal": 2,
    "coautoria": 4,
-   "votos": 955,
-   "presencas": 379,
-   "dias": 405,
+   "votos": 967,
+   "presencas": 383,
+   "dias": 409,
    "relatorias": 52
   },
   "204549": {
    "principal": 0,
    "coautoria": 1,
-   "votos": 799,
-   "presencas": 348,
-   "dias": 405,
+   "votos": 810,
+   "presencas": 352,
+   "dias": 409,
    "relatorias": 17
   },
   "73579": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 1053,
-   "presencas": 391,
-   "dias": 404,
-   "relatorias": 34
+   "votos": 1065,
+   "presencas": 395,
+   "dias": 408,
+   "relatorias": 35
   },
   "220538": {
    "principal": 1,
    "coautoria": 0,
-   "votos": 933,
-   "presencas": 371,
-   "dias": 404,
+   "votos": 945,
+   "presencas": 375,
+   "dias": 408,
    "relatorias": 28
   },
   "160559": {
    "principal": 4,
    "coautoria": 1,
-   "votos": 946,
-   "presencas": 369,
-   "dias": 405,
-   "relatorias": 42
+   "votos": 958,
+   "presencas": 373,
+   "dias": 409,
+   "relatorias": 43
   },
   "204501": {
    "principal": 0,
    "coautoria": 4,
-   "votos": 989,
-   "presencas": 396,
-   "dias": 405,
+   "votos": 999,
+   "presencas": 400,
+   "dias": 409,
    "relatorias": 82
   },
   "178972": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 478,
-   "presencas": 392,
-   "dias": 405,
+   "votos": 487,
+   "presencas": 396,
+   "dias": 409,
    "relatorias": 78
+  },
+  "204571": {
+   "principal": 0,
+   "coautoria": 2,
+   "votos": 673,
+   "presencas": 338,
+   "dias": 350,
+   "relatorias": 2
   },
   "220542": {
    "principal": 0,
    "coautoria": 3,
-   "votos": 842,
-   "presencas": 340,
-   "dias": 404,
+   "votos": 854,
+   "presencas": 344,
+   "dias": 408,
    "relatorias": 13
   },
   "160545": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 474,
-   "presencas": 261,
-   "dias": 281,
+   "votos": 486,
+   "presencas": 265,
+   "dias": 285,
    "relatorias": 3
   },
   "220554": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 883,
-   "presencas": 381,
-   "dias": 404,
-   "relatorias": 42
+   "votos": 894,
+   "presencas": 385,
+   "dias": 408,
+   "relatorias": 43
   },
   "221148": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 1073,
-   "presencas": 402,
-   "dias": 403,
-   "relatorias": 48
+   "votos": 1085,
+   "presencas": 406,
+   "dias": 407,
+   "relatorias": 47
   },
   "220576": {
    "principal": 1,
    "coautoria": 2,
-   "votos": 968,
-   "presencas": 404,
-   "dias": 404,
+   "votos": 979,
+   "presencas": 408,
+   "dias": 408,
    "relatorias": 81
   },
   "74057": {
    "principal": 2,
    "coautoria": 5,
-   "votos": 1073,
-   "presencas": 396,
-   "dias": 405,
+   "votos": 1085,
+   "presencas": 400,
+   "dias": 409,
    "relatorias": 82
   },
   "178927": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 596,
-   "presencas": 351,
-   "dias": 405,
-   "relatorias": 13
+   "votos": 604,
+   "presencas": 355,
+   "dias": 409,
+   "relatorias": 14
   },
   "204353": {
    "principal": 1,
    "coautoria": 1,
-   "votos": 119,
-   "presencas": 85,
-   "dias": 90,
+   "votos": 131,
+   "presencas": 89,
+   "dias": 94,
    "relatorias": 5
   },
   "178937": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 440,
-   "presencas": 310,
-   "dias": 405,
+   "votos": 448,
+   "presencas": 313,
+   "dias": 409,
    "relatorias": 1
   },
   "178881": {
    "principal": 0,
    "coautoria": 1,
-   "votos": 868,
-   "presencas": 362,
-   "dias": 375,
+   "votos": 879,
+   "presencas": 366,
+   "dias": 379,
    "relatorias": 41
   },
   "220707": {
    "principal": 0,
    "coautoria": 1,
-   "votos": 694,
-   "presencas": 294,
-   "dias": 371,
-   "relatorias": 40
+   "votos": 703,
+   "presencas": 298,
+   "dias": 375,
+   "relatorias": 43
   },
   "204356": {
    "principal": 0,
    "coautoria": 2,
-   "votos": 1069,
-   "presencas": 404,
-   "dias": 405,
+   "votos": 1081,
+   "presencas": 408,
+   "dias": 409,
    "relatorias": 12
   },
   "220715": {
    "principal": 0,
    "coautoria": 2,
-   "votos": 767,
-   "presencas": 358,
-   "dias": 404,
-   "relatorias": 62
+   "votos": 778,
+   "presencas": 362,
+   "dias": 408,
+   "relatorias": 65
   },
   "107970": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 943,
-   "presencas": 367,
-   "dias": 404,
+   "votos": 955,
+   "presencas": 371,
+   "dias": 408,
    "relatorias": 18
   },
   "220556": {
    "principal": 0,
    "coautoria": 3,
-   "votos": 983,
-   "presencas": 391,
-   "dias": 404,
-   "relatorias": 177
+   "votos": 993,
+   "presencas": 395,
+   "dias": 408,
+   "relatorias": 173
   },
   "220632": {
    "principal": 1,
    "coautoria": 1,
-   "votos": 992,
-   "presencas": 388,
-   "dias": 404,
-   "relatorias": 74
+   "votos": 1003,
+   "presencas": 392,
+   "dias": 408,
+   "relatorias": 76
   },
   "178831": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 309,
-   "presencas": 137,
-   "dias": 139,
+   "votos": 321,
+   "presencas": 141,
+   "dias": 143,
    "relatorias": 1
   },
   "220657": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 830,
-   "presencas": 358,
-   "dias": 374,
-   "relatorias": 10
+   "votos": 842,
+   "presencas": 362,
+   "dias": 378,
+   "relatorias": 9
   },
   "204423": {
    "principal": 1,
    "coautoria": 3,
-   "votos": 691,
-   "presencas": 339,
-   "dias": 405,
+   "votos": 703,
+   "presencas": 343,
+   "dias": 409,
    "relatorias": 0
   },
   "133439": {
    "principal": 2,
    "coautoria": 6,
-   "votos": 958,
-   "presencas": 403,
-   "dias": 405,
-   "relatorias": 53
+   "votos": 970,
+   "presencas": 407,
+   "dias": 409,
+   "relatorias": 54
   },
   "178882": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 97,
-   "presencas": 109,
-   "dias": 139,
+   "votos": 104,
+   "presencas": 113,
+   "dias": 143,
    "relatorias": 2
   },
   "204515": {
    "principal": 0,
    "coautoria": 1,
-   "votos": 885,
-   "presencas": 344,
-   "dias": 375,
+   "votos": 897,
+   "presencas": 348,
+   "dias": 379,
    "relatorias": 2
   },
   "220676": {
    "principal": 0,
    "coautoria": 1,
-   "votos": 823,
-   "presencas": 329,
-   "dias": 404,
-   "relatorias": 46
+   "votos": 835,
+   "presencas": 333,
+   "dias": 408,
+   "relatorias": 49
   },
   "123756": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 853,
-   "presencas": 356,
-   "dias": 404,
+   "votos": 864,
+   "presencas": 360,
+   "dias": 408,
    "relatorias": 17
   },
   "220544": {
@@ -4716,55 +4736,55 @@
    "coautoria": 1,
    "votos": 1059,
    "presencas": 382,
-   "dias": 404,
+   "dias": 408,
    "relatorias": 10
   },
   "160553": {
    "principal": 2,
    "coautoria": 2,
-   "votos": 399,
-   "presencas": 405,
-   "dias": 405,
+   "votos": 408,
+   "presencas": 409,
+   "dias": 409,
    "relatorias": 10
   },
   "220638": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 1049,
-   "presencas": 399,
-   "dias": 404,
+   "votos": 1061,
+   "presencas": 403,
+   "dias": 408,
    "relatorias": 8
   },
   "220675": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 955,
-   "presencas": 362,
-   "dias": 404,
+   "votos": 967,
+   "presencas": 366,
+   "dias": 408,
    "relatorias": 0
   },
   "220549": {
    "principal": 0,
    "coautoria": 1,
-   "votos": 967,
-   "presencas": 391,
-   "dias": 404,
-   "relatorias": 25
+   "votos": 979,
+   "presencas": 395,
+   "dias": 408,
+   "relatorias": 27
   },
   "73433": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 994,
-   "presencas": 391,
-   "dias": 405,
+   "votos": 1005,
+   "presencas": 395,
+   "dias": 409,
    "relatorias": 8
   },
   "141391": {
    "principal": 2,
    "coautoria": 0,
-   "votos": 767,
-   "presencas": 385,
-   "dias": 405,
+   "votos": 778,
+   "presencas": 389,
+   "dias": 409,
    "relatorias": 45
   },
   "160541": {
@@ -4772,215 +4792,215 @@
    "coautoria": 1,
    "votos": 418,
    "presencas": 221,
-   "dias": 405,
+   "dias": 409,
    "relatorias": 2
   },
   "160600": {
    "principal": 1,
    "coautoria": 0,
-   "votos": 664,
-   "presencas": 342,
-   "dias": 405,
+   "votos": 675,
+   "presencas": 346,
+   "dias": 409,
    "relatorias": 97
   },
   "74090": {
    "principal": 0,
    "coautoria": 1,
-   "votos": 772,
-   "presencas": 364,
-   "dias": 405,
+   "votos": 784,
+   "presencas": 368,
+   "dias": 409,
    "relatorias": 10
   },
   "123086": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 939,
-   "presencas": 389,
-   "dias": 404,
+   "votos": 949,
+   "presencas": 393,
+   "dias": 408,
    "relatorias": 49
   },
   "160665": {
    "principal": 1,
    "coautoria": 2,
-   "votos": 998,
-   "presencas": 386,
-   "dias": 405,
-   "relatorias": 24
+   "votos": 1009,
+   "presencas": 389,
+   "dias": 409,
+   "relatorias": 23
   },
   "160512": {
    "principal": 1,
    "coautoria": 2,
-   "votos": 835,
-   "presencas": 377,
-   "dias": 405,
-   "relatorias": 159
+   "votos": 847,
+   "presencas": 380,
+   "dias": 409,
+   "relatorias": 165
   },
   "69871": {
    "principal": 0,
    "coautoria": 4,
-   "votos": 1013,
-   "presencas": 387,
-   "dias": 405,
-   "relatorias": 59
+   "votos": 1025,
+   "presencas": 391,
+   "dias": 409,
+   "relatorias": 58
   },
   "178975": {
    "principal": 3,
    "coautoria": 1,
-   "votos": 651,
-   "presencas": 357,
-   "dias": 405,
+   "votos": 657,
+   "presencas": 361,
+   "dias": 409,
    "relatorias": 10
   },
   "220605": {
    "principal": 0,
    "coautoria": 2,
-   "votos": 1030,
-   "presencas": 389,
-   "dias": 404,
+   "votos": 1042,
+   "presencas": 393,
+   "dias": 408,
    "relatorias": 14
   },
   "220612": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 1115,
-   "presencas": 403,
-   "dias": 404,
-   "relatorias": 31
+   "votos": 1127,
+   "presencas": 407,
+   "dias": 408,
+   "relatorias": 29
   },
   "73701": {
    "principal": 5,
    "coautoria": 7,
-   "votos": 916,
-   "presencas": 361,
-   "dias": 405,
+   "votos": 928,
+   "presencas": 365,
+   "dias": 409,
    "relatorias": 59
   },
   "109429": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 1055,
-   "presencas": 404,
-   "dias": 405,
+   "votos": 1067,
+   "presencas": 408,
+   "dias": 409,
    "relatorias": 33
   },
   "204358": {
    "principal": 1,
    "coautoria": 0,
-   "votos": 824,
-   "presencas": 380,
-   "dias": 405,
-   "relatorias": 5
+   "votos": 836,
+   "presencas": 384,
+   "dias": 409,
+   "relatorias": 6
   },
   "220698": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 155,
-   "presencas": 125,
-   "dias": 129,
-   "relatorias": 26
+   "votos": 167,
+   "presencas": 129,
+   "dias": 133,
+   "relatorias": 25
   },
   "220683": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 1060,
-   "presencas": 379,
-   "dias": 404,
-   "relatorias": 23
+   "votos": 1072,
+   "presencas": 383,
+   "dias": 408,
+   "relatorias": 27
   },
   "204374": {
    "principal": 1,
    "coautoria": 3,
-   "votos": 977,
-   "presencas": 393,
-   "dias": 405,
-   "relatorias": 172
+   "votos": 989,
+   "presencas": 397,
+   "dias": 409,
+   "relatorias": 173
   },
   "204388": {
    "principal": 3,
    "coautoria": 2,
-   "votos": 1061,
-   "presencas": 400,
-   "dias": 405,
+   "votos": 1072,
+   "presencas": 404,
+   "dias": 409,
    "relatorias": 10
   },
   "160538": {
    "principal": 0,
    "coautoria": 4,
-   "votos": 1035,
-   "presencas": 401,
-   "dias": 405,
+   "votos": 1047,
+   "presencas": 405,
+   "dias": 409,
    "relatorias": 28
   },
   "210989": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 881,
-   "presencas": 348,
-   "dias": 404,
+   "votos": 893,
+   "presencas": 352,
+   "dias": 408,
    "relatorias": 28
   },
   "220635": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 1039,
-   "presencas": 392,
-   "dias": 404,
-   "relatorias": 58
+   "votos": 1050,
+   "presencas": 396,
+   "dias": 408,
+   "relatorias": 57
   },
   "220574": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 1042,
-   "presencas": 404,
-   "dias": 404,
-   "relatorias": 58
+   "votos": 1054,
+   "presencas": 408,
+   "dias": 408,
+   "relatorias": 77
   },
   "220548": {
    "principal": 0,
    "coautoria": 2,
-   "votos": 956,
-   "presencas": 386,
-   "dias": 404,
+   "votos": 968,
+   "presencas": 390,
+   "dias": 408,
    "relatorias": 46
   },
   "204572": {
    "principal": 9,
    "coautoria": 3,
-   "votos": 879,
-   "presencas": 385,
-   "dias": 405,
+   "votos": 889,
+   "presencas": 389,
+   "dias": 409,
    "relatorias": 121
   },
   "220690": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 1037,
-   "presencas": 394,
-   "dias": 404,
+   "votos": 1049,
+   "presencas": 398,
+   "dias": 408,
    "relatorias": 104
   },
   "178829": {
    "principal": 0,
    "coautoria": 2,
-   "votos": 1009,
-   "presencas": 398,
-   "dias": 405,
+   "votos": 1021,
+   "presencas": 402,
+   "dias": 409,
    "relatorias": 46
   },
   "213762": {
    "principal": 0,
    "coautoria": 1,
-   "votos": 506,
-   "presencas": 199,
-   "dias": 203,
+   "votos": 517,
+   "presencas": 203,
+   "dias": 207,
    "relatorias": 33
   },
   "204361": {
    "principal": 1,
    "coautoria": 0,
-   "votos": 404,
-   "presencas": 246,
-   "dias": 275,
+   "votos": 415,
+   "presencas": 250,
+   "dias": 279,
    "relatorias": 2
   },
   "178962": {
@@ -4988,1319 +5008,1311 @@
    "coautoria": 2,
    "votos": 277,
    "presencas": 167,
-   "dias": 188,
+   "dias": 192,
    "relatorias": 12
   },
   "178993": {
    "principal": 3,
    "coautoria": 0,
-   "votos": 991,
-   "presencas": 386,
-   "dias": 405,
+   "votos": 1003,
+   "presencas": 390,
+   "dias": 409,
    "relatorias": 25
   },
   "204460": {
    "principal": 1,
    "coautoria": 1,
-   "votos": 922,
-   "presencas": 356,
-   "dias": 372,
+   "votos": 934,
+   "presencas": 360,
+   "dias": 376,
    "relatorias": 23
   },
   "74262": {
    "principal": 2,
    "coautoria": 0,
-   "votos": 944,
-   "presencas": 372,
-   "dias": 405,
+   "votos": 955,
+   "presencas": 376,
+   "dias": 409,
    "relatorias": 24
   },
   "204426": {
    "principal": 1,
    "coautoria": 3,
-   "votos": 1047,
-   "presencas": 405,
-   "dias": 405,
+   "votos": 1059,
+   "presencas": 409,
+   "dias": 409,
    "relatorias": 17
   },
   "141398": {
    "principal": 2,
    "coautoria": 2,
-   "votos": 983,
-   "presencas": 397,
-   "dias": 405,
-   "relatorias": 8
+   "votos": 995,
+   "presencas": 401,
+   "dias": 409,
+   "relatorias": 9
   },
   "220704": {
    "principal": 0,
    "coautoria": 1,
-   "votos": 731,
-   "presencas": 336,
-   "dias": 404,
-   "relatorias": 38
+   "votos": 741,
+   "presencas": 340,
+   "dias": 408,
+   "relatorias": 41
   },
   "204369": {
    "principal": 0,
    "coautoria": 1,
-   "votos": 897,
-   "presencas": 351,
-   "dias": 405,
+   "votos": 909,
+   "presencas": 355,
+   "dias": 409,
    "relatorias": 150
   },
   "220699": {
    "principal": 1,
    "coautoria": 0,
-   "votos": 903,
-   "presencas": 371,
-   "dias": 404,
+   "votos": 914,
+   "presencas": 375,
+   "dias": 408,
    "relatorias": 28
   },
   "206018": {
    "principal": 2,
    "coautoria": 2,
-   "votos": 844,
-   "presencas": 345,
-   "dias": 404,
-   "relatorias": 75
+   "votos": 855,
+   "presencas": 349,
+   "dias": 408,
+   "relatorias": 74
   },
   "178876": {
    "principal": 1,
    "coautoria": 0,
-   "votos": 757,
-   "presencas": 335,
-   "dias": 359,
+   "votos": 767,
+   "presencas": 339,
+   "dias": 363,
    "relatorias": 15
   },
   "204488": {
    "principal": 0,
    "coautoria": 3,
-   "votos": 726,
-   "presencas": 347,
-   "dias": 368,
+   "votos": 738,
+   "presencas": 351,
+   "dias": 372,
    "relatorias": 35
   },
   "73441": {
    "principal": 2,
    "coautoria": 0,
-   "votos": 848,
-   "presencas": 400,
-   "dias": 405,
-   "relatorias": 62
+   "votos": 859,
+   "presencas": 404,
+   "dias": 409,
+   "relatorias": 63
   },
   "204496": {
    "principal": 1,
    "coautoria": 1,
-   "votos": 177,
-   "presencas": 134,
-   "dias": 146,
+   "votos": 189,
+   "presencas": 138,
+   "dias": 150,
    "relatorias": 1
   },
   "204504": {
    "principal": 1,
    "coautoria": 0,
-   "votos": 925,
-   "presencas": 377,
-   "dias": 405,
-   "relatorias": 60
+   "votos": 932,
+   "presencas": 381,
+   "dias": 409,
+   "relatorias": 56
   },
   "205476": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 912,
-   "presencas": 367,
-   "dias": 374,
+   "votos": 924,
+   "presencas": 371,
+   "dias": 378,
    "relatorias": 10
   },
   "74171": {
    "principal": 1,
    "coautoria": 1,
-   "votos": 1097,
-   "presencas": 403,
-   "dias": 404,
+   "votos": 1109,
+   "presencas": 407,
+   "dias": 408,
    "relatorias": 44
   },
   "204462": {
    "principal": 0,
    "coautoria": 1,
-   "votos": 899,
-   "presencas": 362,
-   "dias": 405,
-   "relatorias": 195
+   "votos": 911,
+   "presencas": 366,
+   "dias": 409,
+   "relatorias": 196
   },
   "220665": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 912,
-   "presencas": 366,
-   "dias": 379,
-   "relatorias": 50
+   "votos": 924,
+   "presencas": 370,
+   "dias": 383,
+   "relatorias": 51
   },
   "74537": {
    "principal": 0,
    "coautoria": 1,
-   "votos": 918,
-   "presencas": 385,
-   "dias": 405,
+   "votos": 930,
+   "presencas": 389,
+   "dias": 409,
    "relatorias": 11
   },
   "141408": {
    "principal": 0,
    "coautoria": 1,
-   "votos": 981,
-   "presencas": 377,
-   "dias": 405,
-   "relatorias": 48
+   "votos": 993,
+   "presencas": 381,
+   "dias": 409,
+   "relatorias": 49
   },
   "88256": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 924,
-   "presencas": 386,
-   "dias": 404,
-   "relatorias": 69
+   "votos": 936,
+   "presencas": 390,
+   "dias": 408,
+   "relatorias": 83
   },
   "98148": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 936,
-   "presencas": 402,
-   "dias": 404,
+   "votos": 947,
+   "presencas": 406,
+   "dias": 408,
    "relatorias": 67
   },
   "220594": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 975,
-   "presencas": 394,
-   "dias": 404,
+   "votos": 985,
+   "presencas": 398,
+   "dias": 408,
    "relatorias": 38
   },
   "204378": {
    "principal": 0,
    "coautoria": 2,
-   "votos": 978,
-   "presencas": 391,
-   "dias": 405,
-   "relatorias": 49
+   "votos": 990,
+   "presencas": 395,
+   "dias": 409,
+   "relatorias": 50
   },
   "220595": {
    "principal": 1,
    "coautoria": 1,
-   "votos": 928,
-   "presencas": 362,
-   "dias": 404,
+   "votos": 940,
+   "presencas": 366,
+   "dias": 408,
    "relatorias": 47
   },
   "220666": {
    "principal": 0,
    "coautoria": 2,
-   "votos": 1061,
-   "presencas": 388,
-   "dias": 404,
-   "relatorias": 76
+   "votos": 1062,
+   "presencas": 389,
+   "dias": 408,
+   "relatorias": 77
   },
   "220590": {
    "principal": 0,
    "coautoria": 1,
-   "votos": 994,
-   "presencas": 391,
-   "dias": 404,
+   "votos": 1006,
+   "presencas": 395,
+   "dias": 408,
    "relatorias": 32
   },
   "178963": {
    "principal": 2,
    "coautoria": 2,
-   "votos": 814,
-   "presencas": 345,
-   "dias": 364,
-   "relatorias": 63
+   "votos": 824,
+   "presencas": 349,
+   "dias": 368,
+   "relatorias": 65
   },
   "220608": {
    "principal": 0,
    "coautoria": 1,
-   "votos": 1004,
-   "presencas": 395,
-   "dias": 404,
+   "votos": 1016,
+   "presencas": 399,
+   "dias": 408,
    "relatorias": 27
   },
   "204355": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 1015,
-   "presencas": 396,
-   "dias": 405,
+   "votos": 1026,
+   "presencas": 400,
+   "dias": 409,
    "relatorias": 20
   },
   "141411": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 999,
-   "presencas": 382,
-   "dias": 405,
+   "votos": 1011,
+   "presencas": 386,
+   "dias": 409,
    "relatorias": 15
   },
   "220555": {
    "principal": 0,
    "coautoria": 1,
-   "votos": 883,
-   "presencas": 357,
-   "dias": 404,
-   "relatorias": 57
+   "votos": 894,
+   "presencas": 361,
+   "dias": 408,
+   "relatorias": 56
   },
   "220692": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 855,
-   "presencas": 364,
-   "dias": 404,
-   "relatorias": 5
+   "votos": 867,
+   "presencas": 368,
+   "dias": 408,
+   "relatorias": 2
   },
   "74467": {
    "principal": 1,
    "coautoria": 3,
-   "votos": 845,
-   "presencas": 367,
-   "dias": 405,
+   "votos": 856,
+   "presencas": 371,
+   "dias": 409,
    "relatorias": 8
   },
   "220629": {
    "principal": 1,
    "coautoria": 1,
-   "votos": 745,
-   "presencas": 372,
-   "dias": 404,
-   "relatorias": 33
+   "votos": 757,
+   "presencas": 376,
+   "dias": 408,
+   "relatorias": 34
   },
   "220603": {
    "principal": 1,
    "coautoria": 0,
-   "votos": 893,
-   "presencas": 351,
-   "dias": 404,
+   "votos": 905,
+   "presencas": 355,
+   "dias": 408,
    "relatorias": 14
   },
   "220571": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 1093,
-   "presencas": 404,
-   "dias": 404,
-   "relatorias": 35
+   "votos": 1105,
+   "presencas": 408,
+   "dias": 408,
+   "relatorias": 38
   },
   "74060": {
    "principal": 1,
    "coautoria": 1,
-   "votos": 970,
-   "presencas": 390,
-   "dias": 405,
-   "relatorias": 88
+   "votos": 982,
+   "presencas": 394,
+   "dias": 409,
+   "relatorias": 94
   },
   "220582": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 802,
-   "presencas": 341,
-   "dias": 404,
+   "votos": 813,
+   "presencas": 345,
+   "dias": 408,
    "relatorias": 13
   },
   "204367": {
    "principal": 0,
    "coautoria": 2,
-   "votos": 936,
-   "presencas": 380,
-   "dias": 405,
+   "votos": 947,
+   "presencas": 384,
+   "dias": 409,
    "relatorias": 33
   },
   "204409": {
    "principal": 1,
    "coautoria": 1,
-   "votos": 944,
-   "presencas": 396,
-   "dias": 405,
+   "votos": 955,
+   "presencas": 400,
+   "dias": 409,
    "relatorias": 3
   },
   "204459": {
    "principal": 0,
    "coautoria": 1,
-   "votos": 847,
-   "presencas": 311,
-   "dias": 350,
-   "relatorias": 30
+   "votos": 859,
+   "presencas": 315,
+   "dias": 354,
+   "relatorias": 31
   },
   "220557": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 960,
-   "presencas": 381,
-   "dias": 404,
-   "relatorias": 30
+   "votos": 972,
+   "presencas": 385,
+   "dias": 408,
+   "relatorias": 31
   },
   "62881": {
    "principal": 1,
    "coautoria": 0,
-   "votos": 787,
-   "presencas": 362,
-   "dias": 405,
-   "relatorias": 57
+   "votos": 797,
+   "presencas": 366,
+   "dias": 409,
+   "relatorias": 58
   },
   "160552": {
    "principal": 1,
    "coautoria": 0,
-   "votos": 452,
-   "presencas": 217,
-   "dias": 246,
-   "relatorias": 17
+   "votos": 463,
+   "presencas": 220,
+   "dias": 250,
+   "relatorias": 16
   },
   "204511": {
    "principal": 0,
    "coautoria": 1,
-   "votos": 630,
-   "presencas": 361,
-   "dias": 405,
+   "votos": 639,
+   "presencas": 365,
+   "dias": 409,
    "relatorias": 34
   },
   "220539": {
    "principal": 1,
    "coautoria": 2,
-   "votos": 1050,
-   "presencas": 381,
-   "dias": 404,
+   "votos": 1062,
+   "presencas": 385,
+   "dias": 408,
    "relatorias": 85
   },
   "220565": {
    "principal": 0,
    "coautoria": 1,
-   "votos": 815,
-   "presencas": 375,
-   "dias": 404,
-   "relatorias": 34
+   "votos": 817,
+   "presencas": 379,
+   "dias": 408,
+   "relatorias": 29
   },
   "220625": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 874,
-   "presencas": 346,
-   "dias": 404,
-   "relatorias": 63
+   "votos": 886,
+   "presencas": 350,
+   "dias": 408,
+   "relatorias": 61
   },
   "220561": {
    "principal": 1,
    "coautoria": 1,
-   "votos": 969,
-   "presencas": 371,
-   "dias": 404,
+   "votos": 981,
+   "presencas": 375,
+   "dias": 408,
    "relatorias": 49
   },
   "220642": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 642,
-   "presencas": 239,
-   "dias": 247,
+   "votos": 654,
+   "presencas": 243,
+   "dias": 251,
    "relatorias": 6
   },
   "220673": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 966,
-   "presencas": 401,
-   "dias": 404,
+   "votos": 972,
+   "presencas": 405,
+   "dias": 408,
    "relatorias": 13
   },
   "220649": {
    "principal": 0,
    "coautoria": 1,
-   "votos": 782,
-   "presencas": 354,
-   "dias": 404,
+   "votos": 790,
+   "presencas": 358,
+   "dias": 408,
    "relatorias": 41
   },
   "178908": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 745,
-   "presencas": 371,
-   "dias": 405,
+   "votos": 752,
+   "presencas": 375,
+   "dias": 409,
    "relatorias": 39
   },
   "220583": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 1044,
-   "presencas": 403,
-   "dias": 404,
-   "relatorias": 39
+   "votos": 1052,
+   "presencas": 407,
+   "dias": 408,
+   "relatorias": 38
   },
   "204512": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 1003,
-   "presencas": 375,
-   "dias": 405,
+   "votos": 1015,
+   "presencas": 379,
+   "dias": 409,
    "relatorias": 53
   },
   "220701": {
    "principal": 0,
    "coautoria": 1,
-   "votos": 1073,
-   "presencas": 389,
-   "dias": 404,
+   "votos": 1085,
+   "presencas": 393,
+   "dias": 408,
    "relatorias": 67
   },
   "220652": {
    "principal": 0,
    "coautoria": 1,
-   "votos": 1114,
-   "presencas": 398,
-   "dias": 404,
+   "votos": 1126,
+   "presencas": 402,
+   "dias": 408,
    "relatorias": 10
   },
   "220654": {
    "principal": 0,
    "coautoria": 1,
-   "votos": 1098,
-   "presencas": 398,
-   "dias": 404,
-   "relatorias": 209
+   "votos": 1109,
+   "presencas": 402,
+   "dias": 408,
+   "relatorias": 208
   },
   "220553": {
    "principal": 0,
    "coautoria": 2,
-   "votos": 1010,
-   "presencas": 397,
-   "dias": 404,
-   "relatorias": 84
+   "votos": 1022,
+   "presencas": 401,
+   "dias": 408,
+   "relatorias": 81
   },
   "220689": {
    "principal": 1,
    "coautoria": 0,
-   "votos": 559,
-   "presencas": 259,
-   "dias": 324,
+   "votos": 571,
+   "presencas": 263,
+   "dias": 328,
    "relatorias": 11
   },
   "160588": {
    "principal": 3,
    "coautoria": 0,
-   "votos": 663,
-   "presencas": 357,
-   "dias": 405,
-   "relatorias": 39
+   "votos": 672,
+   "presencas": 361,
+   "dias": 409,
+   "relatorias": 58
   },
   "220691": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 983,
-   "presencas": 380,
-   "dias": 404,
+   "votos": 995,
+   "presencas": 384,
+   "dias": 408,
    "relatorias": 35
   },
   "178929": {
    "principal": 1,
    "coautoria": 3,
-   "votos": 897,
-   "presencas": 389,
-   "dias": 405,
-   "relatorias": 430
+   "votos": 909,
+   "presencas": 392,
+   "dias": 409,
+   "relatorias": 431
   },
   "73768": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 1007,
-   "presencas": 390,
-   "dias": 404,
+   "votos": 1019,
+   "presencas": 394,
+   "dias": 408,
    "relatorias": 33
   },
   "220671": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 1028,
-   "presencas": 388,
-   "dias": 404,
+   "votos": 1039,
+   "presencas": 392,
+   "dias": 408,
    "relatorias": 27
   },
   "160599": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 941,
-   "presencas": 389,
-   "dias": 405,
+   "votos": 953,
+   "presencas": 393,
+   "dias": 409,
    "relatorias": 1
   },
   "220602": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 940,
-   "presencas": 397,
-   "dias": 404,
+   "votos": 952,
+   "presencas": 401,
+   "dias": 408,
    "relatorias": 3
   },
   "143632": {
    "principal": 0,
    "coautoria": 2,
-   "votos": 595,
-   "presencas": 323,
-   "dias": 405,
+   "votos": 606,
+   "presencas": 327,
+   "dias": 409,
    "relatorias": 58
   },
   "160758": {
    "principal": 3,
    "coautoria": 2,
-   "votos": 930,
-   "presencas": 388,
-   "dias": 405,
+   "votos": 941,
+   "presencas": 392,
+   "dias": 409,
    "relatorias": 42
   },
   "220573": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 863,
-   "presencas": 341,
-   "dias": 404,
+   "votos": 874,
+   "presencas": 345,
+   "dias": 408,
    "relatorias": 36
   },
   "204450": {
    "principal": 2,
    "coautoria": 4,
-   "votos": 281,
-   "presencas": 144,
-   "dias": 337,
+   "votos": 290,
+   "presencas": 146,
+   "dias": 341,
    "relatorias": 15
   },
   "227991": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 202,
-   "presencas": 112,
-   "dias": 114,
+   "votos": 214,
+   "presencas": 116,
+   "dias": 118,
    "relatorias": 9
   },
   "220614": {
    "principal": 1,
    "coautoria": 0,
-   "votos": 236,
-   "presencas": 143,
-   "dias": 149,
+   "votos": 248,
+   "presencas": 147,
+   "dias": 153,
    "relatorias": 1
   },
   "220610": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 889,
-   "presencas": 381,
-   "dias": 404,
+   "votos": 899,
+   "presencas": 385,
+   "dias": 408,
    "relatorias": 24
   },
   "220688": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 1027,
-   "presencas": 401,
-   "dias": 404,
-   "relatorias": 20
+   "votos": 1039,
+   "presencas": 405,
+   "dias": 408,
+   "relatorias": 14
   },
   "204518": {
    "principal": 1,
    "coautoria": 1,
-   "votos": 825,
-   "presencas": 390,
-   "dias": 405,
+   "votos": 837,
+   "presencas": 394,
+   "dias": 409,
    "relatorias": 23
   },
   "220570": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 816,
-   "presencas": 369,
-   "dias": 404,
+   "votos": 826,
+   "presencas": 372,
+   "dias": 408,
    "relatorias": 63
   },
   "204481": {
    "principal": 0,
    "coautoria": 1,
-   "votos": 920,
-   "presencas": 380,
-   "dias": 405,
+   "votos": 931,
+   "presencas": 384,
+   "dias": 409,
    "relatorias": 27
   },
   "204351": {
    "principal": 0,
    "coautoria": 1,
-   "votos": 999,
-   "presencas": 387,
-   "dias": 405,
-   "relatorias": 35
+   "votos": 1010,
+   "presencas": 391,
+   "dias": 409,
+   "relatorias": 34
   },
   "220528": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 851,
-   "presencas": 370,
-   "dias": 404,
+   "votos": 863,
+   "presencas": 374,
+   "dias": 408,
    "relatorias": 47
   },
   "204412": {
    "principal": 5,
    "coautoria": 2,
-   "votos": 984,
-   "presencas": 365,
-   "dias": 405,
+   "votos": 996,
+   "presencas": 369,
+   "dias": 409,
    "relatorias": 62
   },
   "220674": {
    "principal": 0,
    "coautoria": 1,
-   "votos": 661,
-   "presencas": 357,
-   "dias": 404,
-   "relatorias": 25
+   "votos": 670,
+   "presencas": 361,
+   "dias": 408,
+   "relatorias": 24
   },
   "220686": {
    "principal": 0,
    "coautoria": 5,
-   "votos": 1014,
-   "presencas": 401,
-   "dias": 404,
-   "relatorias": 163
+   "votos": 1021,
+   "presencas": 405,
+   "dias": 408,
+   "relatorias": 162
   },
   "220540": {
    "principal": 1,
    "coautoria": 1,
-   "votos": 717,
-   "presencas": 330,
-   "dias": 404,
-   "relatorias": 121
+   "votos": 728,
+   "presencas": 334,
+   "dias": 408,
+   "relatorias": 119
   },
   "220623": {
    "principal": 2,
    "coautoria": 0,
-   "votos": 909,
-   "presencas": 348,
-   "dias": 404,
+   "votos": 919,
+   "presencas": 352,
+   "dias": 408,
    "relatorias": 92
   },
   "204541": {
    "principal": 3,
    "coautoria": 1,
-   "votos": 486,
-   "presencas": 223,
-   "dias": 229,
-   "relatorias": 104
+   "votos": 498,
+   "presencas": 227,
+   "dias": 233,
+   "relatorias": 106
   },
   "141421": {
    "principal": 1,
    "coautoria": 0,
-   "votos": 906,
-   "presencas": 374,
-   "dias": 405,
+   "votos": 917,
+   "presencas": 378,
+   "dias": 409,
    "relatorias": 7
   },
   "220589": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 860,
-   "presencas": 347,
-   "dias": 379,
+   "votos": 872,
+   "presencas": 351,
+   "dias": 383,
    "relatorias": 6
   },
   "74075": {
    "principal": 0,
    "coautoria": 2,
-   "votos": 521,
-   "presencas": 291,
-   "dias": 405,
+   "votos": 533,
+   "presencas": 295,
+   "dias": 409,
    "relatorias": 24
   },
   "204364": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 873,
-   "presencas": 363,
-   "dias": 379,
-   "relatorias": 28
+   "votos": 884,
+   "presencas": 367,
+   "dias": 383,
+   "relatorias": 27
   },
   "178854": {
    "principal": 1,
    "coautoria": 1,
-   "votos": 331,
-   "presencas": 320,
-   "dias": 405,
+   "votos": 340,
+   "presencas": 323,
+   "dias": 409,
    "relatorias": 7
   },
   "198783": {
    "principal": 0,
    "coautoria": 3,
-   "votos": 810,
-   "presencas": 388,
-   "dias": 405,
+   "votos": 822,
+   "presencas": 392,
+   "dias": 409,
    "relatorias": 10
   },
   "161550": {
    "principal": 1,
    "coautoria": 1,
-   "votos": 762,
-   "presencas": 342,
-   "dias": 405,
+   "votos": 773,
+   "presencas": 346,
+   "dias": 409,
    "relatorias": 7
   },
   "230765": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 480,
-   "presencas": 197,
-   "dias": 203,
+   "votos": 492,
+   "presencas": 201,
+   "dias": 207,
    "relatorias": 10
   },
   "220663": {
    "principal": 0,
    "coautoria": 1,
-   "votos": 939,
-   "presencas": 385,
-   "dias": 404,
+   "votos": 951,
+   "presencas": 389,
+   "dias": 408,
    "relatorias": 8
   },
   "220645": {
    "principal": 2,
    "coautoria": 0,
-   "votos": 805,
-   "presencas": 344,
-   "dias": 404,
-   "relatorias": 72
+   "votos": 816,
+   "presencas": 348,
+   "dias": 408,
+   "relatorias": 88
   },
   "160575": {
    "principal": 6,
    "coautoria": 7,
-   "votos": 1082,
-   "presencas": 403,
-   "dias": 405,
-   "relatorias": 143
+   "votos": 1093,
+   "presencas": 407,
+   "dias": 409,
+   "relatorias": 140
   },
   "160640": {
    "principal": 2,
    "coautoria": 0,
-   "votos": 991,
-   "presencas": 377,
-   "dias": 405,
+   "votos": 1003,
+   "presencas": 381,
+   "dias": 409,
    "relatorias": 1
   },
   "204482": {
    "principal": 0,
    "coautoria": 1,
-   "votos": 513,
-   "presencas": 249,
-   "dias": 281,
+   "votos": 517,
+   "presencas": 253,
+   "dias": 285,
    "relatorias": 1
   },
   "74454": {
    "principal": 0,
    "coautoria": 0,
    "votos": 661,
-   "presencas": 340,
-   "dias": 362,
+   "presencas": 344,
+   "dias": 366,
    "relatorias": 29
   },
   "178871": {
    "principal": 5,
    "coautoria": 4,
-   "votos": 921,
-   "presencas": 383,
-   "dias": 405,
+   "votos": 933,
+   "presencas": 387,
+   "dias": 409,
    "relatorias": 61
   },
   "178905": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 134,
-   "presencas": 114,
-   "dias": 119,
+   "votos": 144,
+   "presencas": 118,
+   "dias": 123,
    "relatorias": 12
   },
   "220681": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 752,
-   "presencas": 316,
-   "dias": 380,
+   "votos": 764,
+   "presencas": 319,
+   "dias": 384,
    "relatorias": 0
   },
   "171623": {
    "principal": 1,
    "coautoria": 0,
-   "votos": 449,
-   "presencas": 235,
-   "dias": 261,
+   "votos": 461,
+   "presencas": 239,
+   "dias": 265,
    "relatorias": 1
   },
   "204368": {
    "principal": 0,
    "coautoria": 1,
-   "votos": 1009,
-   "presencas": 384,
-   "dias": 405,
+   "votos": 1021,
+   "presencas": 388,
+   "dias": 409,
    "relatorias": 12
   },
   "220653": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 996,
-   "presencas": 393,
-   "dias": 404,
+   "votos": 1008,
+   "presencas": 397,
+   "dias": 408,
    "relatorias": 5
   },
   "220712": {
    "principal": 1,
    "coautoria": 0,
-   "votos": 747,
-   "presencas": 283,
-   "dias": 338,
-   "relatorias": 25
+   "votos": 757,
+   "presencas": 287,
+   "dias": 342,
+   "relatorias": 23
   },
   "66828": {
    "principal": 1,
    "coautoria": 2,
-   "votos": 878,
-   "presencas": 346,
-   "dias": 405,
+   "votos": 890,
+   "presencas": 350,
+   "dias": 409,
    "relatorias": 61
   },
   "220646": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 718,
-   "presencas": 294,
-   "dias": 315,
+   "votos": 730,
+   "presencas": 298,
+   "dias": 319,
    "relatorias": 18
   },
   "72442": {
    "principal": 6,
    "coautoria": 2,
-   "votos": 843,
-   "presencas": 364,
-   "dias": 405,
-   "relatorias": 46
+   "votos": 854,
+   "presencas": 368,
+   "dias": 409,
+   "relatorias": 48
   },
   "204398": {
    "principal": 0,
    "coautoria": 1,
-   "votos": 991,
-   "presencas": 378,
-   "dias": 405,
+   "votos": 1003,
+   "presencas": 382,
+   "dias": 409,
    "relatorias": 126
   },
   "160666": {
    "principal": 1,
    "coautoria": 1,
-   "votos": 986,
-   "presencas": 397,
-   "dias": 405,
+   "votos": 998,
+   "presencas": 401,
+   "dias": 409,
    "relatorias": 35
   },
   "204407": {
    "principal": 0,
    "coautoria": 4,
-   "votos": 903,
-   "presencas": 362,
-   "dias": 405,
-   "relatorias": 52
+   "votos": 915,
+   "presencas": 366,
+   "dias": 409,
+   "relatorias": 58
   },
   "220656": {
    "principal": 1,
    "coautoria": 1,
-   "votos": 894,
-   "presencas": 349,
-   "dias": 373,
+   "votos": 905,
+   "presencas": 353,
+   "dias": 377,
    "relatorias": 55
   },
   "141431": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 843,
-   "presencas": 391,
-   "dias": 405,
+   "votos": 853,
+   "presencas": 395,
+   "dias": 409,
    "relatorias": 8
   },
   "204445": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 915,
-   "presencas": 402,
-   "dias": 404,
+   "votos": 927,
+   "presencas": 406,
+   "dias": 408,
    "relatorias": 20
   },
   "92699": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 895,
-   "presencas": 376,
-   "dias": 405,
+   "votos": 907,
+   "presencas": 380,
+   "dias": 409,
    "relatorias": 52
   },
   "204427": {
    "principal": 1,
    "coautoria": 1,
-   "votos": 823,
-   "presencas": 371,
-   "dias": 405,
+   "votos": 835,
+   "presencas": 375,
+   "dias": 409,
    "relatorias": 25
   },
   "204411": {
    "principal": 1,
    "coautoria": 0,
-   "votos": 681,
-   "presencas": 330,
-   "dias": 405,
+   "votos": 689,
+   "presencas": 334,
+   "dias": 409,
    "relatorias": 45
   },
   "220545": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 1033,
-   "presencas": 398,
-   "dias": 404,
-   "relatorias": 35
+   "votos": 1045,
+   "presencas": 402,
+   "dias": 408,
+   "relatorias": 36
   },
   "160598": {
    "principal": 9,
    "coautoria": 2,
-   "votos": 832,
-   "presencas": 375,
-   "dias": 405,
-   "relatorias": 195
+   "votos": 841,
+   "presencas": 377,
+   "dias": 409,
+   "relatorias": 196
   },
   "191923": {
    "principal": 2,
    "coautoria": 3,
-   "votos": 1017,
-   "presencas": 398,
-   "dias": 405,
-   "relatorias": 61
+   "votos": 1029,
+   "presencas": 402,
+   "dias": 409,
+   "relatorias": 66
   },
   "220700": {
    "principal": 0,
    "coautoria": 1,
-   "votos": 947,
-   "presencas": 384,
-   "dias": 404,
+   "votos": 959,
+   "presencas": 388,
+   "dias": 408,
    "relatorias": 38
   },
   "220551": {
    "principal": 0,
    "coautoria": 2,
-   "votos": 995,
-   "presencas": 364,
-   "dias": 404,
-   "relatorias": 44
+   "votos": 1007,
+   "presencas": 368,
+   "dias": 408,
+   "relatorias": 43
   },
   "204494": {
    "principal": 1,
    "coautoria": 3,
-   "votos": 441,
-   "presencas": 320,
-   "dias": 378,
-   "relatorias": 34
+   "votos": 449,
+   "presencas": 324,
+   "dias": 382,
+   "relatorias": 35
   },
   "220534": {
    "principal": 0,
    "coautoria": 2,
-   "votos": 983,
-   "presencas": 392,
-   "dias": 404,
+   "votos": 995,
+   "presencas": 396,
+   "dias": 408,
    "relatorias": 4
   },
   "224117": {
    "principal": 0,
    "coautoria": 1,
-   "votos": 1046,
-   "presencas": 378,
-   "dias": 393,
-   "relatorias": 12
+   "votos": 1057,
+   "presencas": 382,
+   "dias": 397,
+   "relatorias": 13
   },
   "220708": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 1068,
-   "presencas": 399,
-   "dias": 404,
-   "relatorias": 13
+   "votos": 1080,
+   "presencas": 403,
+   "dias": 408,
+   "relatorias": 15
   },
   "204473": {
    "principal": 0,
    "coautoria": 1,
-   "votos": 993,
-   "presencas": 379,
-   "dias": 405,
+   "votos": 1005,
+   "presencas": 383,
+   "dias": 409,
    "relatorias": 22
   },
   "220611": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 1037,
-   "presencas": 386,
-   "dias": 404,
-   "relatorias": 40
+   "votos": 1049,
+   "presencas": 390,
+   "dias": 408,
+   "relatorias": 42
   },
   "178966": {
    "principal": 1,
    "coautoria": 0,
-   "votos": 805,
-   "presencas": 345,
-   "dias": 348,
+   "votos": 816,
+   "presencas": 349,
+   "dias": 352,
    "relatorias": 25
   },
   "220702": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 712,
-   "presencas": 317,
-   "dias": 369,
+   "votos": 724,
+   "presencas": 321,
+   "dias": 373,
    "relatorias": 8
   },
   "74374": {
    "principal": 2,
    "coautoria": 0,
-   "votos": 991,
-   "presencas": 394,
-   "dias": 404,
+   "votos": 1003,
+   "presencas": 398,
+   "dias": 408,
    "relatorias": 69
   },
   "204394": {
    "principal": 0,
    "coautoria": 4,
-   "votos": 1049,
-   "presencas": 399,
-   "dias": 405,
-   "relatorias": 27
-  },
-  "74383": {
-   "principal": 0,
-   "coautoria": 0,
-   "votos": 498,
-   "presencas": 317,
-   "dias": 359,
-   "relatorias": 3
+   "votos": 1061,
+   "presencas": 403,
+   "dias": 409,
+   "relatorias": 26
   },
   "204491": {
    "principal": 0,
    "coautoria": 3,
-   "votos": 829,
-   "presencas": 380,
-   "dias": 405,
-   "relatorias": 52
+   "votos": 839,
+   "presencas": 384,
+   "dias": 409,
+   "relatorias": 50
   },
   "74270": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 362,
-   "presencas": 300,
-   "dias": 405,
+   "votos": 372,
+   "presencas": 303,
+   "dias": 409,
    "relatorias": 16
   },
   "74581": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 3,
-   "presencas": 13,
-   "dias": 13,
+   "votos": 14,
+   "presencas": 17,
+   "dias": 17,
    "relatorias": 0
   },
   "220529": {
    "principal": 1,
    "coautoria": 0,
-   "votos": 1044,
-   "presencas": 399,
-   "dias": 404,
-   "relatorias": 56
+   "votos": 1056,
+   "presencas": 403,
+   "dias": 408,
+   "relatorias": 55
   },
   "204365": {
    "principal": 1,
    "coautoria": 0,
-   "votos": 1107,
-   "presencas": 405,
-   "dias": 405,
-   "relatorias": 130
+   "votos": 1119,
+   "presencas": 409,
+   "dias": 409,
+   "relatorias": 133
   },
   "220526": {
    "principal": 0,
    "coautoria": 1,
-   "votos": 886,
-   "presencas": 347,
-   "dias": 376,
+   "votos": 898,
+   "presencas": 351,
+   "dias": 380,
    "relatorias": 4
   },
   "160673": {
    "principal": 4,
    "coautoria": 1,
-   "votos": 995,
-   "presencas": 397,
-   "dias": 405,
+   "votos": 1007,
+   "presencas": 400,
+   "dias": 409,
    "relatorias": 18
   },
   "152605": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 845,
-   "presencas": 329,
-   "dias": 347,
+   "votos": 857,
+   "presencas": 333,
+   "dias": 351,
    "relatorias": 0
   },
   "204419": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 666,
-   "presencas": 325,
-   "dias": 358,
+   "votos": 677,
+   "presencas": 328,
+   "dias": 362,
    "relatorias": 2
   },
   "107283": {
    "principal": 0,
    "coautoria": 3,
-   "votos": 437,
-   "presencas": 233,
-   "dias": 275,
+   "votos": 449,
+   "presencas": 237,
+   "dias": 279,
    "relatorias": 2
   },
   "198197": {
    "principal": 0,
    "coautoria": 1,
-   "votos": 718,
-   "presencas": 325,
-   "dias": 405,
+   "votos": 729,
+   "presencas": 329,
+   "dias": 409,
    "relatorias": 31
   },
   "204531": {
    "principal": 1,
    "coautoria": 0,
-   "votos": 118,
-   "presencas": 70,
-   "dias": 99,
+   "votos": 130,
+   "presencas": 74,
+   "dias": 103,
    "relatorias": 13
   },
   "220664": {
    "principal": 0,
    "coautoria": 1,
-   "votos": 968,
-   "presencas": 380,
-   "dias": 404,
+   "votos": 980,
+   "presencas": 384,
+   "dias": 408,
    "relatorias": 9
   },
   "220568": {
    "principal": 0,
    "coautoria": 1,
-   "votos": 988,
-   "presencas": 387,
-   "dias": 404,
-   "relatorias": 33
+   "votos": 1000,
+   "presencas": 391,
+   "dias": 408,
+   "relatorias": 32
   },
   "204408": {
    "principal": 0,
    "coautoria": 1,
-   "votos": 966,
-   "presencas": 382,
-   "dias": 405,
+   "votos": 978,
+   "presencas": 386,
+   "dias": 409,
    "relatorias": 2
   },
   "204456": {
    "principal": 2,
    "coautoria": 0,
-   "votos": 1014,
-   "presencas": 383,
-   "dias": 405,
-   "relatorias": 23
+   "votos": 1026,
+   "presencas": 387,
+   "dias": 409,
+   "relatorias": 21
   },
   "178964": {
    "principal": 0,
    "coautoria": 2,
-   "votos": 660,
-   "presencas": 361,
-   "dias": 405,
-   "relatorias": 25
+   "votos": 672,
+   "presencas": 365,
+   "dias": 409,
+   "relatorias": 27
   },
   "178873": {
    "principal": 1,
    "coautoria": 1,
-   "votos": 1003,
-   "presencas": 404,
-   "dias": 405,
+   "votos": 1015,
+   "presencas": 408,
+   "dias": 409,
    "relatorias": 80
   },
   "220537": {
    "principal": 0,
    "coautoria": 1,
-   "votos": 689,
-   "presencas": 337,
-   "dias": 404,
-   "relatorias": 33
+   "votos": 701,
+   "presencas": 341,
+   "dias": 408,
+   "relatorias": 31
   },
   "204444": {
    "principal": 1,
    "coautoria": 1,
-   "votos": 822,
-   "presencas": 363,
-   "dias": 405,
+   "votos": 831,
+   "presencas": 367,
+   "dias": 409,
    "relatorias": 0
   },
   "220672": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 888,
-   "presencas": 376,
-   "dias": 404,
+   "votos": 898,
+   "presencas": 380,
+   "dias": 408,
    "relatorias": 11
   },
   "204539": {
    "principal": 0,
    "coautoria": 1,
-   "votos": 755,
-   "presencas": 281,
-   "dias": 405,
+   "votos": 767,
+   "presencas": 285,
+   "dias": 409,
    "relatorias": 2
   },
   "178884": {
    "principal": 1,
    "coautoria": 1,
-   "votos": 559,
-   "presencas": 232,
-   "dias": 233,
-   "relatorias": 133
+   "votos": 570,
+   "presencas": 236,
+   "dias": 237,
+   "relatorias": 163
   },
   "141450": {
    "principal": 3,
    "coautoria": 2,
-   "votos": 728,
-   "presencas": 313,
-   "dias": 334,
-   "relatorias": 114
+   "votos": 740,
+   "presencas": 317,
+   "dias": 338,
+   "relatorias": 110
   },
   "160674": {
    "principal": 0,
    "coautoria": 5,
-   "votos": 621,
-   "presencas": 353,
-   "dias": 405,
+   "votos": 631,
+   "presencas": 357,
+   "dias": 409,
    "relatorias": 9
   },
   "220563": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 883,
-   "presencas": 348,
-   "dias": 381,
+   "votos": 894,
+   "presencas": 352,
+   "dias": 385,
    "relatorias": 59
   },
   "204533": {
    "principal": 1,
    "coautoria": 2,
-   "votos": 578,
-   "presencas": 255,
-   "dias": 263,
+   "votos": 590,
+   "presencas": 259,
+   "dias": 267,
    "relatorias": 14
   },
   "204508": {
    "principal": 0,
    "coautoria": 1,
-   "votos": 939,
-   "presencas": 392,
-   "dias": 405,
+   "votos": 951,
+   "presencas": 396,
+   "dias": 409,
    "relatorias": 5
   },
   "74295": {
@@ -6308,911 +6320,911 @@
    "coautoria": 0,
    "votos": 57,
    "presencas": 58,
-   "dias": 58,
+   "dias": 60,
    "relatorias": 4
   },
   "98615": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 910,
-   "presencas": 392,
-   "dias": 404,
+   "votos": 917,
+   "presencas": 396,
+   "dias": 408,
    "relatorias": 21
   },
   "204436": {
    "principal": 2,
    "coautoria": 5,
-   "votos": 334,
-   "presencas": 224,
-   "dias": 405,
+   "votos": 343,
+   "presencas": 225,
+   "dias": 409,
    "relatorias": 24
+  },
+  "225846": {
+   "principal": 0,
+   "coautoria": 0,
+   "votos": 37,
+   "presencas": 49,
+   "dias": 50,
+   "relatorias": 0
   },
   "220696": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 1005,
-   "presencas": 387,
-   "dias": 404,
-   "relatorias": 11
+   "votos": 1016,
+   "presencas": 391,
+   "dias": 408,
+   "relatorias": 12
   },
   "220670": {
    "principal": 4,
    "coautoria": 0,
-   "votos": 876,
-   "presencas": 357,
-   "dias": 404,
+   "votos": 887,
+   "presencas": 361,
+   "dias": 408,
    "relatorias": 41
   },
   "220527": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 1069,
-   "presencas": 394,
-   "dias": 404,
-   "relatorias": 50
+   "votos": 1081,
+   "presencas": 398,
+   "dias": 408,
+   "relatorias": 58
   },
   "220697": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 794,
-   "presencas": 359,
-   "dias": 404,
+   "votos": 805,
+   "presencas": 363,
+   "dias": 408,
    "relatorias": 44
   },
   "74848": {
    "principal": 1,
    "coautoria": 2,
-   "votos": 1077,
-   "presencas": 392,
-   "dias": 405,
+   "votos": 1089,
+   "presencas": 396,
+   "dias": 409,
    "relatorias": 65
   },
   "220567": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 814,
-   "presencas": 342,
-   "dias": 377,
+   "votos": 826,
+   "presencas": 346,
+   "dias": 381,
    "relatorias": 13
   },
   "74273": {
    "principal": 1,
    "coautoria": 1,
-   "votos": 1003,
-   "presencas": 387,
-   "dias": 405,
+   "votos": 1014,
+   "presencas": 391,
+   "dias": 409,
    "relatorias": 2
   },
   "141456": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 876,
-   "presencas": 401,
-   "dias": 404,
+   "votos": 887,
+   "presencas": 405,
+   "dias": 408,
    "relatorias": 16
   },
   "141458": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 609,
-   "presencas": 357,
-   "dias": 405,
+   "votos": 620,
+   "presencas": 361,
+   "dias": 409,
    "relatorias": 9
   },
   "230957": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 379,
-   "presencas": 197,
-   "dias": 203,
+   "votos": 390,
+   "presencas": 201,
+   "dias": 207,
    "relatorias": 10
   },
   "178970": {
    "principal": 1,
    "coautoria": 4,
-   "votos": 884,
-   "presencas": 402,
-   "dias": 405,
+   "votos": 895,
+   "presencas": 406,
+   "dias": 409,
    "relatorias": 13
   },
   "74550": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 756,
-   "presencas": 309,
-   "dias": 358,
+   "votos": 767,
+   "presencas": 313,
+   "dias": 362,
    "relatorias": 9
   },
   "141459": {
    "principal": 1,
    "coautoria": 1,
-   "votos": 921,
-   "presencas": 380,
-   "dias": 405,
+   "votos": 933,
+   "presencas": 384,
+   "dias": 409,
    "relatorias": 15
   },
   "178910": {
    "principal": 0,
    "coautoria": 1,
-   "votos": 1056,
-   "presencas": 399,
-   "dias": 405,
-   "relatorias": 21
+   "votos": 1068,
+   "presencas": 403,
+   "dias": 409,
+   "relatorias": 22
   },
   "160548": {
    "principal": 2,
    "coautoria": 1,
-   "votos": 1021,
-   "presencas": 400,
-   "dias": 404,
-   "relatorias": 20
+   "votos": 1032,
+   "presencas": 404,
+   "dias": 408,
+   "relatorias": 17
   },
   "205550": {
    "principal": 0,
    "coautoria": 3,
-   "votos": 1031,
-   "presencas": 385,
-   "dias": 405,
+   "votos": 1043,
+   "presencas": 389,
+   "dias": 409,
    "relatorias": 43
   },
   "214694": {
    "principal": 1,
    "coautoria": 0,
-   "votos": 879,
-   "presencas": 361,
-   "dias": 364,
-   "relatorias": 27
+   "votos": 890,
+   "presencas": 365,
+   "dias": 368,
+   "relatorias": 29
   },
   "178857": {
    "principal": 1,
    "coautoria": 1,
-   "votos": 914,
-   "presencas": 385,
-   "dias": 405,
+   "votos": 920,
+   "presencas": 389,
+   "dias": 409,
    "relatorias": 33
   },
   "141464": {
    "principal": 0,
    "coautoria": 1,
-   "votos": 763,
-   "presencas": 387,
-   "dias": 405,
+   "votos": 773,
+   "presencas": 391,
+   "dias": 409,
    "relatorias": 6
   },
   "204472": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 896,
-   "presencas": 375,
-   "dias": 405,
+   "votos": 908,
+   "presencas": 379,
+   "dias": 409,
    "relatorias": 94
   },
   "204391": {
    "principal": 0,
    "coautoria": 1,
-   "votos": 665,
-   "presencas": 360,
-   "dias": 405,
+   "votos": 677,
+   "presencas": 364,
+   "dias": 409,
    "relatorias": 25
   },
   "74079": {
    "principal": 1,
    "coautoria": 0,
-   "votos": 562,
-   "presencas": 350,
-   "dias": 405,
+   "votos": 572,
+   "presencas": 353,
+   "dias": 409,
    "relatorias": 11
   },
   "74554": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 826,
-   "presencas": 350,
-   "dias": 405,
+   "votos": 838,
+   "presencas": 354,
+   "dias": 409,
    "relatorias": 30
   },
   "209189": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 926,
-   "presencas": 391,
-   "dias": 405,
+   "votos": 936,
+   "presencas": 395,
+   "dias": 409,
    "relatorias": 13
   },
   "220578": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 1099,
-   "presencas": 404,
-   "dias": 404,
-   "relatorias": 68
+   "votos": 1111,
+   "presencas": 408,
+   "dias": 408,
+   "relatorias": 70
   },
   "204563": {
    "principal": 0,
    "coautoria": 1,
-   "votos": 549,
-   "presencas": 262,
-   "dias": 325,
+   "votos": 561,
+   "presencas": 266,
+   "dias": 329,
    "relatorias": 0
   },
   "215043": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 858,
-   "presencas": 361,
-   "dias": 405,
+   "votos": 870,
+   "presencas": 365,
+   "dias": 409,
    "relatorias": 9
   },
   "204474": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 663,
-   "presencas": 283,
-   "dias": 339,
+   "votos": 673,
+   "presencas": 287,
+   "dias": 343,
    "relatorias": 18
   },
   "220559": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 863,
-   "presencas": 352,
-   "dias": 404,
-   "relatorias": 98
+   "votos": 874,
+   "presencas": 356,
+   "dias": 408,
+   "relatorias": 99
   },
   "220640": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 913,
-   "presencas": 380,
-   "dias": 404,
-   "relatorias": 61
+   "votos": 924,
+   "presencas": 384,
+   "dias": 408,
+   "relatorias": 63
   },
   "66385": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 759,
-   "presencas": 365,
-   "dias": 384,
+   "votos": 763,
+   "presencas": 369,
+   "dias": 388,
    "relatorias": 33
   },
   "74317": {
    "principal": 1,
    "coautoria": 0,
-   "votos": 814,
-   "presencas": 385,
-   "dias": 405,
+   "votos": 824,
+   "presencas": 389,
+   "dias": 409,
    "relatorias": 16
   },
   "204372": {
    "principal": 6,
    "coautoria": 2,
-   "votos": 765,
-   "presencas": 295,
-   "dias": 316,
+   "votos": 777,
+   "presencas": 299,
+   "dias": 320,
    "relatorias": 116
   },
   "74253": {
    "principal": 0,
    "coautoria": 1,
-   "votos": 775,
-   "presencas": 360,
-   "dias": 405,
-   "relatorias": 44
+   "votos": 781,
+   "presencas": 364,
+   "dias": 409,
+   "relatorias": 48
   },
   "204457": {
    "principal": 1,
    "coautoria": 1,
-   "votos": 990,
-   "presencas": 392,
-   "dias": 405,
+   "votos": 1002,
+   "presencas": 396,
+   "dias": 409,
    "relatorias": 9
   },
   "204520": {
    "principal": 0,
    "coautoria": 1,
-   "votos": 873,
-   "presencas": 349,
-   "dias": 381,
-   "relatorias": 31
+   "votos": 885,
+   "presencas": 353,
+   "dias": 385,
+   "relatorias": 30
   },
   "204497": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 936,
-   "presencas": 396,
-   "dias": 405,
+   "votos": 942,
+   "presencas": 400,
+   "dias": 409,
    "relatorias": 11
   },
   "204574": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 607,
-   "presencas": 325,
-   "dias": 378,
+   "votos": 613,
+   "presencas": 329,
+   "dias": 382,
    "relatorias": 1
   },
   "204550": {
    "principal": 2,
    "coautoria": 1,
-   "votos": 437,
-   "presencas": 292,
-   "dias": 378,
+   "votos": 445,
+   "presencas": 296,
+   "dias": 382,
    "relatorias": 13
   },
   "178886": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 386,
-   "presencas": 161,
-   "dias": 179,
+   "votos": 398,
+   "presencas": 165,
+   "dias": 183,
    "relatorias": 17
   },
   "220677": {
    "principal": 0,
    "coautoria": 1,
-   "votos": 877,
-   "presencas": 384,
-   "dias": 404,
+   "votos": 888,
+   "presencas": 388,
+   "dias": 408,
    "relatorias": 11
   },
   "162067": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 929,
-   "presencas": 389,
-   "dias": 404,
-   "relatorias": 50
+   "votos": 931,
+   "presencas": 393,
+   "dias": 408,
+   "relatorias": 51
   },
   "204536": {
    "principal": 2,
    "coautoria": 3,
-   "votos": 893,
-   "presencas": 379,
-   "dias": 405,
-   "relatorias": 167
+   "votos": 905,
+   "presencas": 383,
+   "dias": 409,
+   "relatorias": 168
   },
   "98057": {
    "principal": 0,
    "coautoria": 1,
-   "votos": 642,
-   "presencas": 371,
-   "dias": 405,
-   "relatorias": 129
+   "votos": 653,
+   "presencas": 375,
+   "dias": 409,
+   "relatorias": 131
   },
   "74856": {
-   "principal": 25,
+   "principal": 26,
    "coautoria": 2,
-   "votos": 956,
-   "presencas": 397,
-   "dias": 404,
-   "relatorias": 690
+   "votos": 967,
+   "presencas": 401,
+   "dias": 408,
+   "relatorias": 697
   },
   "178832": {
    "principal": 3,
    "coautoria": 3,
-   "votos": 56,
-   "presencas": 69,
-   "dias": 73,
+   "votos": 67,
+   "presencas": 73,
+   "dias": 77,
    "relatorias": 22
   },
   "220566": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 770,
-   "presencas": 374,
-   "dias": 404,
+   "votos": 781,
+   "presencas": 378,
+   "dias": 408,
    "relatorias": 48
   },
   "80815": {
    "principal": 1,
    "coautoria": 0,
-   "votos": 939,
-   "presencas": 383,
-   "dias": 387,
+   "votos": 951,
+   "presencas": 387,
+   "dias": 391,
    "relatorias": 32
   },
   "74156": {
    "principal": 0,
    "coautoria": 3,
-   "votos": 923,
-   "presencas": 391,
-   "dias": 405,
+   "votos": 935,
+   "presencas": 395,
+   "dias": 409,
    "relatorias": 34
   },
   "92102": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 783,
-   "presencas": 377,
-   "dias": 405,
+   "votos": 795,
+   "presencas": 381,
+   "dias": 409,
    "relatorias": 23
   },
   "139285": {
    "principal": 5,
    "coautoria": 5,
-   "votos": 927,
-   "presencas": 380,
-   "dias": 405,
+   "votos": 938,
+   "presencas": 383,
+   "dias": 409,
    "relatorias": 126
   },
   "74585": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 932,
-   "presencas": 401,
-   "dias": 405,
+   "votos": 943,
+   "presencas": 405,
+   "dias": 409,
    "relatorias": 18
   },
   "74858": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 996,
-   "presencas": 395,
-   "dias": 404,
+   "votos": 1007,
+   "presencas": 399,
+   "dias": 408,
    "relatorias": 6
   },
   "220662": {
    "principal": 0,
    "coautoria": 1,
-   "votos": 1031,
-   "presencas": 399,
-   "dias": 404,
-   "relatorias": 24
+   "votos": 1037,
+   "presencas": 403,
+   "dias": 408,
+   "relatorias": 26
   },
   "204404": {
    "principal": 0,
    "coautoria": 3,
-   "votos": 1068,
-   "presencas": 393,
-   "dias": 405,
+   "votos": 1080,
+   "presencas": 397,
+   "dias": 409,
    "relatorias": 103
   },
   "220581": {
    "principal": 1,
    "coautoria": 3,
-   "votos": 1022,
-   "presencas": 396,
-   "dias": 404,
+   "votos": 1034,
+   "presencas": 400,
+   "dias": 408,
    "relatorias": 4
   },
   "74478": {
    "principal": 1,
    "coautoria": 0,
-   "votos": 358,
-   "presencas": 251,
-   "dias": 405,
+   "votos": 368,
+   "presencas": 255,
+   "dias": 409,
    "relatorias": 18
   },
   "178931": {
    "principal": 4,
    "coautoria": 1,
-   "votos": 944,
-   "presencas": 383,
-   "dias": 405,
+   "votos": 956,
+   "presencas": 387,
+   "dias": 409,
    "relatorias": 13
   },
   "220616": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 843,
-   "presencas": 345,
-   "dias": 384,
-   "relatorias": 21
+   "votos": 855,
+   "presencas": 349,
+   "dias": 388,
+   "relatorias": 27
   },
   "178954": {
    "principal": 0,
    "coautoria": 1,
-   "votos": 699,
-   "presencas": 378,
-   "dias": 405,
+   "votos": 707,
+   "presencas": 382,
+   "dias": 409,
    "relatorias": 3
   },
   "160510": {
    "principal": 0,
    "coautoria": 3,
-   "votos": 480,
-   "presencas": 249,
-   "dias": 364,
+   "votos": 491,
+   "presencas": 252,
+   "dias": 368,
    "relatorias": 2
   },
   "204410": {
    "principal": 1,
    "coautoria": 3,
-   "votos": 641,
-   "presencas": 367,
-   "dias": 405,
+   "votos": 652,
+   "presencas": 371,
+   "dias": 409,
    "relatorias": 17
   },
   "141485": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 981,
-   "presencas": 373,
-   "dias": 404,
-   "relatorias": 37
+   "votos": 993,
+   "presencas": 377,
+   "dias": 408,
+   "relatorias": 31
   },
   "73778": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 802,
-   "presencas": 329,
-   "dias": 357,
+   "votos": 813,
+   "presencas": 333,
+   "dias": 361,
    "relatorias": 22
   },
   "204485": {
    "principal": 0,
    "coautoria": 1,
-   "votos": 933,
-   "presencas": 396,
-   "dias": 405,
+   "votos": 943,
+   "presencas": 400,
+   "dias": 409,
    "relatorias": 31
   },
   "74041": {
    "principal": 1,
    "coautoria": 2,
-   "votos": 1078,
-   "presencas": 397,
-   "dias": 404,
+   "votos": 1089,
+   "presencas": 401,
+   "dias": 408,
    "relatorias": 124
   },
   "141487": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 883,
-   "presencas": 381,
-   "dias": 404,
-   "relatorias": 35
+   "votos": 894,
+   "presencas": 385,
+   "dias": 408,
+   "relatorias": 23
   },
   "220658": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 837,
-   "presencas": 384,
-   "dias": 404,
+   "votos": 849,
+   "presencas": 388,
+   "dias": 408,
    "relatorias": 112
   },
   "204455": {
    "principal": 0,
    "coautoria": 2,
-   "votos": 1099,
-   "presencas": 403,
-   "dias": 405,
+   "votos": 1111,
+   "presencas": 407,
+   "dias": 409,
    "relatorias": 55
   },
   "162332": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 818,
-   "presencas": 345,
-   "dias": 405,
-   "relatorias": 18
+   "votos": 827,
+   "presencas": 349,
+   "dias": 409,
+   "relatorias": 19
   },
   "204526": {
    "principal": 0,
    "coautoria": 2,
-   "votos": 917,
-   "presencas": 381,
-   "dias": 405,
+   "votos": 926,
+   "presencas": 385,
+   "dias": 409,
    "relatorias": 97
   },
   "74784": {
    "principal": 1,
    "coautoria": 4,
-   "votos": 894,
-   "presencas": 331,
-   "dias": 405,
+   "votos": 906,
+   "presencas": 335,
+   "dias": 409,
    "relatorias": 4
   },
   "178866": {
    "principal": 1,
    "coautoria": 5,
-   "votos": 934,
-   "presencas": 380,
-   "dias": 405,
+   "votos": 945,
+   "presencas": 383,
+   "dias": 409,
    "relatorias": 34
   },
   "220669": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 912,
-   "presencas": 375,
-   "dias": 404,
+   "votos": 923,
+   "presencas": 379,
+   "dias": 408,
    "relatorias": 11
   },
   "166402": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 907,
-   "presencas": 364,
-   "dias": 405,
+   "votos": 919,
+   "presencas": 368,
+   "dias": 409,
    "relatorias": 7
   },
   "220648": {
    "principal": 1,
    "coautoria": 1,
-   "votos": 801,
-   "presencas": 372,
-   "dias": 404,
+   "votos": 810,
+   "presencas": 376,
+   "dias": 408,
    "relatorias": 89
   },
   "156190": {
    "principal": 1,
    "coautoria": 0,
-   "votos": 1101,
-   "presencas": 404,
-   "dias": 405,
+   "votos": 1113,
+   "presencas": 408,
+   "dias": 409,
    "relatorias": 11
   },
   "179000": {
    "principal": 0,
    "coautoria": 1,
-   "votos": 833,
-   "presencas": 376,
-   "dias": 405,
-   "relatorias": 11
+   "votos": 845,
+   "presencas": 380,
+   "dias": 409,
+   "relatorias": 12
   },
   "220599": {
    "principal": 1,
    "coautoria": 0,
-   "votos": 963,
-   "presencas": 397,
-   "dias": 404,
+   "votos": 975,
+   "presencas": 401,
+   "dias": 408,
    "relatorias": 23
   },
   "133810": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 886,
-   "presencas": 368,
-   "dias": 405,
-   "relatorias": 10
-  },
-  "204558": {
-   "principal": 0,
-   "coautoria": 0,
-   "votos": 56,
-   "presencas": 61,
-   "dias": 61,
-   "relatorias": 0
+   "votos": 891,
+   "presencas": 372,
+   "dias": 409,
+   "relatorias": 11
   },
   "160161": {
    "principal": 0,
    "coautoria": 2,
-   "votos": 823,
-   "presencas": 333,
-   "dias": 355,
-   "relatorias": 61
+   "votos": 835,
+   "presencas": 337,
+   "dias": 359,
+   "relatorias": 71
   },
   "178983": {
    "principal": 2,
    "coautoria": 0,
-   "votos": 1003,
-   "presencas": 401,
-   "dias": 405,
+   "votos": 1014,
+   "presencas": 405,
+   "dias": 409,
    "relatorias": 0
   },
   "179001": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 807,
-   "presencas": 393,
-   "dias": 405,
+   "votos": 816,
+   "presencas": 397,
+   "dias": 409,
    "relatorias": 1
   },
   "220687": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 843,
-   "presencas": 334,
-   "dias": 379,
+   "votos": 855,
+   "presencas": 338,
+   "dias": 383,
    "relatorias": 23
   },
   "81055": {
    "principal": 0,
    "coautoria": 3,
-   "votos": 1033,
-   "presencas": 397,
-   "dias": 405,
-   "relatorias": 16
+   "votos": 1045,
+   "presencas": 401,
+   "dias": 409,
+   "relatorias": 19
   },
   "150418": {
    "principal": 1,
    "coautoria": 2,
-   "votos": 909,
-   "presencas": 377,
-   "dias": 405,
-   "relatorias": 65
+   "votos": 920,
+   "presencas": 381,
+   "dias": 409,
+   "relatorias": 68
   },
   "160535": {
    "principal": 0,
    "coautoria": 4,
-   "votos": 977,
-   "presencas": 382,
-   "dias": 405,
+   "votos": 989,
+   "presencas": 386,
+   "dias": 409,
    "relatorias": 1
   },
   "204431": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 915,
-   "presencas": 371,
-   "dias": 405,
+   "votos": 927,
+   "presencas": 375,
+   "dias": 409,
    "relatorias": 2
   },
   "204506": {
    "principal": 3,
    "coautoria": 1,
-   "votos": 690,
-   "presencas": 366,
-   "dias": 405,
+   "votos": 700,
+   "presencas": 370,
+   "dias": 409,
    "relatorias": 64
   },
   "220547": {
    "principal": 0,
    "coautoria": 2,
-   "votos": 1018,
-   "presencas": 387,
-   "dias": 404,
+   "votos": 1028,
+   "presencas": 391,
+   "dias": 408,
    "relatorias": 72
   },
   "178943": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 525,
-   "presencas": 284,
-   "dias": 405,
+   "votos": 537,
+   "presencas": 288,
+   "dias": 409,
    "relatorias": 5
   },
   "220604": {
    "principal": 1,
    "coautoria": 0,
-   "votos": 895,
-   "presencas": 347,
-   "dias": 404,
-   "relatorias": 112
+   "votos": 897,
+   "presencas": 348,
+   "dias": 408,
+   "relatorias": 109
   },
   "220668": {
    "principal": 2,
    "coautoria": 4,
-   "votos": 954,
-   "presencas": 366,
-   "dias": 404,
+   "votos": 966,
+   "presencas": 370,
+   "dias": 408,
    "relatorias": 71
   },
   "74398": {
    "principal": 8,
    "coautoria": 6,
-   "votos": 837,
-   "presencas": 355,
-   "dias": 405,
+   "votos": 849,
+   "presencas": 359,
+   "dias": 409,
    "relatorias": 152
   },
   "204540": {
    "principal": 0,
    "coautoria": 5,
-   "votos": 992,
-   "presencas": 388,
-   "dias": 405,
+   "votos": 1004,
+   "presencas": 392,
+   "dias": 409,
    "relatorias": 39
   },
   "220637": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 53,
-   "presencas": 57,
-   "dias": 62,
+   "votos": 64,
+   "presencas": 61,
+   "dias": 66,
    "relatorias": 6
   },
   "220655": {
    "principal": 0,
    "coautoria": 1,
-   "votos": 859,
-   "presencas": 355,
-   "dias": 403,
+   "votos": 869,
+   "presencas": 359,
+   "dias": 407,
    "relatorias": 3
   },
   "74158": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 751,
-   "presencas": 333,
-   "dias": 374,
+   "votos": 758,
+   "presencas": 337,
+   "dias": 378,
    "relatorias": 8
   },
   "178858": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 891,
-   "presencas": 370,
-   "dias": 405,
+   "votos": 903,
+   "presencas": 374,
+   "dias": 409,
    "relatorias": 25
   },
   "204566": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 602,
-   "presencas": 267,
-   "dias": 332,
+   "votos": 607,
+   "presencas": 271,
+   "dias": 336,
    "relatorias": 19
   },
   "220572": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 642,
-   "presencas": 383,
-   "dias": 404,
-   "relatorias": 61
+   "votos": 651,
+   "presencas": 387,
+   "dias": 408,
+   "relatorias": 57
   },
   "178843": {
    "principal": 0,
    "coautoria": 2,
-   "votos": 863,
-   "presencas": 389,
-   "dias": 405,
+   "votos": 872,
+   "presencas": 393,
+   "dias": 409,
    "relatorias": 10
   },
   "220661": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 819,
-   "presencas": 377,
-   "dias": 404,
+   "votos": 831,
+   "presencas": 381,
+   "dias": 408,
    "relatorias": 0
   },
   "220609": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 904,
-   "presencas": 393,
-   "dias": 404,
+   "votos": 914,
+   "presencas": 397,
+   "dias": 408,
    "relatorias": 54
   },
   "220628": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 970,
-   "presencas": 369,
-   "dias": 404,
+   "votos": 982,
+   "presencas": 373,
+   "dias": 408,
    "relatorias": 12
   },
   "220550": {
    "principal": 0,
    "coautoria": 1,
-   "votos": 1041,
-   "presencas": 400,
-   "dias": 404,
+   "votos": 1053,
+   "presencas": 404,
+   "dias": 408,
    "relatorias": 32
   },
   "220647": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 648,
-   "presencas": 348,
-   "dias": 404,
-   "relatorias": 11
+   "votos": 651,
+   "presencas": 352,
+   "dias": 408,
+   "relatorias": 8
   },
   "204486": {
    "principal": 2,
    "coautoria": 2,
-   "votos": 1015,
-   "presencas": 389,
-   "dias": 405,
-   "relatorias": 22
+   "votos": 1027,
+   "presencas": 393,
+   "dias": 409,
+   "relatorias": 24
   },
   "220607": {
    "principal": 0,
    "coautoria": 1,
-   "votos": 1038,
-   "presencas": 400,
-   "dias": 404,
-   "relatorias": 50
+   "votos": 1050,
+   "presencas": 404,
+   "dias": 408,
+   "relatorias": 49
   },
   "220591": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 930,
-   "presencas": 377,
-   "dias": 404,
+   "votos": 942,
+   "presencas": 380,
+   "dias": 408,
    "relatorias": 55
   },
   "74428": {
@@ -7220,1263 +7232,1263 @@
    "coautoria": 0,
    "votos": 929,
    "presencas": 392,
-   "dias": 404,
+   "dias": 408,
    "relatorias": 37
   },
   "188097": {
    "principal": 1,
    "coautoria": 2,
-   "votos": 1114,
-   "presencas": 400,
-   "dias": 405,
+   "votos": 1126,
+   "presencas": 404,
+   "dias": 409,
    "relatorias": 67
   },
   "220585": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 708,
-   "presencas": 351,
-   "dias": 379,
-   "relatorias": 82
+   "votos": 718,
+   "presencas": 355,
+   "dias": 383,
+   "relatorias": 81
   },
   "220530": {
    "principal": 0,
    "coautoria": 2,
-   "votos": 1041,
-   "presencas": 401,
-   "dias": 404,
+   "votos": 1053,
+   "presencas": 405,
+   "dias": 408,
    "relatorias": 16
   },
   "171786": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 834,
-   "presencas": 373,
-   "dias": 404,
+   "votos": 846,
+   "presencas": 377,
+   "dias": 408,
    "relatorias": 23
   },
   "178985": {
    "principal": 0,
    "coautoria": 1,
-   "votos": 1001,
-   "presencas": 405,
-   "dias": 405,
-   "relatorias": 10
+   "votos": 1013,
+   "presencas": 409,
+   "dias": 409,
+   "relatorias": 9
   },
   "154178": {
    "principal": 0,
    "coautoria": 1,
-   "votos": 104,
-   "presencas": 106,
-   "dias": 114,
+   "votos": 115,
+   "presencas": 110,
+   "dias": 118,
    "relatorias": 2
   },
   "178895": {
    "principal": 0,
    "coautoria": 1,
-   "votos": 853,
-   "presencas": 365,
-   "dias": 405,
+   "votos": 865,
+   "presencas": 369,
+   "dias": 409,
    "relatorias": 1
   },
   "160561": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 314,
-   "presencas": 151,
-   "dias": 155,
+   "votos": 325,
+   "presencas": 155,
+   "dias": 159,
    "relatorias": 2
   },
   "178997": {
    "principal": 0,
    "coautoria": 2,
-   "votos": 882,
-   "presencas": 377,
-   "dias": 405,
+   "votos": 894,
+   "presencas": 381,
+   "dias": 409,
    "relatorias": 18
   },
   "220617": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 994,
-   "presencas": 389,
-   "dias": 404,
+   "votos": 1006,
+   "presencas": 393,
+   "dias": 408,
    "relatorias": 0
   },
   "220584": {
    "principal": 1,
    "coautoria": 1,
-   "votos": 895,
-   "presencas": 354,
-   "dias": 384,
-   "relatorias": 25
+   "votos": 907,
+   "presencas": 358,
+   "dias": 388,
+   "relatorias": 26
   },
   "204453": {
    "principal": 0,
    "coautoria": 4,
-   "votos": 896,
-   "presencas": 381,
-   "dias": 405,
+   "votos": 908,
+   "presencas": 385,
+   "dias": 409,
    "relatorias": 28
   },
   "204449": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 362,
-   "presencas": 169,
-   "dias": 263,
+   "votos": 374,
+   "presencas": 173,
+   "dias": 267,
    "relatorias": 10
   },
   "220622": {
    "principal": 2,
    "coautoria": 0,
-   "votos": 861,
-   "presencas": 361,
-   "dias": 373,
-   "relatorias": 40
+   "votos": 873,
+   "presencas": 365,
+   "dias": 377,
+   "relatorias": 41
   },
   "220703": {
    "principal": 0,
    "coautoria": 1,
-   "votos": 960,
-   "presencas": 392,
-   "dias": 404,
-   "relatorias": 48
+   "votos": 971,
+   "presencas": 396,
+   "dias": 408,
+   "relatorias": 45
   },
   "178896": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 538,
-   "presencas": 325,
-   "dias": 371,
+   "votos": 549,
+   "presencas": 329,
+   "dias": 375,
    "relatorias": 4
   },
   "204479": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 901,
-   "presencas": 363,
-   "dias": 405,
+   "votos": 913,
+   "presencas": 367,
+   "dias": 409,
    "relatorias": 53
   },
   "209787": {
    "principal": 0,
    "coautoria": 1,
-   "votos": 1034,
-   "presencas": 389,
-   "dias": 404,
-   "relatorias": 109
+   "votos": 1043,
+   "presencas": 393,
+   "dias": 408,
+   "relatorias": 110
   },
   "178986": {
    "principal": 1,
    "coautoria": 4,
-   "votos": 1034,
-   "presencas": 389,
-   "dias": 405,
-   "relatorias": 137
+   "votos": 1046,
+   "presencas": 393,
+   "dias": 409,
+   "relatorias": 139
   },
   "204498": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 877,
-   "presencas": 354,
-   "dias": 405,
+   "votos": 889,
+   "presencas": 357,
+   "dias": 409,
    "relatorias": 20
   },
   "178987": {
    "principal": 0,
    "coautoria": 3,
-   "votos": 869,
-   "presencas": 381,
-   "dias": 405,
-   "relatorias": 70
+   "votos": 878,
+   "presencas": 385,
+   "dias": 409,
+   "relatorias": 71
   },
   "73692": {
    "principal": 4,
    "coautoria": 1,
-   "votos": 866,
-   "presencas": 368,
-   "dias": 405,
+   "votos": 878,
+   "presencas": 372,
+   "dias": 409,
    "relatorias": 19
   },
   "204441": {
    "principal": 1,
    "coautoria": 1,
-   "votos": 714,
-   "presencas": 388,
-   "dias": 405,
+   "votos": 725,
+   "presencas": 392,
+   "dias": 409,
    "relatorias": 18
   },
   "220706": {
    "principal": 0,
    "coautoria": 1,
-   "votos": 536,
-   "presencas": 311,
-   "dias": 386,
+   "votos": 545,
+   "presencas": 315,
+   "dias": 390,
    "relatorias": 4
   },
   "160556": {
    "principal": 2,
    "coautoria": 5,
-   "votos": 1037,
-   "presencas": 401,
-   "dias": 405,
+   "votos": 1049,
+   "presencas": 405,
+   "dias": 409,
    "relatorias": 32
   },
   "180214": {
    "principal": 0,
    "coautoria": 1,
-   "votos": 926,
-   "presencas": 372,
-   "dias": 404,
+   "votos": 938,
+   "presencas": 376,
+   "dias": 408,
    "relatorias": 34
   },
   "160642": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 890,
-   "presencas": 361,
-   "dias": 405,
+   "votos": 902,
+   "presencas": 365,
+   "dias": 409,
    "relatorias": 48
   },
   "204570": {
    "principal": 0,
    "coautoria": 1,
-   "votos": 712,
-   "presencas": 344,
-   "dias": 378,
+   "votos": 723,
+   "presencas": 348,
+   "dias": 382,
    "relatorias": 16
   },
   "220615": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 1051,
-   "presencas": 395,
-   "dias": 404,
+   "votos": 1063,
+   "presencas": 399,
+   "dias": 408,
    "relatorias": 51
   },
   "204553": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 1044,
-   "presencas": 389,
-   "dias": 405,
+   "votos": 1056,
+   "presencas": 393,
+   "dias": 409,
    "relatorias": 45
   },
   "74160": {
    "principal": 1,
    "coautoria": 2,
-   "votos": 901,
-   "presencas": 381,
-   "dias": 405,
-   "relatorias": 81
+   "votos": 912,
+   "presencas": 385,
+   "dias": 409,
+   "relatorias": 82
   },
   "171617": {
    "principal": 0,
    "coautoria": 1,
-   "votos": 981,
-   "presencas": 387,
-   "dias": 396,
-   "relatorias": 4
+   "votos": 992,
+   "presencas": 391,
+   "dias": 400,
+   "relatorias": 6
   },
   "141518": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 408,
-   "presencas": 225,
-   "dias": 274,
+   "votos": 414,
+   "presencas": 228,
+   "dias": 278,
    "relatorias": 3
   },
   "141516": {
    "principal": 1,
    "coautoria": 0,
-   "votos": 799,
-   "presencas": 370,
-   "dias": 405,
+   "votos": 811,
+   "presencas": 374,
+   "dias": 409,
    "relatorias": 57
   },
   "220650": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 976,
-   "presencas": 365,
-   "dias": 404,
-   "relatorias": 29
+   "votos": 988,
+   "presencas": 369,
+   "dias": 408,
+   "relatorias": 23
   },
   "178860": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 789,
-   "presencas": 383,
-   "dias": 405,
-   "relatorias": 35
+   "votos": 799,
+   "presencas": 387,
+   "dias": 409,
+   "relatorias": 36
   },
   "160517": {
    "principal": 1,
    "coautoria": 1,
-   "votos": 792,
-   "presencas": 319,
-   "dias": 405,
+   "votos": 803,
+   "presencas": 322,
+   "dias": 409,
    "relatorias": 7
   },
   "160558": {
    "principal": 0,
    "coautoria": 1,
-   "votos": 983,
-   "presencas": 356,
-   "dias": 405,
+   "votos": 995,
+   "presencas": 360,
+   "dias": 409,
    "relatorias": 0
   },
   "204492": {
    "principal": 0,
    "coautoria": 2,
-   "votos": 1019,
-   "presencas": 392,
-   "dias": 405,
-   "relatorias": 88
+   "votos": 1031,
+   "presencas": 396,
+   "dias": 409,
+   "relatorias": 94
   },
   "233592": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 200,
-   "presencas": 103,
-   "dias": 103,
+   "votos": 212,
+   "presencas": 107,
+   "dias": 107,
    "relatorias": 8
   },
   "220685": {
    "principal": 1,
    "coautoria": 0,
-   "votos": 976,
-   "presencas": 380,
-   "dias": 404,
+   "votos": 988,
+   "presencas": 384,
+   "dias": 408,
    "relatorias": 14
   },
   "74574": {
    "principal": 1,
    "coautoria": 0,
-   "votos": 965,
-   "presencas": 400,
-   "dias": 404,
+   "votos": 977,
+   "presencas": 404,
+   "dias": 408,
    "relatorias": 55
   },
   "74400": {
    "principal": 4,
    "coautoria": 1,
-   "votos": 498,
-   "presencas": 198,
-   "dias": 204,
+   "votos": 510,
+   "presencas": 202,
+   "dias": 208,
    "relatorias": 19
   },
   "141488": {
    "principal": 2,
    "coautoria": 3,
-   "votos": 57,
-   "presencas": 61,
-   "dias": 62,
+   "votos": 68,
+   "presencas": 64,
+   "dias": 66,
    "relatorias": 18
   },
   "220630": {
    "principal": 0,
    "coautoria": 2,
-   "votos": 908,
-   "presencas": 351,
-   "dias": 377,
+   "votos": 919,
+   "presencas": 355,
+   "dias": 381,
    "relatorias": 29
   },
   "220667": {
    "principal": 1,
    "coautoria": 2,
-   "votos": 963,
-   "presencas": 372,
-   "dias": 404,
+   "votos": 974,
+   "presencas": 376,
+   "dias": 408,
    "relatorias": 32
   },
   "122974": {
    "principal": 1,
    "coautoria": 1,
-   "votos": 779,
-   "presencas": 370,
-   "dias": 405,
+   "votos": 790,
+   "presencas": 374,
+   "dias": 409,
    "relatorias": 3
   },
   "204395": {
    "principal": 0,
    "coautoria": 1,
-   "votos": 645,
-   "presencas": 333,
-   "dias": 405,
+   "votos": 655,
+   "presencas": 337,
+   "dias": 409,
    "relatorias": 98
   },
   "122158": {
    "principal": 1,
    "coautoria": 3,
-   "votos": 595,
-   "presencas": 359,
-   "dias": 405,
+   "votos": 597,
+   "presencas": 360,
+   "dias": 409,
    "relatorias": 17
   },
   "160604": {
    "principal": 2,
    "coautoria": 3,
-   "votos": 922,
-   "presencas": 364,
-   "dias": 379,
+   "votos": 933,
+   "presencas": 368,
+   "dias": 383,
    "relatorias": 25
   },
   "204406": {
    "principal": 3,
    "coautoria": 0,
-   "votos": 934,
-   "presencas": 393,
-   "dias": 405,
-   "relatorias": 67
+   "votos": 945,
+   "presencas": 397,
+   "dias": 409,
+   "relatorias": 69
   },
   "161440": {
    "principal": 0,
    "coautoria": 2,
-   "votos": 1027,
-   "presencas": 398,
-   "dias": 404,
+   "votos": 1039,
+   "presencas": 402,
+   "dias": 408,
    "relatorias": 34
   },
   "204524": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 428,
-   "presencas": 385,
-   "dias": 405,
+   "votos": 433,
+   "presencas": 389,
+   "dias": 409,
    "relatorias": 12
   },
   "73486": {
    "principal": 2,
    "coautoria": 2,
-   "votos": 934,
-   "presencas": 387,
-   "dias": 405,
+   "votos": 946,
+   "presencas": 391,
+   "dias": 409,
    "relatorias": 61
   },
   "160601": {
    "principal": 0,
    "coautoria": 1,
-   "votos": 879,
-   "presencas": 361,
-   "dias": 405,
+   "votos": 891,
+   "presencas": 365,
+   "dias": 409,
    "relatorias": 46
   },
   "226075": {
    "principal": 1,
    "coautoria": 0,
-   "votos": 104,
-   "presencas": 55,
-   "dias": 58,
-   "relatorias": 4
+   "votos": 116,
+   "presencas": 59,
+   "dias": 62,
+   "relatorias": 5
   },
   "220533": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 983,
-   "presencas": 385,
-   "dias": 404,
-   "relatorias": 48
+   "votos": 995,
+   "presencas": 389,
+   "dias": 408,
+   "relatorias": 47
   },
   "204390": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 874,
-   "presencas": 375,
-   "dias": 405,
+   "votos": 884,
+   "presencas": 379,
+   "dias": 409,
    "relatorias": 44
   },
   "221338": {
    "principal": 1,
    "coautoria": 1,
-   "votos": 996,
-   "presencas": 395,
-   "dias": 403,
+   "votos": 1007,
+   "presencas": 399,
+   "dias": 407,
    "relatorias": 47
   },
   "160641": {
    "principal": 0,
    "coautoria": 1,
-   "votos": 335,
-   "presencas": 138,
-   "dias": 139,
+   "votos": 347,
+   "presencas": 142,
+   "dias": 143,
    "relatorias": 14
   },
   "220586": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 877,
-   "presencas": 380,
-   "dias": 404,
+   "votos": 888,
+   "presencas": 384,
+   "dias": 408,
    "relatorias": 55
   },
   "233594": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 274,
-   "presencas": 135,
-   "dias": 138,
+   "votos": 284,
+   "presencas": 139,
+   "dias": 142,
    "relatorias": 7
   },
   "220532": {
    "principal": 1,
    "coautoria": 0,
-   "votos": 811,
-   "presencas": 380,
-   "dias": 404,
-   "relatorias": 12
+   "votos": 820,
+   "presencas": 384,
+   "dias": 408,
+   "relatorias": 9
   },
   "220626": {
    "principal": 2,
    "coautoria": 0,
-   "votos": 945,
-   "presencas": 376,
-   "dias": 404,
-   "relatorias": 32
+   "votos": 956,
+   "presencas": 380,
+   "dias": 408,
+   "relatorias": 33
   },
   "204567": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 776,
-   "presencas": 355,
-   "dias": 405,
+   "votos": 787,
+   "presencas": 359,
+   "dias": 409,
    "relatorias": 7
   },
   "74084": {
    "principal": 1,
    "coautoria": 2,
-   "votos": 1069,
-   "presencas": 404,
-   "dias": 404,
-   "relatorias": 38
+   "votos": 1081,
+   "presencas": 408,
+   "dias": 408,
+   "relatorias": 39
   },
   "74161": {
    "principal": 4,
    "coautoria": 3,
-   "votos": 692,
-   "presencas": 381,
-   "dias": 405,
-   "relatorias": 44
+   "votos": 702,
+   "presencas": 385,
+   "dias": 409,
+   "relatorias": 45
   },
   "220606": {
    "principal": 1,
    "coautoria": 1,
-   "votos": 988,
-   "presencas": 388,
-   "dias": 404,
-   "relatorias": 61
+   "votos": 1000,
+   "presencas": 392,
+   "dias": 408,
+   "relatorias": 60
   },
   "178989": {
    "principal": 6,
    "coautoria": 2,
-   "votos": 706,
-   "presencas": 293,
-   "dias": 361,
+   "votos": 718,
+   "presencas": 297,
+   "dias": 365,
    "relatorias": 5
   },
   "153423": {
    "principal": 0,
    "coautoria": 2,
-   "votos": 662,
-   "presencas": 341,
-   "dias": 404,
+   "votos": 672,
+   "presencas": 345,
+   "dias": 408,
    "relatorias": 41
   },
   "73801": {
    "principal": 0,
    "coautoria": 3,
-   "votos": 1047,
-   "presencas": 385,
-   "dias": 405,
+   "votos": 1058,
+   "presencas": 388,
+   "dias": 409,
    "relatorias": 34
   },
   "175765": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 437,
-   "presencas": 197,
-   "dias": 206,
+   "votos": 449,
+   "presencas": 201,
+   "dias": 210,
    "relatorias": 5
   },
   "221329": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 493,
-   "presencas": 234,
-   "dias": 257,
-   "relatorias": 31
+   "votos": 504,
+   "presencas": 238,
+   "dias": 261,
+   "relatorias": 33
   },
   "220543": {
    "principal": 3,
    "coautoria": 0,
-   "votos": 1097,
-   "presencas": 404,
-   "dias": 404,
-   "relatorias": 220
+   "votos": 1108,
+   "presencas": 408,
+   "dias": 408,
+   "relatorias": 236
   },
   "73788": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 364,
-   "presencas": 183,
-   "dias": 193,
+   "votos": 375,
+   "presencas": 186,
+   "dias": 197,
    "relatorias": 2
   },
   "204362": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 656,
-   "presencas": 282,
-   "dias": 292,
+   "votos": 667,
+   "presencas": 286,
+   "dias": 296,
    "relatorias": 7
   },
   "220694": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 912,
-   "presencas": 385,
-   "dias": 404,
-   "relatorias": 10
+   "votos": 924,
+   "presencas": 389,
+   "dias": 408,
+   "relatorias": 9
   },
   "220633": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 735,
-   "presencas": 347,
-   "dias": 404,
+   "votos": 744,
+   "presencas": 351,
+   "dias": 408,
    "relatorias": 17
   },
   "204489": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 711,
-   "presencas": 263,
-   "dias": 278,
+   "votos": 723,
+   "presencas": 266,
+   "dias": 282,
    "relatorias": 0
   },
   "220693": {
    "principal": 0,
    "coautoria": 0,
    "votos": 802,
-   "presencas": 347,
-   "dias": 404,
+   "presencas": 349,
+   "dias": 408,
    "relatorias": 3
   },
   "220588": {
    "principal": 0,
    "coautoria": 2,
-   "votos": 1085,
-   "presencas": 387,
-   "dias": 404,
+   "votos": 1097,
+   "presencas": 391,
+   "dias": 408,
    "relatorias": 44
   },
   "220613": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 986,
-   "presencas": 365,
-   "dias": 404,
+   "votos": 998,
+   "presencas": 369,
+   "dias": 408,
    "relatorias": 18
   },
   "220624": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 1071,
-   "presencas": 397,
-   "dias": 404,
+   "votos": 1082,
+   "presencas": 401,
+   "dias": 408,
    "relatorias": 10
   },
   "220546": {
    "principal": 0,
    "coautoria": 1,
-   "votos": 1083,
-   "presencas": 401,
-   "dias": 404,
+   "votos": 1095,
+   "presencas": 405,
+   "dias": 408,
    "relatorias": 66
   },
   "230767": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 501,
-   "presencas": 192,
-   "dias": 203,
+   "votos": 513,
+   "presencas": 196,
+   "dias": 207,
    "relatorias": 39
   },
   "141531": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 927,
-   "presencas": 380,
-   "dias": 405,
-   "relatorias": 40
+   "votos": 939,
+   "presencas": 384,
+   "dias": 409,
+   "relatorias": 41
   },
   "220641": {
    "principal": 1,
    "coautoria": 0,
-   "votos": 1029,
-   "presencas": 391,
-   "dias": 404,
-   "relatorias": 24
+   "votos": 1041,
+   "presencas": 395,
+   "dias": 408,
+   "relatorias": 26
   },
   "141533": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 314,
-   "presencas": 136,
-   "dias": 138,
+   "votos": 326,
+   "presencas": 140,
+   "dias": 142,
    "relatorias": 13
   },
   "165470": {
    "principal": 0,
    "coautoria": 1,
-   "votos": 913,
-   "presencas": 373,
-   "dias": 404,
+   "votos": 925,
+   "presencas": 377,
+   "dias": 408,
    "relatorias": 31
   },
   "220695": {
    "principal": 0,
    "coautoria": 1,
-   "votos": 918,
-   "presencas": 383,
-   "dias": 404,
+   "votos": 928,
+   "presencas": 387,
+   "dias": 408,
    "relatorias": 226
   },
   "204480": {
    "principal": 1,
    "coautoria": 2,
-   "votos": 982,
-   "presencas": 403,
-   "dias": 405,
+   "votos": 993,
+   "presencas": 407,
+   "dias": 409,
    "relatorias": 52
   },
   "160629": {
    "principal": 1,
    "coautoria": 3,
-   "votos": 1039,
-   "presencas": 384,
-   "dias": 385,
-   "relatorias": 9
+   "votos": 1051,
+   "presencas": 388,
+   "dias": 389,
+   "relatorias": 8
   },
   "204525": {
    "principal": 0,
    "coautoria": 2,
-   "votos": 990,
-   "presencas": 391,
-   "dias": 405,
-   "relatorias": 24
+   "votos": 1002,
+   "presencas": 395,
+   "dias": 409,
+   "relatorias": 25
   },
   "178945": {
    "principal": 0,
    "coautoria": 2,
-   "votos": 101,
-   "presencas": 73,
-   "dias": 75,
+   "votos": 113,
+   "presencas": 77,
+   "dias": 79,
    "relatorias": 2
   },
   "220644": {
    "principal": 1,
    "coautoria": 0,
-   "votos": 933,
-   "presencas": 377,
-   "dias": 404,
-   "relatorias": 45
+   "votos": 945,
+   "presencas": 381,
+   "dias": 408,
+   "relatorias": 44
   },
   "220620": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 1018,
-   "presencas": 382,
-   "dias": 404,
+   "votos": 1030,
+   "presencas": 386,
+   "dias": 408,
    "relatorias": 5
   },
   "74371": {
    "principal": 0,
    "coautoria": 1,
-   "votos": 780,
-   "presencas": 386,
-   "dias": 405,
-   "relatorias": 36
+   "votos": 790,
+   "presencas": 390,
+   "dias": 409,
+   "relatorias": 35
   },
   "178887": {
    "principal": 2,
    "coautoria": 3,
-   "votos": 1009,
-   "presencas": 403,
-   "dias": 405,
-   "relatorias": 93
+   "votos": 1021,
+   "presencas": 407,
+   "dias": 409,
+   "relatorias": 96
   },
   "73604": {
    "principal": 0,
    "coautoria": 1,
-   "votos": 942,
-   "presencas": 377,
-   "dias": 381,
+   "votos": 954,
+   "presencas": 381,
+   "dias": 385,
    "relatorias": 7
   },
   "160635": {
    "principal": 1,
    "coautoria": 0,
-   "votos": 812,
-   "presencas": 330,
-   "dias": 380,
+   "votos": 824,
+   "presencas": 334,
+   "dias": 384,
    "relatorias": 11
   },
   "204535": {
    "principal": 2,
    "coautoria": 3,
-   "votos": 877,
-   "presencas": 372,
-   "dias": 405,
-   "relatorias": 127
+   "votos": 889,
+   "presencas": 376,
+   "dias": 409,
+   "relatorias": 129
   },
   "220631": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 963,
-   "presencas": 391,
-   "dias": 404,
+   "votos": 975,
+   "presencas": 395,
+   "dias": 408,
    "relatorias": 9
   },
   "204416": {
    "principal": 1,
    "coautoria": 1,
-   "votos": 1014,
-   "presencas": 389,
-   "dias": 405,
-   "relatorias": 87
+   "votos": 1026,
+   "presencas": 393,
+   "dias": 409,
+   "relatorias": 86
   },
   "160621": {
    "principal": 1,
    "coautoria": 1,
-   "votos": 74,
-   "presencas": 88,
-   "dias": 90,
+   "votos": 86,
+   "presencas": 92,
+   "dias": 94,
    "relatorias": 1
   },
   "204387": {
    "principal": 0,
    "coautoria": 2,
-   "votos": 1116,
-   "presencas": 404,
-   "dias": 405,
-   "relatorias": 21
+   "votos": 1128,
+   "presencas": 408,
+   "dias": 409,
+   "relatorias": 20
   },
   "220621": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 1065,
-   "presencas": 399,
-   "dias": 404,
+   "votos": 1077,
+   "presencas": 403,
+   "dias": 408,
    "relatorias": 42
   },
   "220618": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 985,
-   "presencas": 377,
-   "dias": 404,
-   "relatorias": 78
+   "votos": 997,
+   "presencas": 381,
+   "dias": 408,
+   "relatorias": 77
   },
   "220713": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 548,
-   "presencas": 258,
-   "dias": 276,
+   "votos": 559,
+   "presencas": 262,
+   "dias": 280,
    "relatorias": 3
   },
   "226837": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 697,
-   "presencas": 309,
-   "dias": 325,
+   "votos": 700,
+   "presencas": 310,
+   "dias": 329,
    "relatorias": 28
   },
   "73808": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 168,
-   "presencas": 101,
-   "dias": 114,
+   "votos": 179,
+   "presencas": 105,
+   "dias": 118,
    "relatorias": 3
   },
   "178933": {
    "principal": 2,
    "coautoria": 0,
-   "votos": 820,
-   "presencas": 379,
-   "dias": 405,
+   "votos": 830,
+   "presencas": 382,
+   "dias": 409,
    "relatorias": 27
   },
   "204557": {
    "principal": 1,
    "coautoria": 0,
-   "votos": 881,
-   "presencas": 400,
-   "dias": 405,
-   "relatorias": 101
+   "votos": 893,
+   "presencas": 404,
+   "dias": 409,
+   "relatorias": 105
   },
   "74356": {
    "principal": 0,
    "coautoria": 1,
-   "votos": 635,
-   "presencas": 301,
-   "dias": 366,
+   "votos": 645,
+   "presencas": 304,
+   "dias": 370,
    "relatorias": 12
   },
   "204360": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 955,
-   "presencas": 386,
-   "dias": 405,
-   "relatorias": 116
+   "votos": 966,
+   "presencas": 390,
+   "dias": 409,
+   "relatorias": 119
   },
   "204425": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 148,
-   "presencas": 118,
-   "dias": 136,
-   "relatorias": 43
+   "votos": 160,
+   "presencas": 122,
+   "dias": 140,
+   "relatorias": 45
   },
   "220569": {
    "principal": 1,
    "coautoria": 1,
-   "votos": 851,
-   "presencas": 371,
-   "dias": 404,
-   "relatorias": 73
+   "votos": 862,
+   "presencas": 375,
+   "dias": 408,
+   "relatorias": 79
   },
   "220651": {
    "principal": 4,
    "coautoria": 0,
-   "votos": 751,
-   "presencas": 357,
-   "dias": 404,
+   "votos": 759,
+   "presencas": 358,
+   "dias": 408,
    "relatorias": 17
   },
   "104552": {
    "principal": 0,
    "coautoria": 3,
-   "votos": 889,
-   "presencas": 396,
-   "dias": 404,
-   "relatorias": 53
+   "votos": 901,
+   "presencas": 400,
+   "dias": 408,
+   "relatorias": 59
   },
   "220643": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 61,
-   "presencas": 57,
-   "dias": 61,
+   "votos": 71,
+   "presencas": 61,
+   "dias": 65,
    "relatorias": 7
   },
   "178946": {
    "principal": 3,
    "coautoria": 4,
-   "votos": 794,
-   "presencas": 377,
-   "dias": 405,
+   "votos": 804,
+   "presencas": 381,
+   "dias": 409,
    "relatorias": 54
   },
   "178947": {
    "principal": 1,
    "coautoria": 3,
-   "votos": 579,
-   "presencas": 360,
-   "dias": 405,
+   "votos": 586,
+   "presencas": 364,
+   "dias": 409,
    "relatorias": 2
   },
   "92776": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 743,
-   "presencas": 353,
-   "dias": 405,
+   "votos": 753,
+   "presencas": 357,
+   "dias": 409,
    "relatorias": 8
   },
   "204534": {
    "principal": 6,
    "coautoria": 4,
-   "votos": 957,
-   "presencas": 383,
-   "dias": 405,
+   "votos": 968,
+   "presencas": 387,
+   "dias": 409,
    "relatorias": 96
   },
   "220682": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 944,
-   "presencas": 398,
-   "dias": 404,
+   "votos": 955,
+   "presencas": 402,
+   "dias": 408,
    "relatorias": 17
   },
   "204464": {
    "principal": 1,
    "coautoria": 4,
-   "votos": 731,
-   "presencas": 315,
-   "dias": 405,
-   "relatorias": 41
+   "votos": 743,
+   "presencas": 319,
+   "dias": 409,
+   "relatorias": 43
   },
   "220598": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 1024,
-   "presencas": 388,
-   "dias": 404,
-   "relatorias": 79
+   "votos": 1036,
+   "presencas": 392,
+   "dias": 408,
+   "relatorias": 78
   },
   "220560": {
    "principal": 0,
    "coautoria": 1,
-   "votos": 827,
-   "presencas": 363,
-   "dias": 380,
+   "votos": 836,
+   "presencas": 366,
+   "dias": 384,
    "relatorias": 19
   },
   "220597": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 927,
-   "presencas": 370,
-   "dias": 404,
-   "relatorias": 23
+   "votos": 939,
+   "presencas": 373,
+   "dias": 408,
+   "relatorias": 24
   },
   "143084": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 305,
-   "presencas": 138,
-   "dias": 139,
-   "relatorias": 16
+   "votos": 317,
+   "presencas": 142,
+   "dias": 143,
+   "relatorias": 17
   },
   "220684": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 800,
-   "presencas": 346,
-   "dias": 404,
-   "relatorias": 35
+   "votos": 812,
+   "presencas": 350,
+   "dias": 408,
+   "relatorias": 36
   },
   "160976": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 895,
-   "presencas": 366,
-   "dias": 405,
+   "votos": 906,
+   "presencas": 370,
+   "dias": 409,
    "relatorias": 2
   },
   "178934": {
    "principal": 2,
    "coautoria": 1,
-   "votos": 958,
-   "presencas": 365,
-   "dias": 405,
-   "relatorias": 85
+   "votos": 970,
+   "presencas": 369,
+   "dias": 409,
+   "relatorias": 84
   },
   "157130": {
    "principal": 2,
    "coautoria": 3,
-   "votos": 896,
-   "presencas": 375,
-   "dias": 405,
+   "votos": 907,
+   "presencas": 379,
+   "dias": 409,
    "relatorias": 69
   },
   "160610": {
    "principal": 0,
    "coautoria": 3,
-   "votos": 891,
-   "presencas": 383,
-   "dias": 405,
+   "votos": 902,
+   "presencas": 387,
+   "dias": 409,
    "relatorias": 5
   },
   "74376": {
    "principal": 1,
    "coautoria": 1,
-   "votos": 929,
-   "presencas": 371,
-   "dias": 405,
+   "votos": 940,
+   "presencas": 375,
+   "dias": 409,
    "relatorias": 9
   },
   "204396": {
    "principal": 2,
    "coautoria": 0,
-   "votos": 664,
-   "presencas": 359,
-   "dias": 405,
+   "votos": 673,
+   "presencas": 363,
+   "dias": 409,
    "relatorias": 26
   },
   "137070": {
    "principal": 1,
    "coautoria": 2,
-   "votos": 798,
-   "presencas": 318,
-   "dias": 373,
-   "relatorias": 15
+   "votos": 810,
+   "presencas": 322,
+   "dias": 377,
+   "relatorias": 14
   },
   "141555": {
    "principal": 4,
    "coautoria": 3,
-   "votos": 731,
-   "presencas": 324,
-   "dias": 405,
+   "votos": 741,
+   "presencas": 328,
+   "dias": 409,
    "relatorias": 42
   },
   "160591": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 802,
-   "presencas": 333,
-   "dias": 404,
+   "votos": 814,
+   "presencas": 337,
+   "dias": 408,
    "relatorias": 1
   },
   "178992": {
    "principal": 1,
    "coautoria": 1,
-   "votos": 908,
-   "presencas": 384,
-   "dias": 405,
+   "votos": 919,
+   "presencas": 388,
+   "dias": 409,
    "relatorias": 29
   },
   "91228": {
    "principal": 0,
    "coautoria": 1,
-   "votos": 1075,
-   "presencas": 389,
-   "dias": 404,
+   "votos": 1087,
+   "presencas": 393,
+   "dias": 408,
    "relatorias": 31
   },
   "160569": {
    "principal": 0,
    "coautoria": 3,
-   "votos": 859,
-   "presencas": 360,
-   "dias": 405,
+   "votos": 871,
+   "presencas": 364,
+   "dias": 409,
    "relatorias": 20
   },
   "160518": {
    "principal": 0,
    "coautoria": 2,
-   "votos": 856,
-   "presencas": 395,
-   "dias": 405,
-   "relatorias": 43
+   "votos": 858,
+   "presencas": 398,
+   "dias": 409,
+   "relatorias": 51
   },
   "74043": {
    "principal": 0,
    "coautoria": 2,
-   "votos": 669,
-   "presencas": 337,
-   "dias": 405,
+   "votos": 681,
+   "presencas": 341,
+   "dias": 409,
    "relatorias": 1
   },
   "224333": {
    "principal": 0,
    "coautoria": 1,
-   "votos": 927,
-   "presencas": 374,
-   "dias": 391,
+   "votos": 939,
+   "presencas": 378,
+   "dias": 395,
    "relatorias": 0
   },
   "74044": {
    "principal": 0,
    "coautoria": 1,
-   "votos": 755,
-   "presencas": 338,
-   "dias": 359,
+   "votos": 767,
+   "presencas": 342,
+   "dias": 363,
    "relatorias": 6
   },
   "220564": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 642,
-   "presencas": 279,
-   "dias": 381,
+   "votos": 654,
+   "presencas": 283,
+   "dias": 385,
    "relatorias": 24
   },
   "220660": {
    "principal": 1,
    "coautoria": 0,
-   "votos": 691,
-   "presencas": 319,
-   "dias": 335,
+   "votos": 701,
+   "presencas": 323,
+   "dias": 339,
    "relatorias": 7
   },
   "230768": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 504,
-   "presencas": 197,
-   "dias": 203,
-   "relatorias": 20
+   "votos": 516,
+   "presencas": 201,
+   "dias": 207,
+   "relatorias": 23
   },
   "220536": {
    "principal": 1,
    "coautoria": 0,
-   "votos": 982,
-   "presencas": 388,
-   "dias": 404,
-   "relatorias": 51
+   "votos": 994,
+   "presencas": 392,
+   "dias": 408,
+   "relatorias": 50
   },
   "204559": {
    "principal": 1,
    "coautoria": 1,
-   "votos": 807,
-   "presencas": 351,
-   "dias": 380,
-   "relatorias": 56
+   "votos": 819,
+   "presencas": 355,
+   "dias": 384,
+   "relatorias": 54
   },
   "160632": {
    "principal": 3,
    "coautoria": 1,
-   "votos": 837,
-   "presencas": 347,
-   "dias": 405,
+   "votos": 849,
+   "presencas": 351,
+   "dias": 409,
    "relatorias": 14
   },
   "220558": {
    "principal": 0,
    "coautoria": 1,
-   "votos": 991,
-   "presencas": 395,
-   "dias": 404,
-   "relatorias": 93
+   "votos": 1003,
+   "presencas": 399,
+   "dias": 408,
+   "relatorias": 86
   },
   "204517": {
    "principal": 2,
    "coautoria": 2,
-   "votos": 459,
-   "presencas": 351,
-   "dias": 405,
-   "relatorias": 72
+   "votos": 467,
+   "presencas": 355,
+   "dias": 409,
+   "relatorias": 71
   },
   "160592": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 900,
-   "presencas": 373,
-   "dias": 405,
+   "votos": 912,
+   "presencas": 377,
+   "dias": 409,
    "relatorias": 12
   },
   "220592": {
    "principal": 0,
    "coautoria": 0,
-   "votos": 867,
-   "presencas": 384,
-   "dias": 404,
+   "votos": 878,
+   "presencas": 388,
+   "dias": 408,
    "relatorias": 6
   },
   "220552": {
    "principal": 0,
    "coautoria": 2,
-   "votos": 1087,
-   "presencas": 401,
-   "dias": 404,
+   "votos": 1098,
+   "presencas": 405,
+   "dias": 408,
    "relatorias": 41
   }
  }
