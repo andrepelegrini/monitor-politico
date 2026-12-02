@@ -1,36 +1,15 @@
 {
- "coletado_em": "2026-11-30T22:11:46+00:00",
+ "coletado_em": "2026-12-02T06:44:23+00:00",
  "periodo": {
-  "votacoes_desde": "2026-10-31",
-  "pauta_ate": "2026-12-06"
+  "votacoes_desde": "2026-11-02",
+  "pauta_ate": "2026-12-08"
  },
  "pauta": [
   {
-   "casa": "Senado",
-   "data_hora": "2026-12-01T14:00",
-   "sessao": "Sessão deliberativa ordinária",
-   "itens": [
-    {
-     "chave": "PEC 1/2025",
-     "ementa": "Altera a Constituição Federal para garantir que os recursos transferidos pela União ao Fundo Constitucional do Distrito Federal (FCDF) sejam corrigidos anualmente pela variação da receita corrente líquida (RCL) da União.",
-     "fase": null
-    },
-    {
-     "chave": "PL 6461/2019",
-     "ementa": "Institui o Estatuto do Aprendiz; e altera a Consolidação das Leis do Trabalho, aprovada pelo Decreto-Lei nº 5.452, de 1º de maio de 1943 (CLT), e as Leis nºs 6.019, de 3 de janeiro de 1974, e 14.601, de 19 de junho de 2023.",
-     "fase": null
-    },
-    {
-     "chave": "PL 2896/2022",
-     "ementa": "Altera a Lei nº 13.303, de 30 de junho de 2016, para dispor sobre as vedações a serem observadas na indicação de pessoas para o conselho de administração e para a diretoria das estatais e sobre os gastos com publicidade e patrocínio da empresa pública e da sociedade de economia mista e suas subsidiárias, e a Lei nº 9.986, de 18 de julho de 2000, para dispor sobre as vedações a serem observadas na indicação de pessoas para o conselho diretor ou a diretoria colegiada das agências reguladoras.",
-     "fase": null
-    },
-    {
-     "chave": "PL 3446/2019",
-     "ementa": "Altera a Lei nº 13.830, de 13 de maio de 2019, para autorizar a inclusão da equoterapia entre as práticas previstas na Política Nacional de Práticas Integrativas e Complementares (PNPIC), no âmbito do Sistema Único de Saúde (SUS).",
-     "fase": "Discussão, em turno único"
-    }
-   ]
+   "casa": "Câmara",
+   "data_hora": "2026-12-02T13:55",
+   "sessao": "Sessão Deliberativa",
+   "itens": []
   },
   {
    "casa": "Senado",
@@ -579,8 +558,8 @@
     "Relações Internacionais e Comércio Exterior"
    ],
    "situacao": {
-    "descricao": "Aguardando Autógrafos na Mesa",
-    "data": "2026-11-26",
+    "descricao": "Aguardando Apreciação pelo Senado Federal",
+    "data": "2026-12-01",
     "casa": "Câmara",
     "norma": null
    },
@@ -662,8 +641,8 @@
     "Relações Internacionais e Comércio Exterior"
    ],
    "situacao": {
-    "descricao": "Aguardando Autógrafos na Mesa",
-    "data": "2026-11-26",
+    "descricao": "Aguardando Apreciação pelo Senado Federal",
+    "data": "2026-12-01",
     "casa": "Câmara",
     "norma": null
    },
@@ -3309,8 +3288,8 @@
     "Homenagens e Datas Comemorativas"
    ],
    "situacao": {
-    "descricao": "Aguardando Autógrafos na Mesa",
-    "data": "2026-11-24",
+    "descricao": "Aguardando Apreciação pelo Senado Federal",
+    "data": "2026-12-01",
     "casa": "Câmara",
     "norma": null
    },
@@ -6622,8 +6601,8 @@
     "Direitos Humanos e Minorias"
    ],
    "situacao": {
-    "descricao": "Aguardando Autógrafos na Mesa",
-    "data": "2026-11-25",
+    "descricao": "Aguardando Apreciação pelo Senado Federal",
+    "data": "2026-12-01",
     "casa": "Câmara",
     "norma": null
    },
@@ -6703,8 +6682,8 @@
     "Saúde"
    ],
    "situacao": {
-    "descricao": "Aguardando Autógrafos na Mesa",
-    "data": "2026-11-24",
+    "descricao": "Aguardando Apreciação pelo Senado Federal",
+    "data": "2026-12-01",
     "casa": "Câmara",
     "norma": null
    },
@@ -7333,8 +7312,8 @@
     "Finanças Públicas e Orçamento"
    ],
    "situacao": {
-    "descricao": "Aguardando Autógrafos na Mesa",
-    "data": "2026-11-25",
+    "descricao": "Aguardando Apreciação pelo Senado Federal",
+    "data": "2026-12-01",
     "casa": "Câmara",
     "norma": null
    },
@@ -7388,8 +7367,8 @@
     "Educação"
    ],
    "situacao": {
-    "descricao": "Aguardando Autógrafos na Mesa",
-    "data": "2026-11-25",
+    "descricao": "Aguardando Apreciação pelo Senado Federal",
+    "data": "2026-12-01",
     "casa": "Câmara",
     "norma": null
    },
@@ -10585,8 +10564,8 @@
     "Direito Penal e Processual Penal"
    ],
    "situacao": {
-    "descricao": "Aguardando Autógrafos na Mesa",
-    "data": "2026-11-25",
+    "descricao": "Aguardando Apreciação pelo Senado Federal",
+    "data": "2026-12-01",
     "casa": "Câmara",
     "norma": null
    },
@@ -10937,8 +10916,8 @@
     "Saúde"
    ],
    "situacao": {
-    "descricao": "Aguardando Envio ao Senado Federal",
-    "data": "2026-11-24",
+    "descricao": "Aguardando Apreciação pelo Senado Federal",
+    "data": "2026-12-01",
     "casa": "Câmara",
     "norma": null
    },
