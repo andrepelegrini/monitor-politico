@@ -1909,6 +1909,16 @@
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-11-18T17:46:06+00:00"
   },
+  "PEC 1/2025": {
+   "assuntos": [
+    "Orçamento e regras fiscais",
+    "Polícias e segurança pública",
+    "Servidores e órgãos públicos"
+   ],
+   "fonte_hash": "52c809d5efc6c64a",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-03T11:10:16+00:00"
+  },
   "PEC 137/2019": {
    "assuntos": [
     "Escolas e educação básica"
@@ -3750,6 +3760,16 @@
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-11-19T18:07:36+00:00"
   },
+  "PL 2632/2026": {
+   "assuntos": [
+    "Mulheres",
+    "Empresas, crédito e dívidas",
+    "Trabalho e emprego"
+   ],
+   "fonte_hash": "b8abd9b2d78f4bd7",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-03T11:10:16+00:00"
+  },
   "PL 265/2020": {
    "assuntos": [
     "SUS e atendimento",
@@ -3850,6 +3870,16 @@
    "fonte_hash": "6dbd67f3a56bbe97",
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-11-18T17:46:48+00:00"
+  },
+  "PL 2726/2022": {
+   "assuntos": [
+    "Programas sociais",
+    "Trabalho e emprego",
+    "Cultura"
+   ],
+   "fonte_hash": "baa0a8ac5c2a238a",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-03T11:10:16+00:00"
   },
   "PL 2736/2019": {
    "assuntos": [
@@ -4628,6 +4658,14 @@
    "fonte_hash": "6787ab250ad74d9b",
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-11-18T17:47:05+00:00"
+  },
+  "PL 3402/2026": {
+   "assuntos": [
+    "Outros assuntos"
+   ],
+   "fonte_hash": "6439254d9c3d67b6",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-03T11:10:16+00:00"
   },
   "PL 3420/2024": {
    "assuntos": [
@@ -6127,6 +6165,16 @@
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-11-18T17:47:37+00:00"
   },
+  "PL 4909/2026": {
+   "assuntos": [
+    "Crianças e adolescentes",
+    "Crimes e penas",
+    "Outros assuntos"
+   ],
+   "fonte_hash": "81f64cb55043729d",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-03T11:10:16+00:00"
+  },
   "PL 4911/2023": {
    "assuntos": [
     "Trabalho e emprego"
@@ -6291,6 +6339,16 @@
    "fonte_hash": "9b56aee4e953b15a",
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-11-18T17:47:46+00:00"
+  },
+  "PL 5072/2026": {
+   "assuntos": [
+    "Transporte e trânsito",
+    "Escolas e educação básica",
+    "Programas sociais"
+   ],
+   "fonte_hash": "152226e99445e17f",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-03T11:10:16+00:00"
   },
   "PL 5086/2023": {
    "assuntos": [
@@ -6577,6 +6635,16 @@
    "fonte_hash": "275b897ba0e56160",
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-11-18T17:47:55+00:00"
+  },
+  "PL 5621/2023": {
+   "assuntos": [
+    "Moradia e saneamento",
+    "Crianças e adolescentes",
+    "SUS e atendimento"
+   ],
+   "fonte_hash": "f7bd4680e81ed02e",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-03T11:10:16+00:00"
   },
   "PL 5649/2019": {
    "assuntos": [
@@ -7929,6 +7997,16 @@
    "fonte_hash": "626bfcb67ff8b80e",
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-11-18T17:48:23+00:00"
+  },
+  "PLP 150/2022": {
+   "assuntos": [
+    "Meio ambiente e clima",
+    "Empresas, crédito e dívidas",
+    "Agricultura e pesca"
+   ],
+   "fonte_hash": "07d72cd7071df1d5",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-03T11:10:16+00:00"
   },
   "PLP 153/2015": {
    "assuntos": [

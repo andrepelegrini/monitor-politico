@@ -444,6 +444,21 @@
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-11-11T17:03:59+00:00"
   },
+  "PEC 34/2024": {
+   "titulo": "Primeira infância na Constituição e transparência dos gastos públicos",
+   "o_que_muda": "Inclui a expressão \"desde a primeira infância\" no artigo 227 da Constituição, que trata dos direitos prioritários de crianças, adolescentes e jovens. Cria o artigo 230-A, que obriga União, Estados, Distrito Federal e Municípios a divulgar todo ano os valores previstos e gastos em ações para cada grupo da população, incluindo primeira infância e mulher. A divulgação deve ser detalhada por público e em linguagem clara. Uma lei federal vai regulamentar o tema.",
+   "quem_e_afetado": "Crianças desde a primeira infância, adolescentes e jovens, além dos governos federal, estaduais, distrital e municipais, que passam a ter de divulgar os gastos por público-alvo.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 11561,
+    "saida": 300
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "6205575718d27dab",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-03T11:09:26+00:00"
+  },
   "PEC 37/2022": {
    "titulo": "Guardas municipais e agentes de trânsito na segurança pública",
    "o_que_muda": "Inclui as guardas ou polícias municipais e os agentes de trânsito entre os órgãos de segurança pública da Constituição. Os Municípios poderão criar guardas ou polícias municipais para proteger bens e serviços, fazer policiamento ostensivo local e comunitário e apoiar outros órgãos. Os Municípios poderão mudar por lei o nome da guarda, e as vagas serão preenchidas só por concurso ou pela transformação dos cargos atuais.",
@@ -747,6 +762,21 @@
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-11-19T18:06:58+00:00"
   },
+  "PL 2427/2026": {
+   "titulo": "Fundos regionais poderão dar garantia a empréstimos para projetos de infraestrutura",
+   "o_que_muda": "Os fundos constitucionais de financiamento (Norte, Nordeste e Centro-Oeste) e o Fundo de Desenvolvimento do Nordeste (FDNE) poderão oferecer garantias a empréstimos para projetos estruturantes. Hoje esses fundos concedem financiamentos diretamente. Pelo texto, também poderão cobrir riscos por instrumentos garantidores, inclusive participando de fundo garantidor. A lei entra em vigor na data da publicação.",
+   "quem_e_afetado": "Empresas que executam empreendimentos de infraestrutura econômica e buscam crédito, e os fundos regionais que passam a poder oferecer garantias. A proposta menciona especialmente a região Nordeste.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 2530,
+    "saida": 304
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "76c92a0f29f247e0",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-03T11:09:30+00:00"
+  },
   "PL 2475/2025": {
    "titulo": "Maus-tratos a animais com morte passam a ser crime hediondo",
    "o_que_muda": "O projeto inclui na Lei dos Crimes Hediondos o crime de maus-tratos aos animais, quando o animal morrer. O crime está previsto no art. 32 da Lei 9.605/1998 (Lei de Crimes Ambientais). A lei passaria a valer na data de sua publicação.",
@@ -777,6 +807,51 @@
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-11-19T18:07:02+00:00"
   },
+  "PL 2632/2026": {
+   "titulo": "Política nacional de apoio econômico e empreendedorismo para mulheres",
+   "o_que_muda": "Cria a política \"Mulheres em Movimento\", com auxílio de até R$ 3.242,00 por mulher, crédito, garantias e capacitação para empreendedoras. Programas de crédito com recursos ou garantia da União deverão destinar ao menos 50% do volume a mulheres e empresas lideradas por elas. Recusar ou piorar crédito por ser mulher passa a ser prática abusiva. Muda também regras do BPC, do Pronampe e de licitações.",
+   "quem_e_afetado": "Mulheres empreendedoras, agricultoras familiares, cooperativas e microempresas com receita até o limite da microempresa, e mulheres em situação de violência. Também bancos, Sebrae e beneficiárias do BPC.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 19657,
+    "saida": 299
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "bad05a3dd4c2bbb6",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-03T11:09:04+00:00"
+  },
+  "PL 2653/2026": {
+   "titulo": "Prêmio de R$ 500 mil às jogadoras da Seleção na Copa do Mundo Feminina de 1995",
+   "o_que_muda": "Autoriza o pagamento de prêmio de R$ 500 mil, em parcela única, a cada jogadora da seleção brasileira que participou da Copa do Mundo Feminina FIFA 1995, titular ou reserva. O pagamento depende de haver dinheiro disponível no orçamento e cabe ao Ministério do Esporte. Se a jogadora tiver morrido, os herdeiros previstos em lei podem receber a parte que lhes cabe, mediante alvará judicial, sem inventário.",
+   "quem_e_afetado": "As jogadoras, titulares ou reservas, que participaram da Copa de 1995 e, em caso de morte, seus herdeiros. O Ministério do Esporte fica responsável pelo pagamento, com recursos do seu orçamento.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 1656,
+    "saida": 327
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "0c4b12b53351d9e5",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-03T11:09:41+00:00"
+  },
+  "PL 2726/2022": {
+   "titulo": "Política nacional de centros de convivência e economia solidária",
+   "o_que_muda": "Cria a Política Nacional de Convivência Sociocultural e Economia Solidária (PNCS), de adesão voluntária, para centros de convivência com oficinas gratuitas de arte, cultura, esporte e geração de renda. Os centros ficam no SUS, em espaços públicos de acesso livre, com equipes de várias profissões, e podem receber recursos de fundos públicos e firmar convênios. Autoriza o Executivo a instituir o Imposto sobre Grandes Fortunas para financiar a política. A lei vale desde a publicação.",
+   "quem_e_afetado": "Municípios e o Distrito Federal que aderirem, profissionais de saúde, cultura e educação das equipes e pessoas atendidas, sobretudo em vulnerabilidade social ou de saúde.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 9408,
+    "saida": 307
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "2b92eb5bd357e5d3",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-03T11:09:08+00:00"
+  },
   "PL 2819/2020": {
    "titulo": "Saúde da população negra em epidemias, pandemias e calamidade pública",
    "o_que_muda": "União, estados e municípios deverão adotar medidas para garantir equidade no atendimento à saúde da população negra em epidemias, surtos e calamidade pública. Entre as medidas: registrar raça/cor em fichas e boletins de saúde, incluir doenças mais frequentes nessa população nos protocolos e fazer busca ativa de pessoas de risco. O governo federal deverá regulamentar a lei em até 15 dias após a publicação.",
@@ -791,6 +866,21 @@
    "fonte_hash": "7385a774b88bf37e",
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-11-19T18:07:06+00:00"
+  },
+  "PL 2826/2024": {
+   "titulo": "Crime de usar drone ou barco remoto em ataque e de pilotar aeronave sem licença",
+   "o_que_muda": "Cria pena de 2 a 5 anos de reclusão para quem adquire, prepara ou usa aeronave ou embarcação controlada remotamente para disparar arma de fogo ou lançar explosivo. Inclui drones no crime de pôr em perigo embarcação ou aeronave, com multa se houver vantagem econômica ou ato de violência. Torna crime, com detenção de 6 meses a 1 ano ou multa, dirigir aeronave sem a licença exigida ou com licença cassada. Revoga os artigos 33 e 35 da Lei de Contravenções Penais.",
+   "quem_e_afetado": "Pessoas que usam drones, aeronaves ou embarcações controladas remotamente em atos de violência, e quem pilota aeronave, inclusive por controle remoto, sem a licença exigida.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 5348,
+    "saida": 331
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "6306d47ecdef1e85",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-03T11:09:45+00:00"
   },
   "PL 2829/2024": {
    "titulo": "Dá o nome de Viaduto Severo Eulálio Filho a viaduto da BR-343 em Teresina",
@@ -870,6 +960,21 @@
    "modelo": "claude-opus-5-5",
    "gerado_em": "2026-11-10T12:17:45+00:00"
   },
+  "PL 3402/2026": {
+   "titulo": "Juros mais baixos (TR) em financiamentos do BNDES para inovação e digitalização",
+   "o_que_muda": "Permite que recursos do FAT usados pelo BNDES em financiamentos à inovação e à digitalização sejam remunerados pela Taxa Referencial (TR). O Conselho Monetário Nacional define os critérios de elegibilidade. Até 2029, as aprovações com TR ficam limitadas a 1,5% do saldo dos recursos repassados ao BNDES pelo FAT a cada ano, percentual que o Conselho pode ampliar.",
+   "quem_e_afetado": "Empresas que buscam financiamento do BNDES para inovação e digitalização, o BNDES, o Conselho Monetário Nacional e o Fundo de Amparo ao Trabalhador (FAT), cujos recursos são usados nas operações.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 2866,
+    "saida": 302
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "0a11df5b0575fced",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-03T11:09:22+00:00"
+  },
   "PL 3446/2019": {
    "titulo": "Equoterapia no SUS mediante prescrição médica",
    "o_que_muda": "O projeto determina que o SUS forneça equoterapia (terapia com uso de cavalos) quando houver prescrição médica de acordo com os Protocolos Clínicos e Diretrizes Terapêuticas do Ministério da Saúde. Para isso, acrescenta o artigo 3º-A à Lei nº 13.830/2019. A lei passaria a valer 180 dias após a publicação.",
@@ -908,6 +1013,21 @@
    "fonte_hash": "0df1e02eb54fcc14",
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-11-23T21:03:08+00:00"
+  },
+  "PL 3716/2026": {
+   "titulo": "Revoga regra que põe só nos geradores o custo de baterias no sistema elétrico",
+   "o_que_muda": "Revoga o § 6º do art. 3º-A da Lei nº 10.848/2004, que trata da alocação de custos de sistemas de armazenamento de energia, como baterias. Segundo a justificação, esse dispositivo atribui o custo apenas aos geradores de energia. Com a revogação, vale o caput do art. 3º-A, que prevê o rateio desses custos entre os usuários finais de energia elétrica e os geradores. A lei entraria em vigor na data de sua publicação.",
+   "quem_e_afetado": "Geradores de energia elétrica e usuários finais (consumidores) de energia, que passariam a dividir os custos conforme o caput do art. 3º-A. Também investidores em sistemas de armazenamento de energia.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 3876,
+    "saida": 301
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "7bf7e01c1a436434",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-03T11:09:49+00:00"
   },
   "PL 3944/2023": {
    "titulo": "Crise climática e saúde da população negra no Estatuto da Igualdade Racial",
@@ -1023,6 +1143,21 @@
    "modelo": "claude-opus-5-5",
    "gerado_em": "2026-11-10T12:18:16+00:00"
   },
+  "PL 4675/2025": {
+   "titulo": "Regras de concorrência para grandes plataformas digitais e novo órgão no Cade",
+   "o_que_muda": "O projeto cria a Superintendência de Mercados Digitais no Cade para designar grandes plataformas digitais como de \"relevância sistêmica\" e impor a elas obrigações especiais. Só podem ser designados grupos com faturamento anual acima de R$ 50 bilhões no mundo ou de R$ 5 bilhões no Brasil. A designação vale por até dez anos, e as obrigações começam 60 dias após a decisão. Descumprir as obrigações gera as sanções da lei de defesa da concorrência.",
+   "quem_e_afetado": "Grandes empresas de plataformas digitais que atingirem os limites de faturamento, seus usuários empresariais e finais, e o Cade. Outros órgãos federais também podem pedir a abertura dos processos.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 17487,
+    "saida": 311
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "6d24d7cf2d6ecd72",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-03T11:09:53+00:00"
+  },
   "PL 4724/2024": {
    "titulo": "Pena em dobro para compra de votos feita por organização criminosa",
    "o_que_muda": "A pena dos crimes do art. 299 do Código Eleitoral passa a ser aplicada em dobro quando eles forem cometidos no âmbito de associação ou organização criminosa. Esse artigo proíbe dar, oferecer, prometer, solicitar ou receber dinheiro ou outra vantagem para obter voto ou abstenção. A lei entraria em vigor na data de sua publicação.",
@@ -1037,6 +1172,21 @@
    "fonte_hash": "4212f5c294a24480",
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-11-11T17:02:13+00:00"
+  },
+  "PL 4754/2024": {
+   "titulo": "Perda automática de cargo público em condenação por estupro de vulnerável",
+   "o_que_muda": "Quem for condenado por estupro de vulnerável perde automaticamente o cargo, a função pública ou o mandato eletivo. Hoje, a perda só ocorre se o juiz a determinar expressamente na sentença e se forem atendidas condições, como pena superior a 4 anos em geral. A mudança é feita com a inclusão de um parágrafo (§ 3º) no artigo 92 do Código Penal. A lei passa a valer na data de sua publicação.",
+   "quem_e_afetado": "Servidores públicos, ocupantes de função pública e detentores de mandato eletivo condenados por estupro de vulnerável. Também atinge juízes, que não precisariam mais determinar a perda na sentença.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 2299,
+    "saida": 283
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "3dd968423190c88e",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-03T11:09:57+00:00"
   },
   "PL 479/2015": {
    "titulo": "Educação em tempo integral na educação infantil, no fundamental e no médio",
@@ -1068,6 +1218,21 @@
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-11-19T18:07:21+00:00"
   },
+  "PL 4909/2026": {
+   "titulo": "Fim do vínculo de filiação e da pensão para pais que abandonam ou agridem filhos",
+   "o_que_muda": "Permite que o filho maior de idade peça à Justiça o fim do vínculo de filiação com o pai ou a mãe que praticou abandono afetivo grave, violência ou abuso. Para menores ou incapazes, o pedido cabe ao Ministério Público. Reconhecido o fim do vínculo, acaba o direito a alimentos entre os dois e a sentença é averbada no registro de nascimento. A lei valeria desde a publicação.",
+   "quem_e_afetado": "Filhos, de qualquer idade, que sofreram abandono afetivo grave, violência ou abuso de pai ou mãe, e os pais acusados dessas condutas. Também envolve o Ministério Público, a Justiça e os cartórios de registro civil.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 6794,
+    "saida": 303
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "b5d2bcee942e65dc",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-03T11:08:59+00:00"
+  },
   "PL 4921/2026": {
    "titulo": "Aumento de 14 para 18 desembargadores no TRT da 18ª Região (Goiás)",
    "o_que_muda": "O Tribunal Regional do Trabalho da 18ª Região, em Goiânia, passa a ter 18 desembargadores. Para isso, 7 cargos vagos de juiz do trabalho substituto viram 4 cargos de desembargador. As sobras do orçamento criam 5 cargos em comissão CJ-3 e 3 funções comissionadas (1 FC-6 e 2 FC-5). As despesas saem do orçamento já destinado ao tribunal.",
@@ -1097,6 +1262,21 @@
    "fonte_hash": "48ac013daae75780",
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-11-12T17:32:33+00:00"
+  },
+  "PL 5072/2026": {
+   "titulo": "Passe Enem: transporte público gratuito nos dias de prova, pago pela União",
+   "o_que_muda": "Cria o Passe Enem, que garante transporte público coletivo gratuito aos inscritos no Enem nos dias de prova, inclusive de reaplicação. O benefício cobre uma viagem de ida e uma de volta por dia, em ônibus, metrô, trem e barcos municipais, metropolitanos e interestaduais urbanos, com uso mínimo de 4 horas antes e 4 horas depois das provas. A União paga os custos, sem contrapartida de estados e municípios. A lei vale 180 dias após publicada.",
+   "quem_e_afetado": "Participantes do Enem com inscrição confirmada, sem exigência de renda ou matrícula. Também estados, Distrito Federal, municípios, operadoras de transporte e a União, responsável pelo custeio.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 7823,
+    "saida": 312
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "7b793e27cc21d385",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-03T11:09:17+00:00"
   },
   "PL 5127/2026": {
    "titulo": "Romaria do Divino Pai Eterno é reconhecida como cultura nacional",
@@ -1155,6 +1335,21 @@
    "modelo": "claude-opus-5-5",
    "gerado_em": "2026-11-10T12:21:44+00:00"
   },
+  "PL 5621/2023": {
+   "titulo": "Prioridade no Minha Casa, Minha Vida para famílias com crianças ou adolescentes com câncer",
+   "o_que_muda": "Inclui no artigo 8º da Lei 14.620/2023 uma nova categoria de prioridade no Minha Casa, Minha Vida: famílias que incluam crianças ou adolescentes com câncer. A lei já prevê prioridade separada para famílias com crianças e adolescentes e para famílias com pessoas com câncer. A nova regra entraria em vigor 180 dias após a publicação.",
+   "quem_e_afetado": "Famílias que tenham criança ou adolescente com câncer e buscam moradia no Minha Casa, Minha Vida, além de outras famílias que concorrem às vagas do programa.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 2255,
+    "saida": 267
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "a60e9d64c0678078",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-03T11:08:55+00:00"
+  },
   "PL 5649/2026": {
    "titulo": "Ajuda a produtores de cana do Nordeste e crédito para renovar caminhões e ônibus",
    "o_que_muda": "Autoriza o governo federal a pagar, em 2026, R$ 12 por tonelada de cana entregue a usinas do Nordeste na safra 2025/2026 a produtores independentes. Quem tem participação na usina compradora fica de fora. O projeto também autoriza até R$ 14,5 bilhões, via BNDES, em empréstimos para comprar caminhões, ônibus e implementos, e até R$ 10 bilhões do fundo de ciência (FNDCT) para financiar máquinas agrícolas inovadoras nacionais. Ainda inclui no seguro de crédito do governo (FGE) operações internas da aviação civil.",
@@ -1172,6 +1367,21 @@
    "fonte_hash": "d3f725cffc1b33e8",
    "modelo": "claude-opus-5-5",
    "gerado_em": "2026-11-10T12:17:10+00:00"
+  },
+  "PL 5742/2026": {
+   "titulo": "Isenções de tributos federais para a Copa do Mundo Feminina da FIFA 2027",
+   "o_que_muda": "Concede isenção de tributos federais à FIFA, a entidades ligadas a ela e a prestadores de serviços na organização da Copa do Mundo Feminina de 2027. Isenta de impostos de importação bens como alimentos e materiais promocionais, e bens duráveis de até US$ 2.200 por unidade. Equipamentos mais caros entram com suspensão de tributos, que vira isenção se forem reexportados ou doados. Os benefícios valem até 2028 ou 2029, conforme o beneficiário.",
+   "quem_e_afetado": "FIFA, CBF, confederações, associações de futebol, emissora, prestadores e contratadas da FIFA, além de árbitros, jogadoras e voluntários não residentes. Também afeta a Receita Federal, que habilita os beneficiários.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 22638,
+    "saida": 325
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "e303362a6212def9",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-03T11:10:02+00:00"
   },
   "PL 5756/2026": {
    "titulo": "Prorroga prazo para uso de recursos da internet nas escolas públicas",
@@ -1245,6 +1455,21 @@
    "modelo": "claude-opus-5-5",
    "gerado_em": "2026-11-10T12:16:59+00:00"
   },
+  "PL 6063/2026": {
+   "titulo": "Muda onde fica previsto no orçamento o dinheiro do Fundo Partidário",
+   "o_que_muda": "O projeto determina que a previsão de recursos do Fundo Partidário no orçamento federal passe a ficar no Anexo do Poder Executivo. Hoje, a Lei dos Partidos Políticos (Lei 9.096/1995) prevê que ela fique no Anexo do Poder Judiciário, na parte do Tribunal Superior Eleitoral (TSE). O texto muda a redação do art. 40 dessa lei e entra em vigor na data da publicação. Segundo a justificação, os critérios de cálculo e de distribuição do fundo e o papel da Justiça Eleitoral no repasse aos partidos seguem iguais.",
+   "quem_e_afetado": "Os partidos políticos, que recebem o Fundo Partidário, além do Poder Executivo, da Justiça Eleitoral (TSE) e dos órgãos que elaboram e executam o orçamento federal.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 2289,
+    "saida": 352
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "cb0a94be72ee0916",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-03T11:10:06+00:00"
+  },
   "PL 6222/2025": {
    "titulo": "Cria os 21 Dias de Ativismo pelo Fim da Violência contra as Mulheres",
    "o_que_muda": "Institui, todo ano, de 20 de novembro a 10 de dezembro, a Mobilização Nacional dos 21 Dias de Ativismo pelo Fim da Violência contra as Mulheres. O órgão federal da política para as mulheres coordena a mobilização e define um tema a cada ano. Estados, Distrito Federal e Municípios podem aderir. Inclui no calendário nacional o 25 de novembro e o 10 de dezembro.",
@@ -1307,6 +1532,21 @@
    "fonte_hash": "67e307fc684d56ea",
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-11-18T17:57:45+00:00"
+  },
+  "PL 7687/2017": {
+   "titulo": "Sanções para discriminação contra profissionais de limpeza pública",
+   "o_que_muda": "Define como discriminação contra garis e outros profissionais de limpeza pública atos como constrangimento, proibição de entrada em locais, atendimento diferenciado e recusa em emprego, e prevê punições. Empresas podem receber advertência, multa de 10 salários mínimos (dobrada se repetir), suspensão do alvará por 30 dias e cassação. Pessoas físicas podem ter advertência, multa de até 10 salários mínimos ou serviços comunitários.",
+   "quem_e_afetado": "Profissionais de limpeza pública, pessoas e empresas que os atendem ou contratam, e órgãos públicos e seus servidores. Empresas punidas ficam 12 meses sem contratar com o governo, crédito oficial e benefícios fiscais.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 3370,
+    "saida": 302
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "c0521b02f3cae773",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-03T11:10:10+00:00"
   },
   "PLN 1/2026": {
    "titulo": "Altera autorizações de despesa com pessoal no Orçamento de 2026",
@@ -1541,6 +1781,21 @@
    "fonte_hash": "76df738d2f0b14bf",
    "modelo": "claude-opus-5-5",
    "gerado_em": "2026-11-10T12:22:17+00:00"
+  },
+  "PLP 150/2022": {
+   "titulo": "Cria a Política Nacional de Bioeconomia e reduz juros de financiamentos ambientais",
+   "o_que_muda": "Cria a Política Nacional de Bioeconomia, com um conselho, uma estratégia nacional e um sistema de informações sobre o setor. Reserva ao menos 30% dos Fundos Constitucionais de Financiamento regionais como fonte de recursos. Reduz os encargos financeiros de projetos ambientais e de bioeconomia: fator 0,9 até R$ 200 mil e 0,5 acima disso.",
+   "quem_e_afetado": "Produtores rurais, comunidades tradicionais, povos indígenas, agricultores familiares e empresas da bioeconomia. Também órgãos federais, fundos regionais e as superintendências de desenvolvimento da Amazônia, do Nordeste e do Centro-Oeste.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 10951,
+    "saida": 307
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "99b986ff506f5e16",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-03T11:09:12+00:00"
   },
   "PLP 186/2026": {
    "titulo": "Aumenta o limite de faturamento do MEI e permite até dois empregados",

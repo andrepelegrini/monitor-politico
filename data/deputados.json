@@ -1,5 +1,5 @@
 {
-  "coletado_em": "2026-12-02T06:42:34+00:00",
+  "coletado_em": "2026-12-03T11:06:12+00:00",
   "fonte": "https://dadosabertos.camara.leg.br/api/v2",
   "resumo": {
     "sexo": {
@@ -5894,10 +5894,10 @@
       "situacao": "Exercício",
       "condicao_eleitoral": "Suplente",
       "gabinete": {
-        "predio": null,
-        "sala": null,
-        "andar": null,
-        "telefone": null,
+        "predio": "4",
+        "sala": "541",
+        "andar": "5",
+        "telefone": "3215-5541",
         "email": "dep.marcelonilo@camara.leg.br"
       },
       "uri_api": "https://dadosabertos.camara.leg.br/api/v2/deputados/204558",
@@ -5912,10 +5912,10 @@
       "situacao": "Exercício",
       "condicao_eleitoral": "Titular",
       "gabinete": {
-        "predio": "4",
-        "sala": "929",
-        "andar": "9",
-        "telefone": "3215-5929",
+        "predio": "3",
+        "sala": "496",
+        "andar": null,
+        "telefone": "3215-5496",
         "email": "dep.marceloqueiroz@camara.leg.br"
       },
       "uri_api": "https://dadosabertos.camara.leg.br/api/v2/deputados/160161",
@@ -6632,10 +6632,10 @@
       "situacao": "Exercício",
       "condicao_eleitoral": "Titular",
       "gabinete": {
-        "predio": "3",
-        "sala": "496",
-        "andar": null,
-        "telefone": "3215-5496",
+        "predio": "4",
+        "sala": "929",
+        "andar": "9",
+        "telefone": "3215-5929",
         "email": "dep.murillogouvea@camara.leg.br"
       },
       "uri_api": "https://dadosabertos.camara.leg.br/api/v2/deputados/220617",
