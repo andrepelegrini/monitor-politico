@@ -742,6 +742,25 @@
    "saiu_em": "2023-03-14"
   },
   {
+   "id": 74454,
+   "nome": "Eunício Oliveira",
+   "partido": "MDB",
+   "uf": "CE",
+   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/74454.jpg",
+   "situacao": "Exercício",
+   "condicao_eleitoral": "Titular",
+   "gabinete": {
+    "predio": "x",
+    "sala": "5",
+    "andar": null,
+    "telefone": "3215-5965",
+    "email": "dep.euniciooliveira@camara.leg.br"
+   },
+   "uri_api": "https://dadosabertos.camara.leg.br/api/v2/deputados/74454",
+   "url_site": "https://www.camara.leg.br/deputados/74454",
+   "saiu_em": "2026-12-04"
+  },
+  {
    "id": 234388,
    "nome": "Fabiano Cazeca",
    "partido": "PRD",
@@ -1766,25 +1785,6 @@
    "uri_api": "https://dadosabertos.camara.leg.br/api/v2/deputados/228042",
    "url_site": "https://www.camara.leg.br/deputados/228042",
    "saiu_em": "2024-03-27"
-  },
-  {
-   "id": 233218,
-   "nome": "Nelinho Freitas",
-   "partido": "MDB",
-   "uf": "CE",
-   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/233218.jpg",
-   "situacao": "Suplência",
-   "condicao_eleitoral": "Suplente",
-   "gabinete": {
-    "predio": null,
-    "sala": null,
-    "andar": null,
-    "telefone": null,
-    "email": null
-   },
-   "uri_api": "https://dadosabertos.camara.leg.br/api/v2/deputados/233218",
-   "url_site": "https://www.camara.leg.br/deputados/233218",
-   "saiu_em": "2025-10-11"
   },
   {
    "id": 229939,

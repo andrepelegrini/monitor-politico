@@ -792,6 +792,21 @@
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-11-12T17:32:28+00:00"
   },
+  "PL 2500/2025": {
+   "titulo": "Regras mais rígidas para reincidentes em roubos e outros crimes patrimoniais violentos",
+   "o_que_muda": "Reincidentes em crimes contra o patrimônio com violência ou grave ameaça passam a ter regras mais rígidas para sair do regime fechado e para o livramento condicional. A progressão de regime exige reparar o dano ou devolver o produto do crime e cumprir metade da pena em regime fechado. O livramento condicional só vem após cumprir 2/3 da pena. Na Lei de Execução Penal, exige-se cumprir no mínimo 50% da pena. A lei valeria desde a publicação.",
+   "quem_e_afetado": "Pessoas condenadas que já são reincidentes em crimes contra o patrimônio cometidos com violência ou grave ameaça, como o roubo, e que cumprem pena. Também atinge a execução penal feita pelo Judiciário.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 2983,
+    "saida": 319
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "c719430da0e0b096",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-04T17:51:37+00:00"
+  },
   "PL 2559/2022": {
    "titulo": "Proíbe acordos que evitam pena em crimes de racismo e injúria racial",
    "o_que_muda": "Crimes de racismo e injúria racial não poderão mais ter acordo de não persecução penal, transação penal ou suspensão condicional do processo. A regra vale para os crimes da Lei nº 7.716/1989 e para a injúria racial (art. 140, §3º, do Código Penal). Esses instrumentos permitem encerrar ou suspender o caso sem condenação, em geral com o cumprimento de condições. A lei entraria em vigor na data de sua publicação.",

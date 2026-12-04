@@ -3779,6 +3779,16 @@
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-11-18T17:46:48+00:00"
   },
+  "PL 2653/2026": {
+   "assuntos": [
+    "Esporte",
+    "Mulheres",
+    "Homenagens e datas"
+   ],
+   "fonte_hash": "074bf0e8215e3389",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-04T17:51:42+00:00"
+  },
   "PL 2666/2021": {
    "assuntos": [
     "Escolas e educação básica",
@@ -4001,6 +4011,15 @@
    "fonte_hash": "cb272dba672ed4d2",
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-11-18T17:46:48+00:00"
+  },
+  "PL 2826/2024": {
+   "assuntos": [
+    "Crimes e penas",
+    "Transporte e trânsito"
+   ],
+   "fonte_hash": "f9988a61761163e1",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-04T17:51:42+00:00"
   },
   "PL 2829/2024": {
    "assuntos": [
@@ -5214,6 +5233,15 @@
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-11-18T17:47:21+00:00"
   },
+  "PL 3965/2024": {
+   "assuntos": [
+    "Homenagens e datas",
+    "Escolas e educação básica"
+   ],
+   "fonte_hash": "70cd4596fe2284df",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-04T17:51:42+00:00"
+  },
   "PL 397/2023": {
    "assuntos": [
     "Crimes e penas",
@@ -5965,6 +5993,16 @@
    "fonte_hash": "c9fc320e4d6778b9",
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-11-18T17:47:37+00:00"
+  },
+  "PL 4675/2025": {
+   "assuntos": [
+    "Empresas, crédito e dívidas",
+    "Internet e telecomunicações",
+    "Consumidor"
+   ],
+   "fonte_hash": "7f1bc8253cf2b45a",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-04T17:51:42+00:00"
   },
   "PL 4689/2025": {
    "assuntos": [
@@ -7419,6 +7457,15 @@
    "fonte_hash": "5596189d06f14b86",
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-11-18T17:48:13+00:00"
+  },
+  "PL 724/2003": {
+   "assuntos": [
+    "Transporte e trânsito",
+    "Crimes e penas"
+   ],
+   "fonte_hash": "d6825b07eee04891",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-04T17:51:42+00:00"
   },
   "PL 727/2026": {
    "assuntos": [
