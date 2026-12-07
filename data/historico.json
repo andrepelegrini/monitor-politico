@@ -1,5 +1,5 @@
 {
- "coletado_em": "2026-11-30T21:13:14+00:00",
+ "coletado_em": "2026-12-07T21:49:14+00:00",
  "desde": "2023-02-01",
  "proposicoes": {
   "MPV 1138/2022": {
@@ -7288,7 +7288,7 @@
    ],
    "situacao": {
     "descricao": "Transformado em Norma Jurídica",
-    "data": "2026-11-10",
+    "data": "2026-12-01",
     "casa": "Câmara",
     "norma": "Lei nº 15.502 de 10/09/2026"
    },
@@ -7507,7 +7507,7 @@
    ],
    "situacao": {
     "descricao": "Perdeu a Eficácia",
-    "data": "2026-10-08",
+    "data": "2026-12-01",
     "casa": "Câmara",
     "norma": null
    },
@@ -7854,10 +7854,10 @@
     "Trabalho e Emprego"
    ],
    "situacao": {
-    "descricao": "Aguardando Apreciação pelo Senado Federal",
-    "data": "2026-11-11",
-    "casa": "Câmara",
-    "norma": null
+    "descricao": "Transformada em norma jurídica com veto parcial",
+    "data": "2026-12-03",
+    "casa": "Senado",
+    "norma": "Lei nº 15.563 de 02/12/2026"
    },
    "url_camara": "https://www.camara.leg.br/propostas-legislativas/2637101",
    "url_senado": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174944",
@@ -8079,10 +8079,10 @@
     "Meio Ambiente e Desenvolvimento Sustentável"
    ],
    "situacao": {
-    "descricao": "Aguardando Apreciação pelo Senado Federal",
-    "data": "2026-11-18",
+    "descricao": "Transformado em Norma Jurídica",
+    "data": "2026-12-07",
     "casa": "Câmara",
-    "norma": null
+    "norma": "Lei nº 15.567 de 04/12/2026"
    },
    "url_camara": "https://www.camara.leg.br/propostas-legislativas/2643429",
    "url_senado": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175449",
@@ -8147,10 +8147,10 @@
     "Previdência e Assistência Social"
    ],
    "situacao": {
-    "descricao": "Aguardando Apreciação pelo Senado Federal",
-    "data": "2026-11-18",
+    "descricao": "Transformado em Norma Jurídica",
+    "data": "2026-12-07",
     "casa": "Câmara",
-    "norma": null
+    "norma": "Lei nº 15.568 de 04/12/2026"
    },
    "url_camara": "https://www.camara.leg.br/propostas-legislativas/2643435",
    "url_senado": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175455",
@@ -8281,10 +8281,10 @@
     "Relações Internacionais e Comércio Exterior"
    ],
    "situacao": {
-    "descricao": "Aguardando Apreciação pelo Senado Federal",
-    "data": "2026-11-18",
+    "descricao": "Transformado em Norma Jurídica",
+    "data": "2026-12-07",
     "casa": "Câmara",
-    "norma": null
+    "norma": "Lei nº 15.569 de 04/12/2026"
    },
    "url_camara": "https://www.camara.leg.br/propostas-legislativas/2648606",
    "url_senado": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176004",
@@ -10826,13 +10826,13 @@
     "Relações Internacionais e Comércio Exterior"
    ],
    "situacao": {
-    "descricao": "Aguardando Autógrafos na Mesa",
-    "data": "2026-11-26",
-    "casa": "Câmara",
+    "descricao": "Matéria com a relatoria",
+    "data": "2026-12-07",
+    "casa": "Senado",
     "norma": null
    },
    "url_camara": "https://www.camara.leg.br/propostas-legislativas/2516578",
-   "url_senado": null,
+   "url_senado": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176672",
    "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2918125",
    "votacoes": [
     {
@@ -11606,7 +11606,7 @@
    ],
    "situacao": {
     "descricao": "Incluída em ordem do dia",
-    "data": "2026-11-30",
+    "data": "2026-11-27",
     "casa": "Senado",
     "norma": null
    },
@@ -13297,13 +13297,13 @@
     "Relações Internacionais e Comércio Exterior"
    ],
    "situacao": {
-    "descricao": "Aguardando Autógrafos na Mesa",
-    "data": "2026-11-26",
-    "casa": "Câmara",
+    "descricao": "Matéria com a relatoria",
+    "data": "2026-12-07",
+    "casa": "Senado",
     "norma": null
    },
    "url_camara": "https://www.camara.leg.br/propostas-legislativas/2532113",
-   "url_senado": null,
+   "url_senado": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176675",
    "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2949443",
    "votacoes": [
     {
@@ -15583,8 +15583,8 @@
     "Relações Internacionais e Comércio Exterior"
    ],
    "situacao": {
-    "descricao": "Aguardando despacho",
-    "data": "2026-11-26",
+    "descricao": "Matéria com a relatoria",
+    "data": "2026-12-07",
     "casa": "Senado",
     "norma": null
    },
@@ -16345,6 +16345,120 @@
       "outros": [
        [
         "Outros registros",
+        1
+       ]
+      ]
+     },
+     "orientacoes": null,
+     "votos": []
+    }
+   ]
+  },
+  "PEC 1/2025": {
+   "chave": "PEC 1/2025",
+   "slug": "pec-1-2025",
+   "sigla": "PEC",
+   "numero": 1,
+   "ano": 2025,
+   "tipo": "Proposta de Emenda à Constituição",
+   "ementa": "Altera o art. 21 da Constituição Federal para dispor sobre o custeio, pela União, das forças de segurança do Distrito Federal; e revoga o § 4º do art. 32 da Constituição Federal.",
+   "apelido": "PEC do Fundo Constitucional do DF",
+   "autores": [
+    "Senado Federal - Izalci Lucas"
+   ],
+   "data_apresentacao": "2025-01-10",
+   "casa_inicial": "Senado",
+   "temas": [
+    "Defesa e Segurança",
+    "Finanças Públicas e Orçamento"
+   ],
+   "situacao": {
+    "descricao": "Apresentação de Proposição",
+    "data": "2026-12-04",
+    "casa": "Câmara",
+    "norma": null
+   },
+   "url_camara": "https://www.camara.leg.br/propostas-legislativas/2662393",
+   "url_senado": "https://www25.senado.leg.br/web/atividade/materias/-/materia/166999",
+   "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3210793",
+   "votacoes": [
+    {
+     "id": "SF-7121",
+     "casa": "Senado",
+     "data_hora": "2026-12-02",
+     "descricao": "Votação nominal da Proposta de Emenda à Constituição nº 1, de 2025, nos termos dos pareceres, em primeiro turno.",
+     "resultado": "aprovada",
+     "procedimento": false,
+     "nominal": true,
+     "placar": {
+      "sim": 59,
+      "nao": 1,
+      "abstencao": 0,
+      "outros": [
+       [
+        "Presente – Não registrou voto",
+        11
+       ],
+       [
+        "Missão da Casa no País/exterior",
+        4
+       ],
+       [
+        "Não Compareceu",
+        2
+       ],
+       [
+        "Atividade parlamentar",
+        2
+       ],
+       [
+        "Licença Particular",
+        1
+       ],
+       [
+        "Presidente (art. 51 RISF)",
+        1
+       ]
+      ]
+     },
+     "orientacoes": null,
+     "votos": []
+    },
+    {
+     "id": "SF-7122",
+     "casa": "Senado",
+     "data_hora": "2026-12-02",
+     "descricao": "Votação nominal da Proposta de Emenda à Constituição nº 1, de 2025, nos termos do parecer da Comissão Diretora, em segundo turno.",
+     "resultado": "aprovada",
+     "procedimento": false,
+     "nominal": true,
+     "placar": {
+      "sim": 63,
+      "nao": 0,
+      "abstencao": 0,
+      "outros": [
+       [
+        "Presente – Não registrou voto",
+        9
+       ],
+       [
+        "Missão da Casa no País/exterior",
+        3
+       ],
+       [
+        "Não Compareceu",
+        2
+       ],
+       [
+        "Atividade parlamentar",
+        2
+       ],
+       [
+        "Licença Particular",
+        1
+       ],
+       [
+        "Presidente (art. 51 RISF)",
         1
        ]
       ]
@@ -17382,10 +17496,10 @@
     "Defesa e Segurança"
    ],
    "situacao": {
-    "descricao": "Aprovada",
-    "data": "2026-11-03",
-    "casa": "Senado",
-    "norma": null
+    "descricao": "Transformado em Norma Jurídica",
+    "data": "2026-12-03",
+    "casa": "Câmara",
+    "norma": "Emenda Constitucional 142/2026"
    },
    "url_camara": "https://www.camara.leg.br/propostas-legislativas/2500080",
    "url_senado": "https://www25.senado.leg.br/web/atividade/materias/-/materia/172997",
@@ -18790,7 +18904,7 @@
     "Indústria, Comércio e Serviços"
    ],
    "situacao": {
-    "descricao": "Pronta para Pauta",
+    "descricao": "Aguardando Deliberação",
     "data": "2026-11-25",
     "casa": "Câmara",
     "norma": null
@@ -19874,6 +19988,311 @@
      "casa": "Câmara",
      "data_hora": "2024-12-19T18:08:19",
      "descricao": "Aprovada a Redação Final assinada pelo Dep. José Guimarães (PT/CE).",
+     "resultado": "aprovada",
+     "procedimento": true,
+     "nominal": false,
+     "placar": null,
+     "orientacoes": null,
+     "votos": []
+    }
+   ]
+  },
+  "PEC 34/2024": {
+   "chave": "PEC 34/2024",
+   "slug": "pec-34-2024",
+   "sigla": "PEC",
+   "numero": 34,
+   "ano": 2024,
+   "tipo": "Proposta de Emenda à Constituição",
+   "ementa": "Inclui a primeira infância como beneficiária de direitos e garantias, no Texto Constitucional.",
+   "apelido": null,
+   "autores": [
+    "Alberto Fraga",
+    "Albuquerque",
+    "Alencar Santana",
+    "Alexandre Guimarães",
+    "Alice Portugal",
+    "Allan Garcês",
+    "Amanda Gentil",
+    "Ana Paula Lima",
+    "Ana Pimentel",
+    "Andreia Siqueira",
+    "Antônia Lúcia",
+    "Antonio Brito",
+    "Any Ortiz",
+    "Átila Lins",
+    "Aureo Ribeiro",
+    "Bebeto",
+    "Benedita da Silva",
+    "Beto Preto",
+    "Bibo Nunes",
+    "Bruno Ganem",
+    "Camila Jara",
+    "Capitão Alberto Neto",
+    "Carlos Sampaio",
+    "Carmen Zanotto",
+    "Carol Dartora",
+    "Castro Neto",
+    "Célia Xakriabá",
+    "Célio Silveira",
+    "Célio Studart",
+    "Cezinha de Madureira",
+    "Coronel Chrisóstomo",
+    "Coronel Fernanda",
+    "Daiana Santos",
+    "Damião Feliciano",
+    "Dandara",
+    "Daniel Agrobom",
+    "Daniel Almeida",
+    "Daniela Reinehr",
+    "Darci de Matos",
+    "Dayany Bittencourt",
+    "Delegada Ione",
+    "Delegada Katarina",
+    "Delegado da Cunha",
+    "Delegado Fabio Costa",
+    "Diego Coronel",
+    "Dilvanda Faro",
+    "Domingos Neto",
+    "Domingos Sávio",
+    "Dorinaldo Malafaia",
+    "Dr. Fernando Máximo",
+    "Dr. Victor Linhalis",
+    "Dr. Zacharias Calil",
+    "Dra. Alessandra Haber",
+    "Duda Ramos",
+    "Duda Salabert",
+    "Eduardo Bismarck",
+    "Elcione Barbalho",
+    "Eliza Virgínia",
+    "Elmar Nascimento",
+    "Ely Santos",
+    "Erika Hilton",
+    "Erika Kokay",
+    "Fábio Henrique",
+    "Fausto Pinato",
+    "Fernanda Melchionna",
+    "Fernanda Pessoa",
+    "Fernando Rodolfo",
+    "Flávia Morais",
+    "Flávio Nogueira",
+    "Franciane Bayer",
+    "Fred Linhares",
+    "Gabriel Nunes",
+    "Geraldo Resende",
+    "Gilberto Abramo",
+    "Gilvan Maximo",
+    "Gisela Simona",
+    "Helder Salomão",
+    "Hélio Leite",
+    "Idilvan Alencar",
+    "Ismael",
+    "Ismael Alexandrino",
+    "Iza Arruda",
+    "Jack Rocha",
+    "Jadyel Alencar",
+    "Jandira Feghali",
+    "João Daniel",
+    "Jorge Goetten",
+    "Jorge Solla",
+    "José Guimarães",
+    "Josenildo",
+    "Josivaldo Jp",
+    "Juliana Cardoso",
+    "Júlio Cesar",
+    "Julio Cesar Ribeiro",
+    "Júnior Ferrari",
+    "Kim Kataguiri",
+    "Laura Carneiro",
+    "Leo Prates",
+    "Lídice da Mata",
+    "Lincoln Portela",
+    "Lucas Ramos",
+    "Luciano Amaral",
+    "Luisa Canziani",
+    "Luiz Carlos Hauly",
+    "Luiz Couto",
+    "Luiz Gastão",
+    "Luiz Nishimori",
+    "Marangoni",
+    "Marcelo Crivella",
+    "Marco Brasil",
+    "Marcos Pollon",
+    "Maria Arraes",
+    "Maria do Rosário",
+    "Maria Rosas",
+    "Mário Heringer",
+    "Mário Negromonte Jr.",
+    "Marussa Boldrin",
+    "Marx Beltrão",
+    "Meire Serafim",
+    "Miguel Lombardi",
+    "Nely Aquino",
+    "Nitinho",
+    "Orlando Silva",
+    "Ossesio Silva",
+    "Otoni de Paula",
+    "Pastor Eurico",
+    "Pastor Gil",
+    "Pastor Sargento Isidório",
+    "Patrus Ananias",
+    "Pauderney Avelino",
+    "Paulão",
+    "Pedro Campos",
+    "Pedro Paulo",
+    "Prof. Reginaldo Veras",
+    "Professor Alcides",
+    "Professora Goreth",
+    "Professora Luciene Cavalcante",
+    "Rafael Brito",
+    "Raimundo Santos",
+    "Reginete Bispo",
+    "Ricardo Ayres",
+    "Ricardo Silva",
+    "Roberta Roma",
+    "Roberto Duarte",
+    "Rodrigo Estacho",
+    "Rogéria Santos",
+    "Romero Rodrigues",
+    "Rosangela Moro",
+    "Roseana Sarney",
+    "Rubens Otoni",
+    "Rubens Pereira Júnior",
+    "Sâmia Bomfim",
+    "Sargento Portugal",
+    "Sidney Leite",
+    "Silvia Cristina",
+    "Silvia Waiãpi",
+    "Silvye Alves",
+    "Socorro Neri",
+    "Sonize Barbosa",
+    "Soraya Santos",
+    "Sóstenes Cavalcante",
+    "Stefano Aguiar",
+    "Tabata Amaral",
+    "Talíria Petrone",
+    "Tiririca",
+    "Túlio Gadêlha",
+    "Vermelho",
+    "Weliton Prado",
+    "Zé Haroldo Cathedral",
+    "Zé Silva",
+    "Zé Vitor"
+   ],
+   "data_apresentacao": "2024-09-19",
+   "casa_inicial": "Câmara",
+   "temas": [
+    "Direitos Humanos e Minorias"
+   ],
+   "situacao": {
+    "descricao": "Aguardando Envio ao Senado Federal",
+    "data": "2026-12-04",
+    "casa": "Câmara",
+    "norma": null
+   },
+   "url_camara": "https://www.camara.leg.br/propostas-legislativas/2458742",
+   "url_senado": null,
+   "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2478291",
+   "votacoes": [
+    {
+     "id": "2458742-123",
+     "casa": "Câmara",
+     "data_hora": "2026-12-04T11:21:37",
+     "descricao": "Rejeitado o Requerimento.",
+     "resultado": "rejeitada",
+     "procedimento": true,
+     "nominal": false,
+     "placar": null,
+     "orientacoes": null,
+     "votos": []
+    },
+    {
+     "id": "2458742-125",
+     "casa": "Câmara",
+     "data_hora": "2026-12-04T11:21:52",
+     "descricao": "Rejeitado o Requerimento.",
+     "resultado": "rejeitada",
+     "procedimento": true,
+     "nominal": false,
+     "placar": null,
+     "orientacoes": null,
+     "votos": []
+    },
+    {
+     "id": "2458742-128",
+     "casa": "Câmara",
+     "data_hora": "2026-12-04T11:22:50",
+     "descricao": "Rejeitado o Requerimento.",
+     "resultado": "rejeitada",
+     "procedimento": true,
+     "nominal": false,
+     "placar": null,
+     "orientacoes": null,
+     "votos": []
+    },
+    {
+     "id": "2458742-130",
+     "casa": "Câmara",
+     "data_hora": "2026-12-04T11:55:48",
+     "descricao": "Aprovado, em primeiro turno, o Substitutivo à Proposta de Emenda à Constituição nº 34, de 2024, da Comissão Especial. Sim: 448; Não: 3; Total: 451.",
+     "resultado": "aprovada",
+     "procedimento": false,
+     "nominal": true,
+     "placar": {
+      "sim": 448,
+      "nao": 3,
+      "abstencao": 0,
+      "outros": []
+     },
+     "orientacoes": null,
+     "votos": []
+    },
+    {
+     "id": "2661740-5",
+     "casa": "Câmara",
+     "data_hora": "2026-12-04T11:56:33",
+     "descricao": "Aprovado o Requerimento nº 4.611/2026, dos Senhores Líderes, que solicita a quebra de interstício de 5 sessões previsto no § 6º do art. 202 do RICD, para apreciação do segundo turno da PEC 34, de 2024.",
+     "resultado": "aprovada",
+     "procedimento": true,
+     "nominal": false,
+     "placar": null,
+     "orientacoes": null,
+     "votos": []
+    },
+    {
+     "id": "2458742-136",
+     "casa": "Câmara",
+     "data_hora": "2026-12-04T11:57:40",
+     "descricao": "Aprovado o Requerimento nº 4.611/2026, dos Senhores Líderes, que solicita a quebra de interstício de 5 sessões previsto no § 6º do art. 202 do RICD, para apreciação do segundo turno da PEC 34, de 2024.",
+     "resultado": "aprovada",
+     "procedimento": true,
+     "nominal": false,
+     "placar": null,
+     "orientacoes": null,
+     "votos": []
+    },
+    {
+     "id": "2458742-137",
+     "casa": "Câmara",
+     "data_hora": "2026-12-04T12:43:43",
+     "descricao": "Aprovada, em segundo turno, a Proposta de Emenda à Constituição n° 34, de 2024. Sim: 465; Total: 465.",
+     "resultado": "aprovada",
+     "procedimento": false,
+     "nominal": true,
+     "placar": {
+      "sim": 465,
+      "nao": 0,
+      "abstencao": 0,
+      "outros": []
+     },
+     "orientacoes": null,
+     "votos": []
+    },
+    {
+     "id": "2458742-139",
+     "casa": "Câmara",
+     "data_hora": "2026-12-04T12:44:18",
+     "descricao": "Aprovada a Redação Final assinada pela relatora, Dep. Amanda Gentil (PP-MA).",
      "resultado": "aprovada",
      "procedimento": true,
      "nominal": false,
@@ -26182,7 +26601,7 @@
    ],
    "situacao": {
     "descricao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
-    "data": "2026-08-20",
+    "data": "2026-12-02",
     "casa": "Câmara",
     "norma": null
    },
@@ -27080,7 +27499,7 @@
    ],
    "situacao": {
     "descricao": "Aguardando Parecer",
-    "data": "2026-06-17",
+    "data": "2026-12-02",
     "casa": "Câmara",
     "norma": null
    },
@@ -27390,8 +27809,8 @@
     "Meio Ambiente e Desenvolvimento Sustentável"
    ],
    "situacao": {
-    "descricao": "Pronta para a pauta na comissão",
-    "data": "2026-11-23",
+    "descricao": "Incluída na pauta da reunião",
+    "data": "2026-12-04",
     "casa": "Senado",
     "norma": null
    },
@@ -28016,9 +28435,9 @@
     "Saúde"
    ],
    "situacao": {
-    "descricao": "Transformada em norma jurídica",
-    "data": "2026-11-30",
-    "casa": "Senado",
+    "descricao": "Transformado em Norma Jurídica",
+    "data": "2026-12-02",
+    "casa": "Câmara",
     "norma": "Lei nº 15.556 de 27/11/2026"
    },
    "url_camara": "https://www.camara.leg.br/propostas-legislativas/2353617",
@@ -33599,10 +34018,10 @@
     "Saúde"
    ],
    "situacao": {
-    "descricao": "Remetida à sanção",
-    "data": "2026-11-16",
+    "descricao": "Transformada em norma jurídica com veto parcial",
+    "data": "2026-12-07",
     "casa": "Senado",
-    "norma": null
+    "norma": "Lei nº 15.573 de 04/12/2026"
    },
    "url_camara": "https://www.camara.leg.br/propostas-legislativas/2305879",
    "url_senado": "https://www25.senado.leg.br/web/atividade/materias/-/materia/148567",
@@ -33991,13 +34410,13 @@
     "Homenagens e Datas Comemorativas"
    ],
    "situacao": {
-    "descricao": "Aguardando Autógrafos na Mesa",
-    "data": "2026-11-24",
-    "casa": "Câmara",
+    "descricao": "Aguardando despacho",
+    "data": "2026-12-02",
+    "casa": "Senado",
     "norma": null
    },
    "url_camara": "https://www.camara.leg.br/propostas-legislativas/2332174",
-   "url_senado": null,
+   "url_senado": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176667",
    "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2197137",
    "votacoes": [
     {
@@ -35557,8 +35976,8 @@
     "Saúde"
    ],
    "situacao": {
-    "descricao": "Matéria com a relatoria",
-    "data": "2026-11-13",
+    "descricao": "Aguardando designação do relator",
+    "data": "2026-12-07",
     "casa": "Senado",
     "norma": null
    },
@@ -35646,8 +36065,8 @@
     "Agricultura, Pecuária, Pesca e Extrativismo"
    ],
    "situacao": {
-    "descricao": "Pronto para deliberação do plenário",
-    "data": "2026-11-26",
+    "descricao": "Incluída em ordem do dia",
+    "data": "2026-12-04",
     "casa": "Senado",
     "norma": null
    },
@@ -39649,13 +40068,13 @@
     "Direitos Humanos e Minorias"
    ],
    "situacao": {
-    "descricao": "Aguardando Autógrafos na Mesa",
-    "data": "2026-11-25",
-    "casa": "Câmara",
+    "descricao": "Aguardando despacho",
+    "data": "2026-12-03",
+    "casa": "Senado",
     "norma": null
    },
    "url_camara": "https://www.camara.leg.br/propostas-legislativas/2335264",
-   "url_senado": null,
+   "url_senado": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176723",
    "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2208478",
    "votacoes": [
     {
@@ -39896,8 +40315,8 @@
     "Meio Ambiente e Desenvolvimento Sustentável"
    ],
    "situacao": {
-    "descricao": "Matéria com a relatoria",
-    "data": "2026-08-18",
+    "descricao": "Incluída na pauta da reunião",
+    "data": "2026-12-04",
     "casa": "Senado",
     "norma": null
    },
@@ -40547,6 +40966,74 @@
     }
    ]
   },
+  "PL 2632/2026": {
+   "chave": "PL 2632/2026",
+   "slug": "pl-2632-2026",
+   "sigla": "PL",
+   "numero": 2632,
+   "ano": 2026,
+   "tipo": "Projeto de Lei",
+   "ementa": "Institui a Política Nacional Integrada de Autonomia Econômica, Empreendedorismo e Inserção Produtiva de Mulheres, denominada “Mulheres em Movimento”.",
+   "apelido": null,
+   "autores": [
+    "Soraya Santos"
+   ],
+   "data_apresentacao": "2026-05-27",
+   "casa_inicial": "Câmara",
+   "temas": [
+    "Direitos Humanos e Minorias",
+    "Economia",
+    "Finanças Públicas e Orçamento",
+    "Indústria, Comércio e Serviços"
+   ],
+   "situacao": {
+    "descricao": "Aguardando Apreciação pelo Senado Federal",
+    "data": "2026-12-04",
+    "casa": "Câmara",
+    "norma": null
+   },
+   "url_camara": "https://www.camara.leg.br/propostas-legislativas/2628054",
+   "url_senado": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176749",
+   "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3137744",
+   "votacoes": [
+    {
+     "id": "2632914-7",
+     "casa": "Câmara",
+     "data_hora": "2026-06-17T16:16:29",
+     "descricao": "Aprovado, por unanimidade, o Requerimento de Urgência (Art. 155 do RICD).",
+     "resultado": "aprovada",
+     "procedimento": true,
+     "nominal": false,
+     "placar": null,
+     "orientacoes": null,
+     "votos": []
+    },
+    {
+     "id": "2628054-44",
+     "casa": "Câmara",
+     "data_hora": "2026-12-02T21:05:25",
+     "descricao": "Aprovado o Substitutivo ao Projeto de Lei nº 2.632, de 2026, adotado pela relatora da Comissão de Defesa dos Direitos da Mulher.",
+     "resultado": "aprovada",
+     "procedimento": false,
+     "nominal": false,
+     "placar": null,
+     "orientacoes": null,
+     "votos": []
+    },
+    {
+     "id": "2628054-47",
+     "casa": "Câmara",
+     "data_hora": "2026-12-02T21:06:34",
+     "descricao": "Aprovada a Redação Final assinada pela relatora, Dep. Greyce Elias (PL-MG).",
+     "resultado": "aprovada",
+     "procedimento": true,
+     "nominal": false,
+     "placar": null,
+     "orientacoes": null,
+     "votos": []
+    }
+   ]
+  },
   "PL 265/2020": {
    "chave": "PL 265/2020",
    "slug": "pl-265-2020",
@@ -40567,8 +41054,8 @@
     "Saúde"
    ],
    "situacao": {
-    "descricao": "Aguardando designação do relator",
-    "data": "2026-11-19",
+    "descricao": "Matéria com a relatoria",
+    "data": "2026-12-01",
     "casa": "Senado",
     "norma": null
    },
@@ -40595,6 +41082,97 @@
      "descricao": "Aprovada a Redação Final assinada pela relatora, Dep. Silvia Cristina (PP/RO).",
      "resultado": "aprovada",
      "procedimento": true,
+     "nominal": false,
+     "placar": null,
+     "orientacoes": null,
+     "votos": []
+    }
+   ]
+  },
+  "PL 2653/2026": {
+   "chave": "PL 2653/2026",
+   "slug": "pl-2653-2026",
+   "sigla": "PL",
+   "numero": 2653,
+   "ano": 2026,
+   "tipo": "Projeto de Lei",
+   "ementa": "Dispõe sobre a concessão de prêmio às jogadoras da Seleção Brasileira da Copa do Mundo Feminina FIFA 1995.",
+   "apelido": null,
+   "autores": [
+    "Senado Federal - Comissão do Esporte"
+   ],
+   "data_apresentacao": "2026-05-27",
+   "casa_inicial": "Senado",
+   "temas": [
+    "Direitos Humanos e Minorias",
+    "Esporte e Lazer",
+    "Homenagens e Datas Comemorativas"
+   ],
+   "situacao": {
+    "descricao": "Aguardando Encaminhamento",
+    "data": "2026-12-04",
+    "casa": "Câmara",
+    "norma": null
+   },
+   "url_camara": "https://www.camara.leg.br/propostas-legislativas/2629121",
+   "url_senado": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174351",
+   "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3139571",
+   "votacoes": [
+    {
+     "id": "2630670-6",
+     "casa": "Câmara",
+     "data_hora": "2026-06-09T17:08:37",
+     "descricao": "Aprovado o Requerimento de Urgência (Art. 155 do RICD).",
+     "resultado": "aprovada",
+     "procedimento": true,
+     "nominal": false,
+     "placar": null,
+     "orientacoes": null,
+     "votos": []
+    },
+    {
+     "id": "2629121-19",
+     "casa": "Câmara",
+     "data_hora": "2026-12-03T17:30:14",
+     "descricao": "Rejeitado o Requerimento.",
+     "resultado": "rejeitada",
+     "procedimento": true,
+     "nominal": false,
+     "placar": null,
+     "orientacoes": null,
+     "votos": []
+    },
+    {
+     "id": "2629121-21",
+     "casa": "Câmara",
+     "data_hora": "2026-12-03T17:31:42",
+     "descricao": "Rejeitado o Requerimento.",
+     "resultado": "rejeitada",
+     "procedimento": true,
+     "nominal": false,
+     "placar": null,
+     "orientacoes": null,
+     "votos": []
+    },
+    {
+     "id": "2629121-26",
+     "casa": "Câmara",
+     "data_hora": "2026-12-03T17:39:26",
+     "descricao": "Rejeitado o Requerimento.",
+     "resultado": "rejeitada",
+     "procedimento": true,
+     "nominal": false,
+     "placar": null,
+     "orientacoes": null,
+     "votos": []
+    },
+    {
+     "id": "2629121-27",
+     "casa": "Câmara",
+     "data_hora": "2026-12-03T17:45:04",
+     "descricao": "Aprovado o Projeto de Lei nº 2.653, de 2026.",
+     "resultado": "aprovada",
+     "procedimento": false,
      "nominal": false,
      "placar": null,
      "orientacoes": null,
@@ -41346,9 +41924,9 @@
     "Direito e Defesa do Consumidor"
    ],
    "situacao": {
-    "descricao": "Aguardando Apreciação pelo Senado Federal",
-    "data": "2023-08-02",
-    "casa": "Câmara",
+    "descricao": "Incluída em ordem do dia",
+    "data": "2026-12-04",
+    "casa": "Senado",
     "norma": null
    },
    "url_camara": "https://www.camara.leg.br/propostas-legislativas/2364109",
@@ -41844,6 +42422,97 @@
      "casa": "Câmara",
      "data_hora": "2023-08-16T19:45:27",
      "descricao": "Aprovada a Redação Final assinada pela Relatora, Dep. Professora Goreth (PDT-AP).",
+     "resultado": "aprovada",
+     "procedimento": true,
+     "nominal": false,
+     "placar": null,
+     "orientacoes": null,
+     "votos": []
+    }
+   ]
+  },
+  "PL 2726/2022": {
+   "chave": "PL 2726/2022",
+   "slug": "pl-2726-2022",
+   "sigla": "PL",
+   "numero": 2726,
+   "ano": 2022,
+   "tipo": "Projeto de Lei",
+   "ementa": "Institui a Política Nacional de Convivência Sociocultural e Economia Solidária (PNCS).",
+   "apelido": null,
+   "autores": [
+    "Luiza Erundina"
+   ],
+   "data_apresentacao": "2022-11-05",
+   "casa_inicial": "Câmara",
+   "temas": [
+    "Administração Pública",
+    "Arte, Cultura e Religião",
+    "Direitos Humanos e Minorias"
+   ],
+   "situacao": {
+    "descricao": "Aguardando despacho",
+    "data": "2026-12-07",
+    "casa": "Senado",
+    "norma": null
+   },
+   "url_camara": "https://www.camara.leg.br/propostas-legislativas/2336566",
+   "url_senado": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176762",
+   "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2212779",
+   "votacoes": [
+    {
+     "id": "2386572-7",
+     "casa": "Câmara",
+     "data_hora": "2026-08-12T15:59:32",
+     "descricao": "Aprovado, por unanimidade, o Requerimento de Urgência (Art. 155 do RICD).",
+     "resultado": "aprovada",
+     "procedimento": true,
+     "nominal": false,
+     "placar": null,
+     "orientacoes": null,
+     "votos": []
+    },
+    {
+     "id": "2336566-49",
+     "casa": "Câmara",
+     "data_hora": "2026-08-12T15:59:35",
+     "descricao": "Alteração do Regime de Tramitação desta proposição em virtude da Aprovação do REQ 2969/2023.",
+     "resultado": "aprovada",
+     "procedimento": true,
+     "nominal": false,
+     "placar": null,
+     "orientacoes": null,
+     "votos": []
+    },
+    {
+     "id": "2336566-74",
+     "casa": "Câmara",
+     "data_hora": "2026-12-02T20:44:15",
+     "descricao": "Aprovada a Subemenda Substitutiva adotada pela relatora da Comissão de Saúde, ressalvado o destaque.",
+     "resultado": "aprovada",
+     "procedimento": false,
+     "nominal": false,
+     "placar": null,
+     "orientacoes": null,
+     "votos": []
+    },
+    {
+     "id": "2336566-77",
+     "casa": "Câmara",
+     "data_hora": "2026-12-02T20:46:43",
+     "descricao": "Suprimido o texto.",
+     "resultado": null,
+     "procedimento": false,
+     "nominal": false,
+     "placar": null,
+     "orientacoes": null,
+     "votos": []
+    },
+    {
+     "id": "2336566-79",
+     "casa": "Câmara",
+     "data_hora": "2026-12-02T20:47:10",
+     "descricao": "Aprovada a Redação Final assinada pela relatora, Dep. Jandira Feghali (PCdoB-RJ).",
      "resultado": "aprovada",
      "procedimento": true,
      "nominal": false,
@@ -42853,13 +43522,13 @@
     "Saúde"
    ],
    "situacao": {
-    "descricao": "Aguardando Autógrafos na Mesa",
-    "data": "2026-11-24",
-    "casa": "Câmara",
+    "descricao": "Aguardando despacho",
+    "data": "2026-12-02",
+    "casa": "Senado",
     "norma": null
    },
    "url_camara": "https://www.camara.leg.br/propostas-legislativas/2253448",
-   "url_senado": null,
+   "url_senado": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176664",
    "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1896502",
    "votacoes": [
     {
@@ -42978,6 +43647,49 @@
     }
    ]
   },
+  "PL 2826/2024": {
+   "chave": "PL 2826/2024",
+   "slug": "pl-2826-2024",
+   "sigla": "PL",
+   "numero": 2826,
+   "ano": 2024,
+   "tipo": "Projeto de Lei",
+   "ementa": "Altera o artigo 261 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 - Código Penal Brasileiro, para dispor sobre aquisição, preparação ou utilização de embarcação ou aeronave para ato de violência, inclui o art. 261-A à referida lei, para estabelecer como crime a direção de aeronave sem o devido licenciamento,  revoga os artigos 33 e 35 da Lei nº 3.688, de 3 de outubro de  1941,e dá outras providências.",
+   "apelido": null,
+   "autores": [
+    "Alberto Fraga",
+    "Capitão Alden"
+   ],
+   "data_apresentacao": "2024-07-10",
+   "casa_inicial": "Câmara",
+   "temas": [
+    "Direito Penal e Processual Penal",
+    "Viação, Transporte e Mobilidade"
+   ],
+   "situacao": {
+    "descricao": "Aguardando Designação de Relator(a)",
+    "data": "2026-12-03",
+    "casa": "Câmara",
+    "norma": null
+   },
+   "url_camara": "https://www.camara.leg.br/propostas-legislativas/2448532",
+   "url_senado": null,
+   "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2453342",
+   "votacoes": [
+    {
+     "id": "2448532-39",
+     "casa": "Câmara",
+     "data_hora": "2026-12-03T13:40:23",
+     "descricao": "Aprovado o Substitutivo ao Projeto de Lei nº 2.826, de 2024, da Comissão de Constituição e Justiça e de Cidadania.",
+     "resultado": "aprovada",
+     "procedimento": false,
+     "nominal": false,
+     "placar": null,
+     "orientacoes": null,
+     "votos": []
+    }
+   ]
+  },
   "PL 2829/2024": {
    "chave": "PL 2829/2024",
    "slug": "pl-2829-2024",
@@ -42996,9 +43708,9 @@
     "Homenagens e Datas Comemorativas"
    ],
    "situacao": {
-    "descricao": "Transformada em norma jurídica",
-    "data": "2026-11-30",
-    "casa": "Senado",
+    "descricao": "Transformado em Norma Jurídica",
+    "data": "2026-12-02",
+    "casa": "Câmara",
     "norma": "Lei nº 15.558 de 27/11/2026"
    },
    "url_camara": "https://www.camara.leg.br/propostas-legislativas/2465246",
@@ -44385,8 +45097,8 @@
     "Finanças Públicas e Orçamento"
    ],
    "situacao": {
-    "descricao": "Pedido de vista concedido",
-    "data": "2026-11-25",
+    "descricao": "Matéria com a relatoria",
+    "data": "2026-12-03",
     "casa": "Senado",
     "norma": null
    },
@@ -46980,10 +47692,10 @@
     "Homenagens e Datas Comemorativas"
    ],
    "situacao": {
-    "descricao": "Remetida à sanção",
-    "data": "2026-11-19",
+    "descricao": "Transformada em norma jurídica",
+    "data": "2026-12-07",
     "casa": "Senado",
-    "norma": null
+    "norma": "Lei nº 15.571 de 04/12/2026"
    },
    "url_camara": "https://www.camara.leg.br/propostas-legislativas/2204495",
    "url_senado": "https://www25.senado.leg.br/web/atividade/materias/-/materia/170101",
@@ -48327,10 +49039,10 @@
     "Viação, Transporte e Mobilidade"
    ],
    "situacao": {
-    "descricao": "Aguardando Autógrafos na Mesa",
-    "data": "2026-11-19",
+    "descricao": "Transformado em Norma Jurídica",
+    "data": "2026-12-04",
     "casa": "Câmara",
-    "norma": null
+    "norma": "Lei Ordinária 15570/2026"
    },
    "url_camara": "https://www.camara.leg.br/propostas-legislativas/2617269",
    "url_senado": "https://www25.senado.leg.br/web/atividade/materias/-/materia/137047",
@@ -49915,6 +50627,82 @@
     }
    ]
   },
+  "PL 3402/2026": {
+   "chave": "PL 3402/2026",
+   "slug": "pl-3402-2026",
+   "sigla": "PL",
+   "numero": 3402,
+   "ano": 2026,
+   "tipo": "Projeto de Lei",
+   "ementa": "Altera a Lei nº 13.483, de 21 de setembro de 2017",
+   "apelido": null,
+   "autores": [
+    "Alencar Santana"
+   ],
+   "data_apresentacao": "2026-07-01",
+   "casa_inicial": "Câmara",
+   "temas": [
+    "Finanças Públicas e Orçamento",
+    "Indústria, Comércio e Serviços"
+   ],
+   "situacao": {
+    "descricao": "Aguardando despacho",
+    "data": "2026-12-04",
+    "casa": "Senado",
+    "norma": null
+   },
+   "url_camara": "https://www.camara.leg.br/propostas-legislativas/2636164",
+   "url_senado": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176737",
+   "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3154929",
+   "votacoes": [
+    {
+     "id": "2651486-7",
+     "casa": "Câmara",
+     "data_hora": "2026-11-10T19:44:09",
+     "descricao": "Aprovado o Requerimento de Urgência (Art. 155 do RICD).",
+     "resultado": "aprovada",
+     "procedimento": true,
+     "nominal": false,
+     "placar": null,
+     "orientacoes": null,
+     "votos": []
+    },
+    {
+     "id": "2636164-37",
+     "casa": "Câmara",
+     "data_hora": "2026-12-02T18:33:41",
+     "descricao": "Aprovado o Substitutivo ao Projeto de Lei nº 3.402, de 2026, adotado pelo relator da Comissão de Ciência, Tecnologia e Inovação. Sim: 295; Não: 114; Abstenção: 1; Total: 410.",
+     "resultado": "aprovada",
+     "procedimento": false,
+     "nominal": true,
+     "placar": {
+      "sim": 295,
+      "nao": 114,
+      "abstencao": 0,
+      "outros": [
+       [
+        "Outros registros",
+        2
+       ]
+      ]
+     },
+     "orientacoes": null,
+     "votos": []
+    },
+    {
+     "id": "2636164-40",
+     "casa": "Câmara",
+     "data_hora": "2026-12-02T18:34:58",
+     "descricao": "Aprovada a Redação Final assinada pelo relator, Dep. André Figueiredo (PDT-CE).",
+     "resultado": "aprovada",
+     "procedimento": true,
+     "nominal": false,
+     "placar": null,
+     "orientacoes": null,
+     "votos": []
+    }
+   ]
+  },
   "PL 3420/2024": {
    "chave": "PL 3420/2024",
    "slug": "pl-3420-2024",
@@ -50158,9 +50946,9 @@
     "Saúde"
    ],
    "situacao": {
-    "descricao": "Incluída em ordem do dia",
-    "data": "2026-11-30",
-    "casa": "Senado",
+    "descricao": "Aguardando Sanção",
+    "data": "2026-12-04",
+    "casa": "Câmara",
     "norma": null
    },
    "url_camara": "https://www.camara.leg.br/propostas-legislativas/2207520",
@@ -51100,10 +51888,10 @@
     "Esporte e Lazer"
    ],
    "situacao": {
-    "descricao": "Apresentação de Proposição",
-    "data": "2026-11-19",
-    "casa": "Câmara",
-    "norma": null
+    "descricao": "Transformada em norma jurídica",
+    "data": "2026-12-04",
+    "casa": "Senado",
+    "norma": "Lei nº 15.565 de 03/12/2026"
    },
    "url_camara": "https://www.camara.leg.br/propostas-legislativas/2637279",
    "url_senado": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175679",
@@ -53231,8 +54019,8 @@
     "Cidades e Desenvolvimento Urbano"
    ],
    "situacao": {
-    "descricao": "Aguardando designação do relator",
-    "data": "2026-11-25",
+    "descricao": "Matéria com a relatoria",
+    "data": "2026-12-07",
     "casa": "Senado",
     "norma": null
    },
@@ -55855,71 +56643,6 @@
     }
    ]
   },
-  "PL 396/2007": {
-   "chave": "PL 396/2007",
-   "slug": "pl-396-2007",
-   "sigla": "PL",
-   "numero": 396,
-   "ano": 2007,
-   "tipo": "Projeto de Lei",
-   "ementa": "Dispõe sobre a responsabilidade na transição administrativa, após a proclamação dos resultados eleitorais, e dá outras providências.",
-   "apelido": null,
-   "autores": [
-    "Chico Alencar"
-   ],
-   "data_apresentacao": "2007-03-13",
-   "casa_inicial": "Câmara",
-   "temas": [
-    "Administração Pública"
-   ],
-   "situacao": {
-    "descricao": "Aguardando Apreciação pelo Senado Federal",
-    "data": "2026-11-25",
-    "casa": "Câmara",
-    "norma": null
-   },
-   "url_camara": "https://www.camara.leg.br/propostas-legislativas/344542",
-   "url_senado": null,
-   "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=441913",
-   "votacoes": [
-    {
-     "id": "344542-77",
-     "casa": "Câmara",
-     "data_hora": "2026-04-07T18:41:15",
-     "descricao": "Aprovado o Substitutivo ao Projeto de Lei nº 396, de 2007, da Comissão de Trabalho, de Administração e Serviço Público.",
-     "resultado": "aprovada",
-     "procedimento": false,
-     "nominal": false,
-     "placar": null,
-     "orientacoes": null,
-     "votos": []
-    },
-    {
-     "id": "344542-82",
-     "casa": "Câmara",
-     "data_hora": "2026-04-07T18:54:25",
-     "descricao": "Aprovadas as Subemendas da Comissão de Constituição e Justiça e de Cidadania ao Substitutivo.",
-     "resultado": "aprovada",
-     "procedimento": false,
-     "nominal": false,
-     "placar": null,
-     "orientacoes": null,
-     "votos": []
-    },
-    {
-     "id": "344542-97",
-     "casa": "Câmara",
-     "data_hora": "2026-11-18T17:00:11",
-     "descricao": "Aprovada a Redação Final nos termos do art. 198, parágrafo 5º do Regimento Interno da Câmara dos Deputados.",
-     "resultado": "aprovada",
-     "procedimento": true,
-     "nominal": false,
-     "placar": null,
-     "orientacoes": null,
-     "votos": []
-    }
-   ]
-  },
   "PL 3964/2023": {
    "chave": "PL 3964/2023",
    "slug": "pl-3964-2023",
@@ -56171,6 +56894,121 @@
      "casa": "Câmara",
      "data_hora": "2025-05-29T14:29:52",
      "descricao": "Aprovada a Redação Final assinada pelo Relator, Dep. Alencar Santana (PT/SP).",
+     "resultado": "aprovada",
+     "procedimento": true,
+     "nominal": false,
+     "placar": null,
+     "orientacoes": null,
+     "votos": []
+    }
+   ]
+  },
+  "PL 3965/2024": {
+   "chave": "PL 3965/2024",
+   "slug": "pl-3965-2024",
+   "sigla": "PL",
+   "numero": 3965,
+   "ano": 2024,
+   "tipo": "Projeto de Lei",
+   "ementa": "Institui o feriado escolar e o dia nacional dos professores, professoras e profissionais de educação",
+   "apelido": null,
+   "autores": [
+    "Tarcísio Motta"
+   ],
+   "data_apresentacao": "2024-10-15",
+   "casa_inicial": "Câmara",
+   "temas": [
+    "Educação",
+    "Homenagens e Datas Comemorativas",
+    "Trabalho e Emprego"
+   ],
+   "situacao": {
+    "descricao": "Aguardando Autógrafos na Mesa",
+    "data": "2026-12-03",
+    "casa": "Câmara",
+    "norma": null
+   },
+   "url_camara": "https://www.camara.leg.br/propostas-legislativas/2462635",
+   "url_senado": null,
+   "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2485562",
+   "votacoes": [
+    {
+     "id": "2651995-7",
+     "casa": "Câmara",
+     "data_hora": "2026-11-10T19:44:38",
+     "descricao": "Aprovado o Requerimento de Urgência (Art. 155 do RICD).",
+     "resultado": "aprovada",
+     "procedimento": true,
+     "nominal": false,
+     "placar": null,
+     "orientacoes": null,
+     "votos": []
+    },
+    {
+     "id": "2462635-57",
+     "casa": "Câmara",
+     "data_hora": "2026-12-03T17:46:49",
+     "descricao": "Rejeitado o Requerimento.",
+     "resultado": "rejeitada",
+     "procedimento": true,
+     "nominal": false,
+     "placar": null,
+     "orientacoes": null,
+     "votos": []
+    },
+    {
+     "id": "2462635-59",
+     "casa": "Câmara",
+     "data_hora": "2026-12-03T17:47:15",
+     "descricao": "Rejeitado o Requerimento.",
+     "resultado": "rejeitada",
+     "procedimento": true,
+     "nominal": false,
+     "placar": null,
+     "orientacoes": null,
+     "votos": []
+    },
+    {
+     "id": "2462635-62",
+     "casa": "Câmara",
+     "data_hora": "2026-12-03T17:53:01",
+     "descricao": "Rejeitado o Requerimento.",
+     "resultado": "rejeitada",
+     "procedimento": true,
+     "nominal": false,
+     "placar": null,
+     "orientacoes": null,
+     "votos": []
+    },
+    {
+     "id": "2462635-65",
+     "casa": "Câmara",
+     "data_hora": "2026-12-03T17:53:36",
+     "descricao": "Rejeitado o Requerimento.",
+     "resultado": "rejeitada",
+     "procedimento": true,
+     "nominal": false,
+     "placar": null,
+     "orientacoes": null,
+     "votos": []
+    },
+    {
+     "id": "2462635-67",
+     "casa": "Câmara",
+     "data_hora": "2026-12-03T17:57:54",
+     "descricao": "Aprovado o Substitutivo ao Projeto de Lei nº 3.965, de 2024, da Comissão de Educação.",
+     "resultado": "aprovada",
+     "procedimento": false,
+     "nominal": false,
+     "placar": null,
+     "orientacoes": null,
+     "votos": []
+    },
+    {
+     "id": "2462635-70",
+     "casa": "Câmara",
+     "data_hora": "2026-12-03T17:58:20",
+     "descricao": "Aprovada a Redação Final assinada pela relatora, Dep. Dandara (PT-MG).",
      "resultado": "aprovada",
      "procedimento": true,
      "nominal": false,
@@ -56545,8 +57383,8 @@
     "Direitos Humanos e Minorias"
    ],
    "situacao": {
-    "descricao": "Aguardando recebimento de emendas perante a mesa",
-    "data": "2026-11-27",
+    "descricao": "Incluída em ordem do dia",
+    "data": "2026-12-07",
     "casa": "Senado",
     "norma": null
    },
@@ -58217,8 +59055,8 @@
     "Relações Internacionais e Comércio Exterior"
    ],
    "situacao": {
-    "descricao": "Incluída na pauta da reunião",
-    "data": "2026-11-27",
+    "descricao": "Aprovado parecer na comissão",
+    "data": "2026-12-03",
     "casa": "Senado",
     "norma": null
    },
@@ -59473,8 +60311,8 @@
     "Saúde"
    ],
    "situacao": {
-    "descricao": "Pronta para a pauta na comissão",
-    "data": "2026-08-11",
+    "descricao": "Incluída na pauta da reunião",
+    "data": "2026-12-03",
     "casa": "Senado",
     "norma": null
    },
@@ -60764,8 +61602,8 @@
     "Direitos Humanos e Minorias"
    ],
    "situacao": {
-    "descricao": "Aguardando designação do relator",
-    "data": "2026-03-26",
+    "descricao": "Matéria com a relatoria",
+    "data": "2026-12-07",
     "casa": "Senado",
     "norma": null
    },
@@ -63328,8 +64166,8 @@
     "Saúde"
    ],
    "situacao": {
-    "descricao": "Apresentação de Requerimento",
-    "data": "2026-04-15",
+    "descricao": "Recebimento - Relator(a)",
+    "data": "2026-12-04",
     "casa": "Câmara",
     "norma": null
    },
@@ -64518,6 +65356,211 @@
     }
    ]
   },
+  "PL 4675/2025": {
+   "chave": "PL 4675/2025",
+   "slug": "pl-4675-2025",
+   "sigla": "PL",
+   "numero": 4675,
+   "ano": 2025,
+   "tipo": "Projeto de Lei",
+   "ementa": "Altera a Lei nº 12.529, de 30 de novembro de 2011, dispõe sobre os processos de designação de agentes econômicos de relevância sistêmica em mercados digitais e de determinação de obrigações especiais a agentes econômicos de relevância sistêmica e cria a Superintendência de Mercados Digitais no âmbito do Conselho Administrativo de Defesa Econômica",
+   "apelido": null,
+   "autores": [
+    "Poder Executivo"
+   ],
+   "data_apresentacao": "2025-09-18",
+   "casa_inicial": "Câmara",
+   "temas": [
+    "Administração Pública",
+    "Economia",
+    "Finanças Públicas e Orçamento"
+   ],
+   "situacao": {
+    "descricao": "Aguardando Encaminhamento",
+    "data": "2026-12-03",
+    "casa": "Câmara",
+    "norma": null
+   },
+   "url_camara": "https://www.camara.leg.br/propostas-legislativas/2562481",
+   "url_senado": null,
+   "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3003060",
+   "votacoes": [
+    {
+     "id": "2579791-17",
+     "casa": "Câmara",
+     "data_hora": "2026-03-18T17:59:42",
+     "descricao": "Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 276; Não: 186; Total: 462.",
+     "resultado": "aprovada",
+     "procedimento": true,
+     "nominal": true,
+     "placar": {
+      "sim": 276,
+      "nao": 186,
+      "abstencao": 0,
+      "outros": [
+       [
+        "Outros registros",
+        1
+       ]
+      ]
+     },
+     "orientacoes": null,
+     "votos": []
+    },
+    {
+     "id": "2562481-25",
+     "casa": "Câmara",
+     "data_hora": "2026-12-03T13:58:20",
+     "descricao": "Rejeitado o Requerimento.",
+     "resultado": "rejeitada",
+     "procedimento": true,
+     "nominal": false,
+     "placar": null,
+     "orientacoes": null,
+     "votos": []
+    },
+    {
+     "id": "2562481-27",
+     "casa": "Câmara",
+     "data_hora": "2026-12-03T13:59:22",
+     "descricao": "Rejeitado o Requerimento.",
+     "resultado": "rejeitada",
+     "procedimento": true,
+     "nominal": false,
+     "placar": null,
+     "orientacoes": null,
+     "votos": []
+    },
+    {
+     "id": "2562481-42",
+     "casa": "Câmara",
+     "data_hora": "2026-12-03T16:20:13",
+     "descricao": "Rejeitado o Requerimento. Sim: 166; Não: 277; Abstenção: 2; Total: 445.",
+     "resultado": "rejeitada",
+     "procedimento": true,
+     "nominal": true,
+     "placar": {
+      "sim": 166,
+      "nao": 277,
+      "abstencao": 0,
+      "outros": [
+       [
+        "Outros registros",
+        3
+       ]
+      ]
+     },
+     "orientacoes": null,
+     "votos": []
+    },
+    {
+     "id": "2562481-46",
+     "casa": "Câmara",
+     "data_hora": "2026-12-03T16:59:51",
+     "descricao": "Aprovada a Subemenda Substitutiva ao Projeto de Lei nº 4.675, de 2025, adotada pelo relator da Comissão de Desenvolvimento Econômico, ressalvados os destaques. Sim: 311; Não: 160; Abstenção: 2; Total: 473.",
+     "resultado": "aprovada",
+     "procedimento": false,
+     "nominal": true,
+     "placar": {
+      "sim": 311,
+      "nao": 160,
+      "abstencao": 0,
+      "outros": [
+       [
+        "Outros registros",
+        3
+       ]
+      ]
+     },
+     "orientacoes": null,
+     "votos": []
+    },
+    {
+     "id": "2562481-50",
+     "casa": "Câmara",
+     "data_hora": "2026-12-03T17:01:29",
+     "descricao": "Rejeitada a Emenda de Plenário nº 21.",
+     "resultado": "rejeitada",
+     "procedimento": false,
+     "nominal": false,
+     "placar": null,
+     "orientacoes": null,
+     "votos": []
+    },
+    {
+     "id": "2562481-52",
+     "casa": "Câmara",
+     "data_hora": "2026-12-03T17:04:46",
+     "descricao": "Rejeitada a Emenda de Plenário nº 26.",
+     "resultado": "rejeitada",
+     "procedimento": false,
+     "nominal": false,
+     "placar": null,
+     "orientacoes": null,
+     "votos": []
+    },
+    {
+     "id": "2562481-55",
+     "casa": "Câmara",
+     "data_hora": "2026-12-03T17:07:14",
+     "descricao": "Rejeitada a Emenda de Plenário nº 29.",
+     "resultado": "rejeitada",
+     "procedimento": false,
+     "nominal": false,
+     "placar": null,
+     "orientacoes": null,
+     "votos": []
+    },
+    {
+     "id": "2562481-60",
+     "casa": "Câmara",
+     "data_hora": "2026-12-03T17:11:31",
+     "descricao": "Rejeitada a Emenda de Plenário nº 12.",
+     "resultado": "rejeitada",
+     "procedimento": false,
+     "nominal": false,
+     "placar": null,
+     "orientacoes": null,
+     "votos": []
+    },
+    {
+     "id": "2562481-63",
+     "casa": "Câmara",
+     "data_hora": "2026-12-03T17:15:37",
+     "descricao": "Rejeitada a Emenda de Plenário nº 24.",
+     "resultado": "rejeitada",
+     "procedimento": false,
+     "nominal": false,
+     "placar": null,
+     "orientacoes": null,
+     "votos": []
+    },
+    {
+     "id": "2562481-66",
+     "casa": "Câmara",
+     "data_hora": "2026-12-03T17:18:40",
+     "descricao": "Mantido o texto.",
+     "resultado": null,
+     "procedimento": true,
+     "nominal": false,
+     "placar": null,
+     "orientacoes": null,
+     "votos": []
+    },
+    {
+     "id": "2562481-68",
+     "casa": "Câmara",
+     "data_hora": "2026-12-03T17:20:20",
+     "descricao": "Aprovada a Redação Final assinada pelo relator, Dep. Aliel Machado (PV-PR).",
+     "resultado": "aprovada",
+     "procedimento": true,
+     "nominal": false,
+     "placar": null,
+     "orientacoes": null,
+     "votos": []
+    }
+   ]
+  },
   "PL 4689/2025": {
    "chave": "PL 4689/2025",
    "slug": "pl-4689-2025",
@@ -65660,8 +66703,8 @@
     "Finanças Públicas e Orçamento"
    ],
    "situacao": {
-    "descricao": "Aguardando Autógrafos na Mesa",
-    "data": "2026-11-25",
+    "descricao": "Aguardando Apreciação pelo Senado Federal",
+    "data": "2026-12-01",
     "casa": "Câmara",
     "norma": null
    },
@@ -66312,13 +67355,13 @@
     "Educação"
    ],
    "situacao": {
-    "descricao": "Aguardando Autógrafos na Mesa",
-    "data": "2026-11-25",
-    "casa": "Câmara",
+    "descricao": "Aguardando despacho",
+    "data": "2026-12-02",
+    "casa": "Senado",
     "norma": null
    },
    "url_camara": "https://www.camara.leg.br/propostas-legislativas/2394518",
-   "url_senado": null,
+   "url_senado": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176670",
    "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2341913",
    "votacoes": [
     {
@@ -66545,6 +67588,85 @@
      "casa": "Câmara",
      "data_hora": "2023-05-30T20:46:45",
      "descricao": "Aprovada a Redação Final assinada pelo relator, Dep. Arthur Oliveira Maia (UNIÃO-BA).",
+     "resultado": "aprovada",
+     "procedimento": true,
+     "nominal": false,
+     "placar": null,
+     "orientacoes": null,
+     "votos": []
+    }
+   ]
+  },
+  "PL 4909/2026": {
+   "chave": "PL 4909/2026",
+   "slug": "pl-4909-2026",
+   "sigla": "PL",
+   "numero": 4909,
+   "ano": 2026,
+   "tipo": "Projeto de Lei",
+   "ementa": "Dispõe sobre a extinção do vínculo de filiação e a perda do direito a alimentos, no âmbito das relações entre ascendentes e descendentes, em razão da prática de abandono afetivo grave, violência doméstica ou familiar, ou abuso sexual, exploração sexual ou submissão a tratamento cruel ou degradante; altera a Lei nº 10.406, de 10 de janeiro de 2002 (Código Civil), a Lei nº 6.015, de 31 de dezembro de 1973 (Lei de Registros Públicos), e dá outras providências.",
+   "apelido": null,
+   "autores": [
+    "Soraya Santos"
+   ],
+   "data_apresentacao": "2026-08-05",
+   "casa_inicial": "Câmara",
+   "temas": [
+    "Direito Civil e Processual Civil",
+    "Direitos Humanos e Minorias",
+    "Defesa e Segurança"
+   ],
+   "situacao": {
+    "descricao": "Aguardando Envio ao Senado Federal",
+    "data": "2026-12-02",
+    "casa": "Câmara",
+    "norma": null
+   },
+   "url_camara": "https://www.camara.leg.br/propostas-legislativas/2642095",
+   "url_senado": null,
+   "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3168933",
+   "votacoes": [
+    {
+     "id": "2642789-7",
+     "casa": "Câmara",
+     "data_hora": "2026-08-13T12:49:58",
+     "descricao": "Aprovado, por unanimidade, o Requerimento de Urgência (Art. 155 do RICD).",
+     "resultado": "aprovada",
+     "procedimento": true,
+     "nominal": false,
+     "placar": null,
+     "orientacoes": null,
+     "votos": []
+    },
+    {
+     "id": "2642095-29",
+     "casa": "Câmara",
+     "data_hora": "2026-12-02T21:39:53",
+     "descricao": "Aprovado o Projeto de Lei nº 4.909, de 2026.",
+     "resultado": "aprovada",
+     "procedimento": false,
+     "nominal": false,
+     "placar": null,
+     "orientacoes": null,
+     "votos": []
+    },
+    {
+     "id": "2642095-31",
+     "casa": "Câmara",
+     "data_hora": "2026-12-02T21:40:46",
+     "descricao": "Aprovada a Emenda de Redação nº1.",
+     "resultado": "aprovada",
+     "procedimento": true,
+     "nominal": false,
+     "placar": null,
+     "orientacoes": null,
+     "votos": []
+    },
+    {
+     "id": "2642095-33",
+     "casa": "Câmara",
+     "data_hora": "2026-12-02T21:41:20",
+     "descricao": "Aprovada a Redação Final assinada pela relatora, Dep. Amanda Gentil (PP-MA).",
      "resultado": "aprovada",
      "procedimento": true,
      "nominal": false,
@@ -66947,8 +68069,8 @@
     "Economia"
    ],
    "situacao": {
-    "descricao": "Pronta para a pauta na comissão",
-    "data": "2026-04-07",
+    "descricao": "Incluída na pauta da reunião",
+    "data": "2026-12-02",
     "casa": "Senado",
     "norma": null
    },
@@ -68047,7 +69169,7 @@
    ],
    "situacao": {
     "descricao": "Incluída na pauta da reunião",
-    "data": "2026-11-27",
+    "data": "2026-12-03",
     "casa": "Senado",
     "norma": null
    },
@@ -68096,6 +69218,83 @@
      "casa": "Câmara",
      "data_hora": "2025-09-02T20:29:40",
      "descricao": "Aprovada a Redação Final assinada pela relatora, Dep. Sâmia Bomfim (PSOL-SP).",
+     "resultado": "aprovada",
+     "procedimento": true,
+     "nominal": false,
+     "placar": null,
+     "orientacoes": null,
+     "votos": []
+    }
+   ]
+  },
+  "PL 5072/2026": {
+   "chave": "PL 5072/2026",
+   "slug": "pl-5072-2026",
+   "sigla": "PL",
+   "numero": 5072,
+   "ano": 2026,
+   "tipo": "Projeto de Lei",
+   "ementa": "Institui o Passe Enem, benefício tarifário destinado a assegurar gratuidade no transporte público coletivo aos participantes do Exame Nacional do Ensino Médio nos dias de aplicação das provas, e dispõe sobre seu custeio pela União.",
+   "apelido": null,
+   "autores": [
+    "Alice Portugal",
+    "Daiana Santos",
+    "Daniel Almeida",
+    "Enfermeira Rejane",
+    "Gervásio Maia",
+    "Inácio Arruda",
+    "Jandira Feghali",
+    "Márcio Jerry",
+    "Orlando Silva",
+    "Professora Marcivania",
+    "Renildo Calheiros"
+   ],
+   "data_apresentacao": "2026-08-13",
+   "casa_inicial": "Câmara",
+   "temas": [
+    "Viação, Transporte e Mobilidade",
+    "Educação",
+    "Direitos Humanos e Minorias"
+   ],
+   "situacao": {
+    "descricao": "Aguardando Apreciação pelo Senado Federal",
+    "data": "2026-12-04",
+    "casa": "Câmara",
+    "norma": null
+   },
+   "url_camara": "https://www.camara.leg.br/propostas-legislativas/2643736",
+   "url_senado": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176745",
+   "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3172248",
+   "votacoes": [
+    {
+     "id": "2651380-7",
+     "casa": "Câmara",
+     "data_hora": "2026-11-10T19:43:32",
+     "descricao": "Aprovado o Requerimento de Urgência (Art. 155 do RICD).",
+     "resultado": "aprovada",
+     "procedimento": true,
+     "nominal": false,
+     "placar": null,
+     "orientacoes": null,
+     "votos": []
+    },
+    {
+     "id": "2643736-22",
+     "casa": "Câmara",
+     "data_hora": "2026-12-02T18:58:51",
+     "descricao": "Aprovado o Substitutivo ao Projeto de Lei nº 5.072, de 2026, adotado pela relatora da Comissão de Viação e Transportes.",
+     "resultado": "aprovada",
+     "procedimento": false,
+     "nominal": false,
+     "placar": null,
+     "orientacoes": null,
+     "votos": []
+    },
+    {
+     "id": "2643736-25",
+     "casa": "Câmara",
+     "data_hora": "2026-12-02T18:59:49",
+     "descricao": "Aprovada a Redação Final assinada pela relatora, Dep. Lídice da Mata (PSB/BA).",
      "resultado": "aprovada",
      "procedimento": true,
      "nominal": false,
@@ -68906,8 +70105,8 @@
     "Defesa e Segurança"
    ],
    "situacao": {
-    "descricao": "Pronta para a pauta na comissão",
-    "data": "2026-09-01",
+    "descricao": "Incluída na pauta da reunião",
+    "data": "2026-12-07",
     "casa": "Senado",
     "norma": null
    },
@@ -69317,8 +70516,8 @@
     "Educação"
    ],
    "situacao": {
-    "descricao": "Pronta para a pauta na comissão",
-    "data": "2026-11-19",
+    "descricao": "Incluída na pauta da reunião",
+    "data": "2026-12-07",
     "casa": "Senado",
     "norma": null
    },
@@ -70807,13 +72006,13 @@
     "Direito Penal e Processual Penal"
    ],
    "situacao": {
-    "descricao": "Aguardando Autógrafos na Mesa",
-    "data": "2026-11-25",
-    "casa": "Câmara",
+    "descricao": "Aguardando despacho",
+    "data": "2026-12-02",
+    "casa": "Senado",
     "norma": null
    },
    "url_camara": "https://www.camara.leg.br/propostas-legislativas/2647427",
-   "url_senado": null,
+   "url_senado": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176668",
    "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3183470",
    "votacoes": [
     {
@@ -71624,6 +72823,73 @@
      "descricao": "Aprovado o Projeto de Lei nº 5.610, de 2023.",
      "resultado": "aprovada",
      "procedimento": false,
+     "nominal": false,
+     "placar": null,
+     "orientacoes": null,
+     "votos": []
+    }
+   ]
+  },
+  "PL 5621/2023": {
+   "chave": "PL 5621/2023",
+   "slug": "pl-5621-2023",
+   "sigla": "PL",
+   "numero": 5621,
+   "ano": 2023,
+   "tipo": "Projeto de Lei",
+   "ementa": "Estabelece prioridade no acesso ao Programa Minha Casa, Minha Vida algumas categorias de famílias, especialmente aquelas com crianças e adolescentes e com pessoas com câncer",
+   "apelido": null,
+   "autores": [
+    "Reimont"
+   ],
+   "data_apresentacao": "2023-11-21",
+   "casa_inicial": "Câmara",
+   "temas": [
+    "Administração Pública",
+    "Cidades e Desenvolvimento Urbano",
+    "Direitos Humanos e Minorias"
+   ],
+   "situacao": {
+    "descricao": "Aguardando Apreciação pelo Senado Federal",
+    "data": "2026-12-04",
+    "casa": "Câmara",
+    "norma": null
+   },
+   "url_camara": "https://www.camara.leg.br/propostas-legislativas/2405324",
+   "url_senado": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176752",
+   "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2362038",
+   "votacoes": [
+    {
+     "id": "2644738-8",
+     "casa": "Câmara",
+     "data_hora": "2026-11-10T19:22:35",
+     "descricao": "Aprovado, por unanimidade, o Requerimento de Urgência (Art. 155 do RICD).",
+     "resultado": "aprovada",
+     "procedimento": true,
+     "nominal": false,
+     "placar": null,
+     "orientacoes": null,
+     "votos": []
+    },
+    {
+     "id": "2405324-63",
+     "casa": "Câmara",
+     "data_hora": "2026-12-02T21:56:48",
+     "descricao": "Aprovado o Substitutivo ao Projeto de Lei nº 5.621, de 2023, adotado pela relatora da Comissão de Constituição e Justiça e de Cidadania.",
+     "resultado": "aprovada",
+     "procedimento": false,
+     "nominal": false,
+     "placar": null,
+     "orientacoes": null,
+     "votos": []
+    },
+    {
+     "id": "2405324-66",
+     "casa": "Câmara",
+     "data_hora": "2026-12-02T21:57:26",
+     "descricao": "Aprovada a Redação Final assinada pela relatora, Dep. Denise Pessôa (PT/RS).",
+     "resultado": "aprovada",
+     "procedimento": true,
      "nominal": false,
      "placar": null,
      "orientacoes": null,
@@ -73014,7 +74280,7 @@
    ],
    "situacao": {
     "descricao": "Incluída em ordem do dia",
-    "data": "2026-11-20",
+    "data": "2026-11-25",
     "casa": "Senado",
     "norma": null
    },
@@ -73486,8 +74752,8 @@
     "Saúde"
    ],
    "situacao": {
-    "descricao": "Aguardando recebimento de emendas perante a mesa",
-    "data": "2026-11-25",
+    "descricao": "Pronto para deliberação do plenário",
+    "data": "2026-12-03",
     "casa": "Senado",
     "norma": null
    },
@@ -73830,8 +75096,8 @@
     "Turismo"
    ],
    "situacao": {
-    "descricao": "Pronta para a pauta na comissão",
-    "data": "2026-11-25",
+    "descricao": "Incluída na pauta da reunião",
+    "data": "2026-12-04",
     "casa": "Senado",
     "norma": null
    },
@@ -74376,8 +75642,8 @@
     "Direitos Humanos e Minorias"
    ],
    "situacao": {
-    "descricao": "Aguardando Deliberação",
-    "data": "2026-11-27",
+    "descricao": "Pronta para Pauta",
+    "data": "2026-12-03",
     "casa": "Câmara",
     "norma": null
    },
@@ -74404,6 +75670,71 @@
      "descricao": "Aprovadas as Subemendas nºs 1 e 2 ao Substitutivo da Comissão de Cultura.",
      "resultado": "aprovada",
      "procedimento": false,
+     "nominal": false,
+     "placar": null,
+     "orientacoes": null,
+     "votos": []
+    }
+   ]
+  },
+  "PL 5990/2026": {
+   "chave": "PL 5990/2026",
+   "slug": "pl-5990-2026",
+   "sigla": "PL",
+   "numero": 5990,
+   "ano": 2026,
+   "tipo": "Projeto de Lei",
+   "ementa": "Dispõe sobre a responsabilidade na transição administrativa, após a proclamação dos resultados eleitorais, e dá outras providências.",
+   "apelido": null,
+   "autores": [
+    "Chico Alencar"
+   ],
+   "data_apresentacao": "2007-03-13",
+   "casa_inicial": "Câmara",
+   "temas": [
+    "Administração Pública"
+   ],
+   "situacao": {
+    "descricao": "Aguardando despacho",
+    "data": "2026-11-26",
+    "casa": "Senado",
+    "norma": null
+   },
+   "url_camara": "https://www.camara.leg.br/propostas-legislativas/344542",
+   "url_senado": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176613",
+   "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=441913",
+   "votacoes": [
+    {
+     "id": "344542-77",
+     "casa": "Câmara",
+     "data_hora": "2026-04-07T18:41:15",
+     "descricao": "Aprovado o Substitutivo ao Projeto de Lei nº 396, de 2007, da Comissão de Trabalho, de Administração e Serviço Público.",
+     "resultado": "aprovada",
+     "procedimento": false,
+     "nominal": false,
+     "placar": null,
+     "orientacoes": null,
+     "votos": []
+    },
+    {
+     "id": "344542-82",
+     "casa": "Câmara",
+     "data_hora": "2026-04-07T18:54:25",
+     "descricao": "Aprovadas as Subemendas da Comissão de Constituição e Justiça e de Cidadania ao Substitutivo.",
+     "resultado": "aprovada",
+     "procedimento": false,
+     "nominal": false,
+     "placar": null,
+     "orientacoes": null,
+     "votos": []
+    },
+    {
+     "id": "344542-97",
+     "casa": "Câmara",
+     "data_hora": "2026-11-18T17:00:11",
+     "descricao": "Aprovada a Redação Final nos termos do art. 198, parágrafo 5º do Regimento Interno da Câmara dos Deputados.",
+     "resultado": "aprovada",
+     "procedimento": true,
      "nominal": false,
      "placar": null,
      "orientacoes": null,
@@ -77463,9 +78794,9 @@
     "Trabalho e Emprego"
    ],
    "situacao": {
-    "descricao": "Incluída em ordem do dia",
-    "data": "2026-11-30",
-    "casa": "Senado",
+    "descricao": "Apresentação de Proposição",
+    "data": "2026-12-04",
+    "casa": "Câmara",
     "norma": null
    },
    "url_camara": "https://www.camara.leg.br/propostas-legislativas/2234260",
@@ -77575,6 +78906,44 @@
      "procedimento": true,
      "nominal": false,
      "placar": null,
+     "orientacoes": null,
+     "votos": []
+    },
+    {
+     "id": "SF-7123",
+     "casa": "Senado",
+     "data_hora": "2026-12-02",
+     "descricao": "Votação nominal da Emenda nº 16 ao Projeto de Lei nº 6.461, de 2019, destacada.",
+     "resultado": "aprovada",
+     "procedimento": false,
+     "nominal": true,
+     "placar": {
+      "sim": 35,
+      "nao": 33,
+      "abstencao": 0,
+      "outros": [
+       [
+        "Presente – Não registrou voto",
+        8
+       ],
+       [
+        "Não Compareceu",
+        2
+       ],
+       [
+        "Missão da Casa no País/exterior",
+        1
+       ],
+       [
+        "Presidente (art. 51 RISF)",
+        1
+       ],
+       [
+        "Atividade parlamentar",
+        1
+       ]
+      ]
+     },
      "orientacoes": null,
      "votos": []
     }
@@ -77828,8 +79197,8 @@
     "Trabalho e Emprego"
    ],
    "situacao": {
-    "descricao": "Incluída na pauta da reunião",
-    "data": "2026-11-27",
+    "descricao": "Aguardando recebimento de emendas perante a mesa",
+    "data": "2026-12-02",
     "casa": "Senado",
     "norma": null
    },
@@ -79171,8 +80540,8 @@
     "Saúde"
    ],
    "situacao": {
-    "descricao": "Aguardando Envio ao Senado Federal",
-    "data": "2026-11-24",
+    "descricao": "Aguardando Apreciação pelo Senado Federal",
+    "data": "2026-12-01",
     "casa": "Câmara",
     "norma": null
    },
@@ -79303,8 +80672,8 @@
     "Direito Penal e Processual Penal"
    ],
    "situacao": {
-    "descricao": "Aguardando recebimento de emendas perante a mesa",
-    "data": "2026-11-25",
+    "descricao": "Pronto para deliberação do plenário",
+    "data": "2026-12-03",
     "casa": "Senado",
     "norma": null
    },
@@ -79558,6 +80927,71 @@
      "casa": "Câmara",
      "data_hora": "2026-05-19T18:27:47",
      "descricao": "Aprovada a Redação Final assinada pelo relator, Dep. Evair Vieira de Melo (REPUBLIC/ES).",
+     "resultado": "aprovada",
+     "procedimento": true,
+     "nominal": false,
+     "placar": null,
+     "orientacoes": null,
+     "votos": []
+    }
+   ]
+  },
+  "PL 724/2003": {
+   "chave": "PL 724/2003",
+   "slug": "pl-724-2003",
+   "sigla": "PL",
+   "numero": 724,
+   "ano": 2003,
+   "tipo": "Projeto de Lei",
+   "ementa": "Altera a Lei nº 9.503, de 23 de setembro de 1997, que \"Institui o Código de Trânsito Brasileiro\", para dispor sobre circulação de veículos de tração e crimes de trânsito.",
+   "apelido": null,
+   "autores": [
+    "Milton Monti"
+   ],
+   "data_apresentacao": "2003-04-09",
+   "casa_inicial": "Câmara",
+   "temas": [
+    "Viação, Transporte e Mobilidade"
+   ],
+   "situacao": {
+    "descricao": "Arquivada",
+    "data": "2026-12-03",
+    "casa": "Câmara",
+    "norma": null
+   },
+   "url_camara": "https://www.camara.leg.br/propostas-legislativas/110593",
+   "url_senado": null,
+   "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=124587",
+   "votacoes": [
+    {
+     "id": "2629971-7",
+     "casa": "Câmara",
+     "data_hora": "2026-11-10T18:13:36",
+     "descricao": "Aprovado, por unanimidade, o Requerimento de Urgência (Art. 155 do RICD).",
+     "resultado": "aprovada",
+     "procedimento": true,
+     "nominal": false,
+     "placar": null,
+     "orientacoes": null,
+     "votos": []
+    },
+    {
+     "id": "110593-119",
+     "casa": "Câmara",
+     "data_hora": "2026-12-03T13:56:37",
+     "descricao": "Aprovada a Subemenda Substitutiva ao Projeto de Lei nº 8.841, de 2017,  adotada pelo relator da Comissão de Constituição e Justiça e de Cidadania.",
+     "resultado": "aprovada",
+     "procedimento": false,
+     "nominal": false,
+     "placar": null,
+     "orientacoes": null,
+     "votos": []
+    },
+    {
+     "id": "110593-121",
+     "casa": "Câmara",
+     "data_hora": "2026-12-03T13:57:44",
+     "descricao": "Aprovada a Redação Final assinada pela relator, Dep. Tião Medeiros (PP-PR).",
      "resultado": "aprovada",
      "procedimento": true,
      "nominal": false,
@@ -81975,8 +83409,8 @@
     "Direitos Humanos e Minorias"
    ],
    "situacao": {
-    "descricao": "Aguardando Deliberação",
-    "data": "2026-11-30",
+    "descricao": "Pronta para Pauta",
+    "data": "2026-12-03",
     "casa": "Câmara",
     "norma": null
    },
@@ -83613,8 +85047,8 @@
     "Direito Penal e Processual Penal"
    ],
    "situacao": {
-    "descricao": "Incluída na pauta da reunião",
-    "data": "2026-11-30",
+    "descricao": "Aguardando designação do relator",
+    "data": "2026-12-02",
     "casa": "Senado",
     "norma": null
    },
@@ -86456,6 +87890,107 @@
        ]
       ]
      },
+     "orientacoes": null,
+     "votos": []
+    }
+   ]
+  },
+  "PLP 150/2022": {
+   "chave": "PLP 150/2022",
+   "slug": "plp-150-2022",
+   "sigla": "PLP",
+   "numero": 150,
+   "ano": 2022,
+   "tipo": "Projeto de Lei Complementar",
+   "ementa": "Institui a Política Nacional de Bioeconomia, em articulação com a implementação de diretrizes e bases do planejamento do desenvolvimento nacional equilibrado, e altera a Lei nº 10.177, de 12 de janeiro de 2001, a Lei Complementar nº 124, de 3 de janeiro de 2007, a Lei Complementar nº 125, de 3 de janeiro de 2007, a Lei Complementar nº 129, de 8 de janeiro de 2009, e a Lei nº 12.187, de 29 de dezembro de 2009.",
+   "apelido": null,
+   "autores": [
+    "Da Vitoria",
+    "Dr. Luiz Ovando",
+    "Francisco Jr.",
+    "Zé Vitor"
+   ],
+   "data_apresentacao": "2022-12-06",
+   "casa_inicial": "Câmara",
+   "temas": [
+    "Economia",
+    "Meio Ambiente e Desenvolvimento Sustentável"
+   ],
+   "situacao": {
+    "descricao": "Aguardando Envio ao Senado Federal",
+    "data": "2026-12-02",
+    "casa": "Câmara",
+    "norma": null
+   },
+   "url_camara": "https://www.camara.leg.br/propostas-legislativas/2341099",
+   "url_senado": null,
+   "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2221184",
+   "votacoes": [
+    {
+     "id": "2636093-7",
+     "casa": "Câmara",
+     "data_hora": "2026-11-17T16:30:58",
+     "descricao": "Aprovado o Requerimento de Urgência (Art. 155 do RICD).",
+     "resultado": "aprovada",
+     "procedimento": true,
+     "nominal": false,
+     "placar": null,
+     "orientacoes": null,
+     "votos": []
+    },
+    {
+     "id": "2341099-75",
+     "casa": "Câmara",
+     "data_hora": "2026-12-02T20:18:24",
+     "descricao": "Aprovado o Substitutivo ao Projeto de Lei Complementar nº 150, de 2022, adotado pelo relator da Comissão de Meio Ambiente e Desenvolvimento Sustentável, ressalvado o destaque. Sim: 396; Não: 41; Total: 437.",
+     "resultado": "aprovada",
+     "procedimento": false,
+     "nominal": true,
+     "placar": {
+      "sim": 396,
+      "nao": 41,
+      "abstencao": 0,
+      "outros": [
+       [
+        "Outros registros",
+        1
+       ]
+      ]
+     },
+     "orientacoes": null,
+     "votos": []
+    },
+    {
+     "id": "2341099-79",
+     "casa": "Câmara",
+     "data_hora": "2026-12-02T20:33:53",
+     "descricao": "Mantido o texto. Sim: 289; Não: 128; Total: 417.",
+     "resultado": null,
+     "procedimento": true,
+     "nominal": true,
+     "placar": {
+      "sim": 289,
+      "nao": 128,
+      "abstencao": 0,
+      "outros": [
+       [
+        "Outros registros",
+        1
+       ]
+      ]
+     },
+     "orientacoes": null,
+     "votos": []
+    },
+    {
+     "id": "2341099-81",
+     "casa": "Câmara",
+     "data_hora": "2026-12-02T20:34:31",
+     "descricao": "Aprovada a Redação Final assinada pelo relator, Dep. Rodrigo Rollemberg (PSB/DF).",
+     "resultado": "aprovada",
+     "procedimento": true,
+     "nominal": false,
+     "placar": null,
      "orientacoes": null,
      "votos": []
     }
@@ -89766,10 +91301,10 @@
     "Finanças Públicas e Orçamento"
    ],
    "situacao": {
-    "descricao": "Remetida à sanção",
-    "data": "2026-11-16",
+    "descricao": "Transformada em norma jurídica com veto parcial",
+    "data": "2026-12-07",
     "casa": "Senado",
-    "norma": null
+    "norma": "Lei Complementar nº 240 de 04/12/2026"
    },
    "url_camara": "https://www.camara.leg.br/propostas-legislativas/2580259",
    "url_senado": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175647",
@@ -90789,7 +92324,7 @@
     "Finanças Públicas e Orçamento"
    ],
    "situacao": {
-    "descricao": "Aguardando Deliberação",
+    "descricao": "Pronta para Pauta",
     "data": "2026-10-15",
     "casa": "Câmara",
     "norma": null
@@ -90880,7 +92415,7 @@
    ],
    "situacao": {
     "descricao": "Transformado em Norma Jurídica",
-    "data": "2026-11-25",
+    "data": "2026-12-03",
     "casa": "Câmara",
     "norma": "Lei Complementar nº 239 de 24/11/2026"
    },
@@ -93343,7 +94878,7 @@
    ],
    "situacao": {
     "descricao": "Incluída em ordem do dia",
-    "data": "2026-11-30",
+    "data": "2026-11-27",
     "casa": "Senado",
     "norma": null
    },
