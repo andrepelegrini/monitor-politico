@@ -1,59 +1,67 @@
 {
- "coletado_em": "2026-12-04T17:51:26+00:00",
+ "coletado_em": "2026-12-07T22:42:50+00:00",
  "periodo": {
-  "votacoes_desde": "2026-11-04",
-  "pauta_ate": "2026-12-10"
+  "votacoes_desde": "2026-11-07",
+  "pauta_ate": "2026-12-13"
  },
  "pauta": [
   {
    "casa": "Câmara",
-   "data_hora": "2026-12-04T11:16",
+   "data_hora": "2026-12-08T13:55",
    "sessao": "Sessão Deliberativa",
+   "itens": []
+  },
+  {
+   "casa": "Senado",
+   "data_hora": "2026-12-08T14:00",
+   "sessao": "Sessão deliberativa ordinária",
    "itens": [
     {
-     "chave": "PL 6063/2026",
-     "ementa": "Altera o art. 40 da Lei nº 9.096, de 19 de setembro de 1995, para determinar a consignação da previsão orçamentária do Fundo Partidário no Anexo do Poder Executivo.",
-     "fase": "Requerimentos de Urgência Art. 155"
+     "chave": "PLP 80/2026",
+     "ementa": "Altera a Lei nº 14.301, de 7 de janeiro de 2022, para prorrogar o prazo de vigência da não incidência do Adicional ao Frete para a Renovação da Marinha Mercante (AFRMM) nas navegações de cabotagem, interior fluvial e lacustre, desde que a origem ou o destino seja porto localizado na Região Norte ou Nordeste do País.",
+     "fase": null
     },
     {
-     "chave": "PEC 34/2024",
-     "ementa": "Inclui a primeira infância como beneficiária de direitos e garantias, no Texto Constitucional.",
-     "fase": "Requerimentos de autoria de Deputados"
+     "chave": "PL 1134/2025",
+     "ementa": "Altera a Lei nº 9.503, de 23 de setembro de 1997 (Código de Trânsito Brasileiro), para dispor sobre os padrões de segurança e de saúde dos motoristas profissionais em relação aos veículos por eles conduzidos.",
+     "fase": null
     },
     {
-     "chave": "PL 5742/2026",
-     "ementa": "Dispõe sobre medidas tributárias e aduaneiras referentes à realização da Copa do Mundo Feminina da Fédération Internationale de Football Association – FIFA 2027 na República Federativa do Brasil.",
-     "fase": "Discussão"
+     "chave": "PL 2720/2023",
+     "ementa": "Tipifica crimes de discriminação contra pessoas expostas politicamente, contra pessoas que estejam respondendo a investigação preliminar, a termo circunstanciado, a inquérito ou a qualquer outro procedimento investigatório de infração penal, civil ou administrativa ou contra pessoas que figurem como parte ré de processo judicial em curso; altera a Lei nº 13.506, de 13 de novembro de 2017, para prescrever os procedimentos a serem adotados pelas instituições financeiras nos casos de negativa de abertura ou manutenção de conta ou de recusa na concessão de crédito; e dá outras providências.",
+     "fase": null
     },
     {
-     "chave": "PL 294/2015",
-     "ementa": "Altera as Leis nos 8.212 e 8.213, ambas de 24 de julho de 1991, que dispõem sobre os Planos de Custeio e de Benefícios da Previdência Social, para incluir o ministro de confissão religiosa de matriz africana como segurado individual.",
-     "fase": "Discussão"
+     "chave": "PL 5807/2025",
+     "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para tipificar o crime de posse de artefatos e embalagens para falsificação de produtos alimentícios, bebidas ou suplementos alimentares, incluir bebidas e suplementos alimentares no tipo penal previsto no art. 272 e estabelecer qualificadora para o resultado morte ou lesão corporal grave ou gravíssima nesse crime; altera a Lei nº 8.072, de 25 de julho de 1990 (Lei dos Crimes Hediondos), para incluir entre os crimes hediondos o crime de falsificação, corrupção, adulteração ou alteração de substâncias, produtos alimentícios, bebidas ou suplementos alimentares na sua forma qualificada; e altera as Leis nºs 8.176, de 8 de fevereiro de 1991, 12.305, de 2 de agosto de 2010, e 9.478, de 6 de agosto de 1997.",
+     "fase": null
     },
     {
-     "chave": "PL 7687/2017",
-     "ementa": "Estabelece sanções para a discriminação contra profissionais de limpeza pública.",
-     "fase": "Discussão"
+     "chave": "PL 6047/2026",
+     "ementa": "Denomina \"Lago Senador Eunício Oliveira\" o reservatório do Açude Público Fronteiras, conhecido como Lago de Fronteiras, no Município de Crateús, no Estado do Ceará.",
+     "fase": null
+    }
+   ]
+  },
+  {
+   "casa": "Senado",
+   "data_hora": "2026-12-09T14:00",
+   "sessao": "Sessão deliberativa ordinária",
+   "itens": [
+    {
+     "chave": "PL 3984/2025",
+     "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), e as Leis nºs 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), 7.210, de 11 de julho de 1984 (Lei de Execução Penal), 10.406, de 10 de janeiro de 2002 (Código Civil), 9.394, de 20 de dezembro de 1996 (Lei de Diretrizes e Bases da Educação Nacional), e 14.432, de 3 de agosto de 2022; e dá outras providências.",
+     "fase": "Discussão, em turno único"
     },
     {
-     "chave": "PL 4754/2024",
-     "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 – Código Penal, para prever a perda automática de cargo, função pública ou mandato eletivo em caso de condenação por estupro de vulnerável.",
-     "fase": "Discussão"
+     "chave": "PLS 49/2015",
+     "ementa": "Institui a Política Nacional do Livro e regulação de preços.",
+     "fase": "Discussão, em turno único"
     },
     {
-     "chave": "PL 2500/2025",
-     "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 – Código Penal, e a Lei nº 7.210, de 11 de julho de 1984 – Lei de Execução Penal, para endurecer os requisitos de progressão de regime e livramento condicional de reincidentes em crimes patrimoniais praticados com violência ou grave ameaça à pessoa.",
-     "fase": "Discussão"
-    },
-    {
-     "chave": "PL 2427/2026",
-     "ementa": "Dispõe sobre a possibilidade dos fundos constitucionais de que trata o art. 159, inciso I, alínea c da Constituição Federal, e do Fundo de Desenvolvimento do Nordeste (FDNE), instituído pela Medida Provisória 2.156-5, de 24 de agosto de 2001, oferecerem garantias a operações de crédito voltadas à execução de projetos estruturantes.",
-     "fase": "Discussão"
-    },
-    {
-     "chave": "PL 3716/2026",
-     "ementa": "Revoga dispositivo da Lei nº 10.848, de 15 de março de 2004.",
-     "fase": "Discussão"
+     "chave": "PDL 274/2026",
+     "ementa": "Aprova o texto do Acordo sobre o Reconhecimento Mútuo de Medidas de Proteção às Mulheres em Situações de Violência de Gênero entre Estados Partes do Mercosul e Estados Associados, assinado em Assunção, em 20 de julho de 2022.",
+     "fase": "Discussão, em turno único"
     }
    ]
   }
@@ -213,10 +221,10 @@
     "Meio Ambiente e Desenvolvimento Sustentável"
    ],
    "situacao": {
-    "descricao": "Aprovada",
-    "data": "2026-12-02",
-    "casa": "Senado",
-    "norma": null
+    "descricao": "Transformado em Norma Jurídica",
+    "data": "2026-12-07",
+    "casa": "Câmara",
+    "norma": "Lei nº 15.567 de 04/12/2026"
    },
    "url_camara": "https://www.camara.leg.br/propostas-legislativas/2643429",
    "url_senado": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175449",
@@ -281,10 +289,10 @@
     "Previdência e Assistência Social"
    ],
    "situacao": {
-    "descricao": "Aprovada",
-    "data": "2026-12-02",
-    "casa": "Senado",
-    "norma": null
+    "descricao": "Transformado em Norma Jurídica",
+    "data": "2026-12-07",
+    "casa": "Câmara",
+    "norma": "Lei nº 15.568 de 04/12/2026"
    },
    "url_camara": "https://www.camara.leg.br/propostas-legislativas/2643435",
    "url_senado": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175455",
@@ -415,10 +423,10 @@
     "Relações Internacionais e Comércio Exterior"
    ],
    "situacao": {
-    "descricao": "Aprovada",
-    "data": "2026-12-02",
-    "casa": "Senado",
-    "norma": null
+    "descricao": "Transformado em Norma Jurídica",
+    "data": "2026-12-07",
+    "casa": "Câmara",
+    "norma": "Lei nº 15.569 de 04/12/2026"
    },
    "url_camara": "https://www.camara.leg.br/propostas-legislativas/2648606",
    "url_senado": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176004",
@@ -550,8 +558,8 @@
     "Relações Internacionais e Comércio Exterior"
    ],
    "situacao": {
-    "descricao": "Aguardando recebimento de emendas",
-    "data": "2026-12-03",
+    "descricao": "Matéria com a relatoria",
+    "data": "2026-12-07",
     "casa": "Senado",
     "norma": null
    },
@@ -585,6 +593,35 @@
     }
    ]
   },
+  "PDL 274/2026": {
+   "chave": "PDL 274/2026",
+   "slug": "pdl-274-2026",
+   "sigla": "PDL",
+   "numero": 274,
+   "ano": 2026,
+   "tipo": "Projeto de Decreto Legislativo de Acordos, tratados ou atos internacionais",
+   "ementa": "Aprova o texto do Acordo sobre o Reconhecimento Mútuo de Medidas de Proteção às Mulheres em Situações de Violência de Gênero entre os Estados Partes do MERCOSUL e Estados Associados, assinado na cidade de Assunção, República do Paraguai, em 20 de julho de 2022",
+   "apelido": null,
+   "autores": [
+    "Representação Brasileira no Parlamento do Mercosul"
+   ],
+   "data_apresentacao": "2026-05-04",
+   "casa_inicial": "Câmara",
+   "temas": [
+    "Direitos Humanos e Minorias",
+    "Relações Internacionais e Comércio Exterior"
+   ],
+   "situacao": {
+    "descricao": "Incluída em ordem do dia",
+    "data": "2026-11-27",
+    "casa": "Senado",
+    "norma": null
+   },
+   "url_camara": "https://www.camara.leg.br/propostas-legislativas/2620905",
+   "url_senado": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176152",
+   "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3122361",
+   "votacoes": []
+  },
   "PDL 366/2025": {
    "chave": "PDL 366/2025",
    "slug": "pdl-366-2025",
@@ -604,8 +641,8 @@
     "Relações Internacionais e Comércio Exterior"
    ],
    "situacao": {
-    "descricao": "Aguardando recebimento de emendas",
-    "data": "2026-12-03",
+    "descricao": "Matéria com a relatoria",
+    "data": "2026-12-07",
     "casa": "Senado",
     "norma": null
    },
@@ -713,8 +750,8 @@
     "Relações Internacionais e Comércio Exterior"
    ],
    "situacao": {
-    "descricao": "Aguardando recebimento de emendas",
-    "data": "2026-12-03",
+    "descricao": "Matéria com a relatoria",
+    "data": "2026-12-07",
     "casa": "Senado",
     "norma": null
    },
@@ -755,26 +792,26 @@
    "numero": 1,
    "ano": 2025,
    "tipo": "Proposta de Emenda à Constituição",
-   "ementa": "Altera a Constituição Federal para garantir que os recursos transferidos pela União ao Fundo Constitucional do Distrito Federal (FCDF) sejam corrigidos anualmente pela variação da receita corrente líquida (RCL) da União.",
+   "ementa": "Altera o art. 21 da Constituição Federal para dispor sobre o custeio, pela União, das forças de segurança do Distrito Federal; e revoga o § 4º do art. 32 da Constituição Federal.",
    "apelido": "PEC do Fundo Constitucional do DF",
    "autores": [
-    "Senador Izalci Lucas (PL/DF), Senador Plínio Valério (PSDB/AM), Senador Alan Rick (UNIÃO/AC), Senador Lucas Barreto (PSD/AP), Senador Carlos Portinho (PL/RJ), Senador Hamilton Mourão (REPUBLICANOS/RS), Senador Vanderlan Cardoso (PSD/GO), Senadora Professora Dorinha Seabra (UNIÃO/TO), Senador Eduardo Girão (NOVO/CE), Senador Eduardo Gomes (PL/TO), Senador Wilder Morais (PL/GO), Senador Carlos Viana (PODEMOS/MG), Senador Mecias de Jesus (REPUBLICANOS/RR), Senador Irajá (PSD/TO), Senador Laércio Oliveira (PP/SE), Senador Zequinha Marinho (PODEMOS/PA), Senador Nelsinho Trad (PSD/MS), Senador Dr. Hiran (PP/RR), Senador Magno Malta (PL/ES), Senador Giordano (MDB/SP), Senador Jorge Seif (PL/SC), Senadora Tereza Cristina (PP/MS), Senador Flávio Bolsonaro (PL/RJ), Senador Styvenson Valentim (PODEMOS/RN), Senador Weverton (PDT/MA), Senador Fernando Dueire (MDB/PE), Senador Marcos Rogério (PL/RO), Senador Jaime Bagattoli (PL/RO), Senadora Mara Gabrilli (PSD/SP), Senadora Daniella Ribeiro (PSD/PB), Senador Oriovisto Guimarães (PODEMOS/PR), Senadora Dra. Eudócia (PL/AL)"
+    "Senado Federal - Izalci Lucas"
    ],
    "data_apresentacao": "2025-01-10",
    "casa_inicial": "Senado",
    "temas": [
-    "Organização Federativa",
-    "Finanças Públicas"
+    "Defesa e Segurança",
+    "Finanças Públicas e Orçamento"
    ],
    "situacao": {
-    "descricao": "Aprovada",
-    "data": "2026-12-02",
-    "casa": "Senado",
+    "descricao": "Apresentação de Proposição",
+    "data": "2026-12-04",
+    "casa": "Câmara",
     "norma": null
    },
-   "url_camara": null,
+   "url_camara": "https://www.camara.leg.br/propostas-legislativas/2662393",
    "url_senado": "https://www25.senado.leg.br/web/atividade/materias/-/materia/166999",
-   "url_inteiro_teor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/111c780f-39e8-4daf-8d88-079dee9689f3",
+   "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3210793",
    "votacoes": [
     {
      "id": "SF-7121",
@@ -2194,6 +2231,6669 @@
    "url_camara": "https://www.camara.leg.br/propostas-legislativas/2458742",
    "url_senado": null,
    "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2478291",
+   "votacoes": [
+    {
+     "id": "2458742-123",
+     "casa": "Câmara",
+     "data_hora": "2026-12-04T11:21:37",
+     "descricao": "Rejeitado o Requerimento.",
+     "resultado": "rejeitada",
+     "procedimento": true,
+     "nominal": false,
+     "placar": null,
+     "orientacoes": null,
+     "votos": []
+    },
+    {
+     "id": "2458742-125",
+     "casa": "Câmara",
+     "data_hora": "2026-12-04T11:21:52",
+     "descricao": "Rejeitado o Requerimento.",
+     "resultado": "rejeitada",
+     "procedimento": true,
+     "nominal": false,
+     "placar": null,
+     "orientacoes": null,
+     "votos": []
+    },
+    {
+     "id": "2458742-128",
+     "casa": "Câmara",
+     "data_hora": "2026-12-04T11:22:50",
+     "descricao": "Rejeitado o Requerimento.",
+     "resultado": "rejeitada",
+     "procedimento": true,
+     "nominal": false,
+     "placar": null,
+     "orientacoes": null,
+     "votos": []
+    },
+    {
+     "id": "2458742-130",
+     "casa": "Câmara",
+     "data_hora": "2026-12-04T11:55:48",
+     "descricao": "Aprovado, em primeiro turno, o Substitutivo à Proposta de Emenda à Constituição nº 34, de 2024, da Comissão Especial. Sim: 448; Não: 3; Total: 451.",
+     "resultado": "aprovada",
+     "procedimento": false,
+     "nominal": true,
+     "placar": {
+      "sim": 448,
+      "nao": 3,
+      "abstencao": 0,
+      "outros": []
+     },
+     "orientacoes": [
+      [
+       "MISSÃO",
+       null
+      ],
+      [
+       "Fdr PSOL-REDE",
+       "Sim"
+      ],
+      [
+       "Governo",
+       null
+      ],
+      [
+       "Fdr PT-PCdoB-PV",
+       null
+      ],
+      [
+       "PDT",
+       null
+      ],
+      [
+       "Minoria",
+       null
+      ],
+      [
+       "AVANTE",
+       null
+      ],
+      [
+       "Maioria",
+       null
+      ],
+      [
+       "NOVO",
+       "Sim"
+      ],
+      [
+       "PRD",
+       null
+      ],
+      [
+       "Bl UniPpPsd...",
+       "Sim"
+      ],
+      [
+       "Oposição",
+       null
+      ],
+      [
+       "SOLIDARIEDADE",
+       null
+      ],
+      [
+       "PL",
+       "Sim"
+      ],
+      [
+       "PSB",
+       null
+      ]
+     ],
+     "votos": [
+      {
+       "id": 220714,
+       "nome": "Adail Filho",
+       "partido": "MDB",
+       "uf": "AM",
+       "voto": "Sim"
+      },
+      {
+       "id": 204560,
+       "nome": "Adolfo Viana",
+       "partido": "PSDB",
+       "uf": "BA",
+       "voto": "Sim"
+      },
+      {
+       "id": 204528,
+       "nome": "Adriana Ventura",
+       "partido": "NOVO",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 121948,
+       "nome": "Adriano do Baldy",
+       "partido": "PP",
+       "uf": "GO",
+       "voto": "Sim"
+      },
+      {
+       "id": 160508,
+       "nome": "Afonso Florence",
+       "partido": "PT",
+       "uf": "BA",
+       "voto": "Sim"
+      },
+      {
+       "id": 136811,
+       "nome": "Afonso Hamm",
+       "partido": "PP",
+       "uf": "RS",
+       "voto": "Sim"
+      },
+      {
+       "id": 178835,
+       "nome": "Afonso Motta",
+       "partido": "PDT",
+       "uf": "RS",
+       "voto": "Sim"
+      },
+      {
+       "id": 204495,
+       "nome": "Airton Faleiro",
+       "partido": "PT",
+       "uf": "PA",
+       "voto": "Sim"
+      },
+      {
+       "id": 73579,
+       "nome": "Alberto Fraga",
+       "partido": "PL",
+       "uf": "DF",
+       "voto": "Sim"
+      },
+      {
+       "id": 220538,
+       "nome": "Albuquerque",
+       "partido": "REPUBLICANOS",
+       "uf": "RR",
+       "voto": "Sim"
+      },
+      {
+       "id": 160559,
+       "nome": "Alceu Moreira",
+       "partido": "MDB",
+       "uf": "RS",
+       "voto": "Sim"
+      },
+      {
+       "id": 204501,
+       "nome": "Alencar Santana",
+       "partido": "PT",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 178972,
+       "nome": "Alex Manente",
+       "partido": "CIDADANIA",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 220542,
+       "nome": "Alexandre Guimarães",
+       "partido": "MDB",
+       "uf": "TO",
+       "voto": "Sim"
+      },
+      {
+       "id": 160545,
+       "nome": "Alexandre Leite",
+       "partido": "UNIÃO",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 220554,
+       "nome": "Alexandre Lindenmeyer",
+       "partido": "PT",
+       "uf": "RS",
+       "voto": "Sim"
+      },
+      {
+       "id": 221148,
+       "nome": "Alfredinho",
+       "partido": "PT",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 220576,
+       "nome": "Alfredo Gaspar",
+       "partido": "PL",
+       "uf": "AL",
+       "voto": "Sim"
+      },
+      {
+       "id": 74057,
+       "nome": "Alice Portugal",
+       "partido": "PCdoB",
+       "uf": "BA",
+       "voto": "Sim"
+      },
+      {
+       "id": 178927,
+       "nome": "Aliel Machado",
+       "partido": "PV",
+       "uf": "PR",
+       "voto": "Sim"
+      },
+      {
+       "id": 220707,
+       "nome": "Amanda Gentil",
+       "partido": "PP",
+       "uf": "MA",
+       "voto": "Sim"
+      },
+      {
+       "id": 204356,
+       "nome": "Amaro Neto",
+       "partido": "PP",
+       "uf": "ES",
+       "voto": "Sim"
+      },
+      {
+       "id": 220715,
+       "nome": "Amom Mandel",
+       "partido": "REPUBLICANOS",
+       "uf": "AM",
+       "voto": "Sim"
+      },
+      {
+       "id": 107970,
+       "nome": "Ana Paula Leão",
+       "partido": "PP",
+       "uf": "MG",
+       "voto": "Sim"
+      },
+      {
+       "id": 220556,
+       "nome": "Ana Paula Lima",
+       "partido": "PT",
+       "uf": "SC",
+       "voto": "Sim"
+      },
+      {
+       "id": 220632,
+       "nome": "Ana Pimentel",
+       "partido": "PT",
+       "uf": "MG",
+       "voto": "Sim"
+      },
+      {
+       "id": 220676,
+       "nome": "Andreia Siqueira",
+       "partido": "PSB",
+       "uf": "PA",
+       "voto": "Sim"
+      },
+      {
+       "id": 178831,
+       "nome": "André Abdon",
+       "partido": "PP",
+       "uf": "AP",
+       "voto": "Sim"
+      },
+      {
+       "id": 220657,
+       "nome": "André Fernandes",
+       "partido": "PL",
+       "uf": "CE",
+       "voto": "Sim"
+      },
+      {
+       "id": 204423,
+       "nome": "André Ferreira",
+       "partido": "PL",
+       "uf": "PE",
+       "voto": "Sim"
+      },
+      {
+       "id": 133439,
+       "nome": "André Figueiredo",
+       "partido": "PDT",
+       "uf": "CE",
+       "voto": "Sim"
+      },
+      {
+       "id": 178882,
+       "nome": "André Fufuca",
+       "partido": "PP",
+       "uf": "MA",
+       "voto": "Sim"
+      },
+      {
+       "id": 220544,
+       "nome": "Antonio Andrade",
+       "partido": "PSDB",
+       "uf": "TO",
+       "voto": "Sim"
+      },
+      {
+       "id": 160553,
+       "nome": "Antonio Brito",
+       "partido": "PSD",
+       "uf": "BA",
+       "voto": "Sim"
+      },
+      {
+       "id": 220638,
+       "nome": "Antonio Carlos Rodrigues",
+       "partido": "PODE",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 123756,
+       "nome": "Antônia Lúcia",
+       "partido": "MDB",
+       "uf": "AC",
+       "voto": "Sim"
+      },
+      {
+       "id": 220675,
+       "nome": "Antônio Doido",
+       "partido": "MDB",
+       "uf": "PA",
+       "voto": "Sim"
+      },
+      {
+       "id": 220549,
+       "nome": "Any Ortiz",
+       "partido": "PP",
+       "uf": "RS",
+       "voto": "Sim"
+      },
+      {
+       "id": 73433,
+       "nome": "Arlindo Chinaglia",
+       "partido": "PT",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 141391,
+       "nome": "Arnaldo Jardim",
+       "partido": "CIDADANIA",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 160600,
+       "nome": "Arthur Oliveira Maia",
+       "partido": "UNIÃO",
+       "uf": "BA",
+       "voto": "Sim"
+      },
+      {
+       "id": 160512,
+       "nome": "Aureo Ribeiro",
+       "partido": "SOLIDARIEDADE",
+       "uf": "RJ",
+       "voto": "Sim"
+      },
+      {
+       "id": 74646,
+       "nome": "Aécio Neves",
+       "partido": "PSDB",
+       "uf": "MG",
+       "voto": "Sim"
+      },
+      {
+       "id": 69871,
+       "nome": "Bacelar",
+       "partido": "PV",
+       "uf": "BA",
+       "voto": "Sim"
+      },
+      {
+       "id": 178975,
+       "nome": "Baleia Rossi",
+       "partido": "MDB",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 220605,
+       "nome": "Bandeira de Mello",
+       "partido": "PV",
+       "uf": "RJ",
+       "voto": "Sim"
+      },
+      {
+       "id": 220612,
+       "nome": "Bebeto",
+       "partido": "PP",
+       "uf": "RJ",
+       "voto": "Sim"
+      },
+      {
+       "id": 73701,
+       "nome": "Benedita da Silva",
+       "partido": "PT",
+       "uf": "RJ",
+       "voto": "Sim"
+      },
+      {
+       "id": 109429,
+       "nome": "Benes Leocádio",
+       "partido": "UNIÃO",
+       "uf": "RN",
+       "voto": "Sim"
+      },
+      {
+       "id": 204358,
+       "nome": "Beto Pereira",
+       "partido": "REPUBLICANOS",
+       "uf": "MS",
+       "voto": "Sim"
+      },
+      {
+       "id": 220698,
+       "nome": "Beto Preto",
+       "partido": "PSD",
+       "uf": "PR",
+       "voto": "Sim"
+      },
+      {
+       "id": 220683,
+       "nome": "Beto Richa",
+       "partido": "PSDB",
+       "uf": "PR",
+       "voto": "Sim"
+      },
+      {
+       "id": 204374,
+       "nome": "Bia Kicis",
+       "partido": "PL",
+       "uf": "DF",
+       "voto": "Sim"
+      },
+      {
+       "id": 160538,
+       "nome": "Bohn Gass",
+       "partido": "PT",
+       "uf": "RS",
+       "voto": "Sim"
+      },
+      {
+       "id": 210989,
+       "nome": "Bruno Farias",
+       "partido": "REPUBLICANOS",
+       "uf": "MG",
+       "voto": "Sim"
+      },
+      {
+       "id": 220635,
+       "nome": "Bruno Ganem",
+       "partido": "PODE",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 220574,
+       "nome": "Cabo Gilberto Silva",
+       "partido": "PL",
+       "uf": "PB",
+       "voto": "Sim"
+      },
+      {
+       "id": 220548,
+       "nome": "Camila Jara",
+       "partido": "PT",
+       "uf": "MS",
+       "voto": "Sim"
+      },
+      {
+       "id": 204572,
+       "nome": "Capitão Alberto Neto",
+       "partido": "PL",
+       "uf": "AM",
+       "voto": "Sim"
+      },
+      {
+       "id": 220690,
+       "nome": "Capitão Alden",
+       "partido": "PL",
+       "uf": "BA",
+       "voto": "Sim"
+      },
+      {
+       "id": 178829,
+       "nome": "Capitão Augusto",
+       "partido": "PL",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 178962,
+       "nome": "Carlos Gomes",
+       "partido": "REPUBLICANOS",
+       "uf": "RS",
+       "voto": "Sim"
+      },
+      {
+       "id": 178993,
+       "nome": "Carlos Henrique Gaguim",
+       "partido": "UNIÃO",
+       "uf": "TO",
+       "voto": "Sim"
+      },
+      {
+       "id": 204460,
+       "nome": "Carlos Jordy",
+       "partido": "PL",
+       "uf": "RJ",
+       "voto": "Sim"
+      },
+      {
+       "id": 74262,
+       "nome": "Carlos Sampaio",
+       "partido": "PSD",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 204426,
+       "nome": "Carlos Veras",
+       "partido": "PT",
+       "uf": "PE",
+       "voto": "Sim"
+      },
+      {
+       "id": 141398,
+       "nome": "Carlos Zarattini",
+       "partido": "PT",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 220704,
+       "nome": "Carol Dartora",
+       "partido": "PT",
+       "uf": "PR",
+       "voto": "Sim"
+      },
+      {
+       "id": 204369,
+       "nome": "Caroline de Toni",
+       "partido": "PL",
+       "uf": "SC",
+       "voto": "Sim"
+      },
+      {
+       "id": 220699,
+       "nome": "Castro Neto",
+       "partido": "MDB",
+       "uf": "PI",
+       "voto": "Sim"
+      },
+      {
+       "id": 204496,
+       "nome": "Celso Sabino",
+       "partido": "PDT",
+       "uf": "PA",
+       "voto": "Sim"
+      },
+      {
+       "id": 205476,
+       "nome": "Charles Fernandes",
+       "partido": "PSD",
+       "uf": "BA",
+       "voto": "Sim"
+      },
+      {
+       "id": 74171,
+       "nome": "Chico Alencar",
+       "partido": "PSOL",
+       "uf": "RJ",
+       "voto": "Sim"
+      },
+      {
+       "id": 204462,
+       "nome": "Chris Tonietto",
+       "partido": "PL",
+       "uf": "RJ",
+       "voto": "Sim"
+      },
+      {
+       "id": 74537,
+       "nome": "Claudio Cajado",
+       "partido": "PP",
+       "uf": "BA",
+       "voto": "Sim"
+      },
+      {
+       "id": 88256,
+       "nome": "Clodoaldo Magalhães",
+       "partido": "PV",
+       "uf": "PE",
+       "voto": "Sim"
+      },
+      {
+       "id": 98148,
+       "nome": "Cobalchini",
+       "partido": "MDB",
+       "uf": "SC",
+       "voto": "Sim"
+      },
+      {
+       "id": 220594,
+       "nome": "Coronel Assis",
+       "partido": "PL",
+       "uf": "MT",
+       "voto": "Sim"
+      },
+      {
+       "id": 204378,
+       "nome": "Coronel Chrisóstomo",
+       "partido": "PL",
+       "uf": "RO",
+       "voto": "Sim"
+      },
+      {
+       "id": 220595,
+       "nome": "Coronel Fernanda",
+       "partido": "PL",
+       "uf": "MT",
+       "voto": "Sim"
+      },
+      {
+       "id": 220666,
+       "nome": "Coronel Meira",
+       "partido": "PL",
+       "uf": "PE",
+       "voto": "Sim"
+      },
+      {
+       "id": 220590,
+       "nome": "Coronel Ulysses",
+       "partido": "UNIÃO",
+       "uf": "AC",
+       "voto": "Sim"
+      },
+      {
+       "id": 178963,
+       "nome": "Covatti Filho",
+       "partido": "PP",
+       "uf": "RS",
+       "voto": "Sim"
+      },
+      {
+       "id": 220608,
+       "nome": "Cristiane Lopes",
+       "partido": "PODE",
+       "uf": "RO",
+       "voto": "Sim"
+      },
+      {
+       "id": 206018,
+       "nome": "Célia Xakriabá",
+       "partido": "PSOL",
+       "uf": "MG",
+       "voto": "Sim"
+      },
+      {
+       "id": 178876,
+       "nome": "Célio Silveira",
+       "partido": "MDB",
+       "uf": "GO",
+       "voto": "Sim"
+      },
+      {
+       "id": 204488,
+       "nome": "Célio Studart",
+       "partido": "PSD",
+       "uf": "CE",
+       "voto": "Sim"
+      },
+      {
+       "id": 204355,
+       "nome": "Da Vitoria",
+       "partido": "PP",
+       "uf": "ES",
+       "voto": "Sim"
+      },
+      {
+       "id": 141411,
+       "nome": "Dagoberto Nogueira",
+       "partido": "PP",
+       "uf": "MS",
+       "voto": "Sim"
+      },
+      {
+       "id": 220555,
+       "nome": "Daiana Santos",
+       "partido": "PCdoB",
+       "uf": "RS",
+       "voto": "Sim"
+      },
+      {
+       "id": 220692,
+       "nome": "Dal Barreto",
+       "partido": "UNIÃO",
+       "uf": "BA",
+       "voto": "Sim"
+      },
+      {
+       "id": 74467,
+       "nome": "Damião Feliciano",
+       "partido": "UNIÃO",
+       "uf": "PB",
+       "voto": "Sim"
+      },
+      {
+       "id": 220603,
+       "nome": "Dani Cunha",
+       "partido": "PL",
+       "uf": "RJ",
+       "voto": "Sim"
+      },
+      {
+       "id": 220571,
+       "nome": "Daniel Agrobom",
+       "partido": "PSD",
+       "uf": "GO",
+       "voto": "Sim"
+      },
+      {
+       "id": 74060,
+       "nome": "Daniel Almeida",
+       "partido": "PCdoB",
+       "uf": "BA",
+       "voto": "Sim"
+      },
+      {
+       "id": 220582,
+       "nome": "Daniel Barbosa",
+       "partido": "PP",
+       "uf": "AL",
+       "voto": "Sim"
+      },
+      {
+       "id": 204367,
+       "nome": "Daniel Freitas",
+       "partido": "PL",
+       "uf": "SC",
+       "voto": "Sim"
+      },
+      {
+       "id": 204409,
+       "nome": "Daniel Trzeciak",
+       "partido": "PSDB",
+       "uf": "RS",
+       "voto": "Sim"
+      },
+      {
+       "id": 220557,
+       "nome": "Daniela Reinehr",
+       "partido": "PL",
+       "uf": "SC",
+       "voto": "Sim"
+      },
+      {
+       "id": 204459,
+       "nome": "Daniela do Waguinho",
+       "partido": "REPUBLICANOS",
+       "uf": "RJ",
+       "voto": "Sim"
+      },
+      {
+       "id": 62881,
+       "nome": "Danilo Forte",
+       "partido": "PP",
+       "uf": "CE",
+       "voto": "Sim"
+      },
+      {
+       "id": 160552,
+       "nome": "Danrlei de Deus Hinterholz",
+       "partido": "PSD",
+       "uf": "RS",
+       "voto": "Sim"
+      },
+      {
+       "id": 204511,
+       "nome": "David Soares",
+       "partido": "PODE",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 220539,
+       "nome": "Defensor Stélio Dener",
+       "partido": "UNIÃO",
+       "uf": "RR",
+       "voto": "Sim"
+      },
+      {
+       "id": 220625,
+       "nome": "Delegada Ione",
+       "partido": "PL",
+       "uf": "MG",
+       "voto": "Sim"
+      },
+      {
+       "id": 220561,
+       "nome": "Delegada Katarina",
+       "partido": "PSD",
+       "uf": "SE",
+       "voto": "Sim"
+      },
+      {
+       "id": 220642,
+       "nome": "Delegado Bruno Lima",
+       "partido": "PODE",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 220673,
+       "nome": "Delegado Caveira",
+       "partido": "PL",
+       "uf": "PA",
+       "voto": "Sim"
+      },
+      {
+       "id": 220583,
+       "nome": "Delegado Fabio Costa",
+       "partido": "PP",
+       "uf": "AL",
+       "voto": "Sim"
+      },
+      {
+       "id": 204512,
+       "nome": "Delegado Marcelo Freitas",
+       "partido": "UNIÃO",
+       "uf": "MG",
+       "voto": "Sim"
+      },
+      {
+       "id": 220701,
+       "nome": "Delegado Matheus Laiola",
+       "partido": "UNIÃO",
+       "uf": "PR",
+       "voto": "Sim"
+      },
+      {
+       "id": 220652,
+       "nome": "Delegado Palumbo",
+       "partido": "PODE",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 220654,
+       "nome": "Delegado Paulo Bilynskyj",
+       "partido": "PL",
+       "uf": "SP",
+       "voto": "Não"
+      },
+      {
+       "id": 220649,
+       "nome": "Delegado da Cunha",
+       "partido": "UNIÃO",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 178908,
+       "nome": "Delegado Éder Mauro",
+       "partido": "PL",
+       "uf": "PA",
+       "voto": "Sim"
+      },
+      {
+       "id": 220553,
+       "nome": "Denise Pessôa",
+       "partido": "PT",
+       "uf": "RS",
+       "voto": "Sim"
+      },
+      {
+       "id": 220689,
+       "nome": "Detinha",
+       "partido": "PL",
+       "uf": "MA",
+       "voto": "Sim"
+      },
+      {
+       "id": 220691,
+       "nome": "Diego Coronel",
+       "partido": "REPUBLICANOS",
+       "uf": "BA",
+       "voto": "Sim"
+      },
+      {
+       "id": 178929,
+       "nome": "Diego Garcia",
+       "partido": "UNIÃO",
+       "uf": "PR",
+       "voto": "Sim"
+      },
+      {
+       "id": 73768,
+       "nome": "Dilceu Sperafico",
+       "partido": "PP",
+       "uf": "PR",
+       "voto": "Sim"
+      },
+      {
+       "id": 220671,
+       "nome": "Dilvanda Faro",
+       "partido": "PT",
+       "uf": "PA",
+       "voto": "Sim"
+      },
+      {
+       "id": 160599,
+       "nome": "Dimas Fabiano",
+       "partido": "PP",
+       "uf": "MG",
+       "voto": "Sim"
+      },
+      {
+       "id": 220602,
+       "nome": "Dimas Gadelha",
+       "partido": "PT",
+       "uf": "RJ",
+       "voto": "Sim"
+      },
+      {
+       "id": 143632,
+       "nome": "Domingos Neto",
+       "partido": "PSD",
+       "uf": "CE",
+       "voto": "Sim"
+      },
+      {
+       "id": 160758,
+       "nome": "Domingos Sávio",
+       "partido": "PL",
+       "uf": "MG",
+       "voto": "Sim"
+      },
+      {
+       "id": 220573,
+       "nome": "Dorinaldo Malafaia",
+       "partido": "PDT",
+       "uf": "AP",
+       "voto": "Sim"
+      },
+      {
+       "id": 227991,
+       "nome": "Dr Flávio",
+       "partido": "PL",
+       "uf": "RJ",
+       "voto": "Sim"
+      },
+      {
+       "id": 220614,
+       "nome": "Dr. Daniel Soranz",
+       "partido": "PSD",
+       "uf": "RJ",
+       "voto": "Sim"
+      },
+      {
+       "id": 220688,
+       "nome": "Dr. Francisco",
+       "partido": "PT",
+       "uf": "PI",
+       "voto": "Sim"
+      },
+      {
+       "id": 204518,
+       "nome": "Dr. Frederico",
+       "partido": "PL",
+       "uf": "MG",
+       "voto": "Sim"
+      },
+      {
+       "id": 204481,
+       "nome": "Dr. Jaziel",
+       "partido": "PL",
+       "uf": "CE",
+       "voto": "Sim"
+      },
+      {
+       "id": 204351,
+       "nome": "Dr. Luiz Ovando",
+       "partido": "PP",
+       "uf": "MS",
+       "voto": "Sim"
+      },
+      {
+       "id": 220674,
+       "nome": "Dra. Alessandra Haber",
+       "partido": "PODE",
+       "uf": "PA",
+       "voto": "Sim"
+      },
+      {
+       "id": 220686,
+       "nome": "Duarte Jr.",
+       "partido": "AVANTE",
+       "uf": "MA",
+       "voto": "Sim"
+      },
+      {
+       "id": 220540,
+       "nome": "Duda Ramos",
+       "partido": "PODE",
+       "uf": "RR",
+       "voto": "Sim"
+      },
+      {
+       "id": 220623,
+       "nome": "Duda Salabert",
+       "partido": "PSOL",
+       "uf": "MG",
+       "voto": "Sim"
+      },
+      {
+       "id": 204541,
+       "nome": "Eduardo Bismarck",
+       "partido": "PV",
+       "uf": "CE",
+       "voto": "Sim"
+      },
+      {
+       "id": 220589,
+       "nome": "Eduardo Velloso",
+       "partido": "SOLIDARIEDADE",
+       "uf": "AC",
+       "voto": "Sim"
+      },
+      {
+       "id": 141421,
+       "nome": "Eduardo da Fonte",
+       "partido": "PP",
+       "uf": "PE",
+       "voto": "Sim"
+      },
+      {
+       "id": 74075,
+       "nome": "Elcione Barbalho",
+       "partido": "MDB",
+       "uf": "PA",
+       "voto": "Sim"
+      },
+      {
+       "id": 178854,
+       "nome": "Elmar Nascimento",
+       "partido": "UNIÃO",
+       "uf": "BA",
+       "voto": "Sim"
+      },
+      {
+       "id": 198783,
+       "nome": "Emanuel Pinheiro Neto",
+       "partido": "PSD",
+       "uf": "MT",
+       "voto": "Sim"
+      },
+      {
+       "id": 161550,
+       "nome": "Emidinho Madeira",
+       "partido": "PL",
+       "uf": "MG",
+       "voto": "Sim"
+      },
+      {
+       "id": 220663,
+       "nome": "Eriberto Medeiros",
+       "partido": "PSB",
+       "uf": "PE",
+       "voto": "Sim"
+      },
+      {
+       "id": 220645,
+       "nome": "Erika Hilton",
+       "partido": "PSOL",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 160575,
+       "nome": "Erika Kokay",
+       "partido": "PT",
+       "uf": "DF",
+       "voto": "Sim"
+      },
+      {
+       "id": 160640,
+       "nome": "Eros Biondini",
+       "partido": "PL",
+       "uf": "MG",
+       "voto": "Sim"
+      },
+      {
+       "id": 204482,
+       "nome": "Euclydes Pettersen",
+       "partido": "REPUBLICANOS",
+       "uf": "MG",
+       "voto": "Sim"
+      },
+      {
+       "id": 178871,
+       "nome": "Evair Vieira de Melo",
+       "partido": "REPUBLICANOS",
+       "uf": "ES",
+       "voto": "Sim"
+      },
+      {
+       "id": 178905,
+       "nome": "Fabio Garcia",
+       "partido": "UNIÃO",
+       "uf": "MT",
+       "voto": "Sim"
+      },
+      {
+       "id": 171623,
+       "nome": "Fabio Reis",
+       "partido": "PSD",
+       "uf": "SE",
+       "voto": "Sim"
+      },
+      {
+       "id": 204368,
+       "nome": "Fabio Schiochet",
+       "partido": "UNIÃO",
+       "uf": "SC",
+       "voto": "Sim"
+      },
+      {
+       "id": 220712,
+       "nome": "Fausto Jr.",
+       "partido": "UNIÃO",
+       "uf": "AM",
+       "voto": "Sim"
+      },
+      {
+       "id": 66828,
+       "nome": "Fausto Pinato",
+       "partido": "UNIÃO",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 220646,
+       "nome": "Felipe Becari",
+       "partido": "PODE",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 72442,
+       "nome": "Felipe Carreras",
+       "partido": "PSB",
+       "uf": "PE",
+       "voto": "Sim"
+      },
+      {
+       "id": 204398,
+       "nome": "Felipe Francischini",
+       "partido": "PODE",
+       "uf": "PR",
+       "voto": "Sim"
+      },
+      {
+       "id": 204407,
+       "nome": "Fernanda Melchionna",
+       "partido": "PSOL",
+       "uf": "RS",
+       "voto": "Sim"
+      },
+      {
+       "id": 220656,
+       "nome": "Fernanda Pessoa",
+       "partido": "PSD",
+       "uf": "CE",
+       "voto": "Sim"
+      },
+      {
+       "id": 141431,
+       "nome": "Fernando Coelho Filho",
+       "partido": "UNIÃO",
+       "uf": "PE",
+       "voto": "Sim"
+      },
+      {
+       "id": 204445,
+       "nome": "Fernando Mineiro",
+       "partido": "PT",
+       "uf": "RN",
+       "voto": "Sim"
+      },
+      {
+       "id": 92699,
+       "nome": "Fernando Monteiro",
+       "partido": "PSD",
+       "uf": "PE",
+       "voto": "Sim"
+      },
+      {
+       "id": 204427,
+       "nome": "Fernando Rodolfo",
+       "partido": "PRD",
+       "uf": "PE",
+       "voto": "Sim"
+      },
+      {
+       "id": 204411,
+       "nome": "Filipe Barros",
+       "partido": "PL",
+       "uf": "PR",
+       "voto": "Sim"
+      },
+      {
+       "id": 220545,
+       "nome": "Filipe Martins",
+       "partido": "PL",
+       "uf": "TO",
+       "voto": "Sim"
+      },
+      {
+       "id": 220700,
+       "nome": "Florentino Neto",
+       "partido": "PT",
+       "uf": "PI",
+       "voto": "Sim"
+      },
+      {
+       "id": 160598,
+       "nome": "Flávia Morais",
+       "partido": "MDB",
+       "uf": "GO",
+       "voto": "Sim"
+      },
+      {
+       "id": 191923,
+       "nome": "Flávio Nogueira",
+       "partido": "PT",
+       "uf": "PI",
+       "voto": "Sim"
+      },
+      {
+       "id": 220551,
+       "nome": "Franciane Bayer",
+       "partido": "REPUBLICANOS",
+       "uf": "RS",
+       "voto": "Sim"
+      },
+      {
+       "id": 204494,
+       "nome": "Fred Costa",
+       "partido": "PRD",
+       "uf": "MG",
+       "voto": "Sim"
+      },
+      {
+       "id": 220534,
+       "nome": "Fred Linhares",
+       "partido": "REPUBLICANOS",
+       "uf": "DF",
+       "voto": "Sim"
+      },
+      {
+       "id": 220681,
+       "nome": "Fábio Macedo",
+       "partido": "PODE",
+       "uf": "MA",
+       "voto": "Sim"
+      },
+      {
+       "id": 220653,
+       "nome": "Fábio Teruel",
+       "partido": "MDB",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 160666,
+       "nome": "Félix Mendonça Júnior",
+       "partido": "PDT",
+       "uf": "BA",
+       "voto": "Sim"
+      },
+      {
+       "id": 224117,
+       "nome": "Gabriel Mota",
+       "partido": "UNIÃO",
+       "uf": "RR",
+       "voto": "Sim"
+      },
+      {
+       "id": 220708,
+       "nome": "Gabriel Nunes",
+       "partido": "PSD",
+       "uf": "BA",
+       "voto": "Sim"
+      },
+      {
+       "id": 204473,
+       "nome": "General Girão",
+       "partido": "PL",
+       "uf": "RN",
+       "voto": "Sim"
+      },
+      {
+       "id": 220611,
+       "nome": "General Pazuello",
+       "partido": "PL",
+       "uf": "RJ",
+       "voto": "Sim"
+      },
+      {
+       "id": 178966,
+       "nome": "Geovania de Sá",
+       "partido": "REPUBLICANOS",
+       "uf": "SC",
+       "voto": "Sim"
+      },
+      {
+       "id": 220702,
+       "nome": "Geraldo Mendes",
+       "partido": "UNIÃO",
+       "uf": "PR",
+       "voto": "Sim"
+      },
+      {
+       "id": 74374,
+       "nome": "Geraldo Resende",
+       "partido": "UNIÃO",
+       "uf": "MS",
+       "voto": "Sim"
+      },
+      {
+       "id": 204394,
+       "nome": "Gervásio Maia",
+       "partido": "PCdoB",
+       "uf": "PB",
+       "voto": "Sim"
+      },
+      {
+       "id": 74270,
+       "nome": "Gilberto Nascimento",
+       "partido": "PODE",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 74581,
+       "nome": "Gilmar Machado",
+       "partido": "PT",
+       "uf": "MG",
+       "voto": "Sim"
+      },
+      {
+       "id": 204365,
+       "nome": "Gilson Marques",
+       "partido": "NOVO",
+       "uf": "SC",
+       "voto": "Sim"
+      },
+      {
+       "id": 220526,
+       "nome": "Gilvan da Federal",
+       "partido": "PL",
+       "uf": "ES",
+       "voto": "Sim"
+      },
+      {
+       "id": 160673,
+       "nome": "Giovani Cherini",
+       "partido": "PL",
+       "uf": "RS",
+       "voto": "Sim"
+      },
+      {
+       "id": 152605,
+       "nome": "Glauber Braga",
+       "partido": "PSOL",
+       "uf": "RJ",
+       "voto": "Sim"
+      },
+      {
+       "id": 204419,
+       "nome": "Glaustin da Fokus",
+       "partido": "PODE",
+       "uf": "GO",
+       "voto": "Sim"
+      },
+      {
+       "id": 107283,
+       "nome": "Gleisi Hoffmann",
+       "partido": "PT",
+       "uf": "PR",
+       "voto": "Sim"
+      },
+      {
+       "id": 198197,
+       "nome": "Greyce Elias",
+       "partido": "PL",
+       "uf": "MG",
+       "voto": "Sim"
+      },
+      {
+       "id": 204531,
+       "nome": "Guilherme Derrite",
+       "partido": "PP",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 220664,
+       "nome": "Guilherme Uchoa",
+       "partido": "PSD",
+       "uf": "PE",
+       "voto": "Sim"
+      },
+      {
+       "id": 220568,
+       "nome": "Gustavo Gayer",
+       "partido": "PL",
+       "uf": "GO",
+       "voto": "Sim"
+      },
+      {
+       "id": 204408,
+       "nome": "Gustinho Ribeiro",
+       "partido": "PP",
+       "uf": "SE",
+       "voto": "Sim"
+      },
+      {
+       "id": 204456,
+       "nome": "Gutemberg Reis",
+       "partido": "MDB",
+       "uf": "RJ",
+       "voto": "Sim"
+      },
+      {
+       "id": 178873,
+       "nome": "Helder Salomão",
+       "partido": "PT",
+       "uf": "ES",
+       "voto": "Sim"
+      },
+      {
+       "id": 220537,
+       "nome": "Helena Lima",
+       "partido": "PSD",
+       "uf": "RR",
+       "voto": "Sim"
+      },
+      {
+       "id": 220672,
+       "nome": "Henderson Pinto",
+       "partido": "UNIÃO",
+       "uf": "PA",
+       "voto": "Sim"
+      },
+      {
+       "id": 204539,
+       "nome": "Hercílio Coelho Diniz",
+       "partido": "MDB",
+       "uf": "MG",
+       "voto": "Sim"
+      },
+      {
+       "id": 178884,
+       "nome": "Hildo Rocha",
+       "partido": "MDB",
+       "uf": "MA",
+       "voto": "Sim"
+      },
+      {
+       "id": 141450,
+       "nome": "Hugo Leal",
+       "partido": "PSD",
+       "uf": "RJ",
+       "voto": "Sim"
+      },
+      {
+       "id": 160674,
+       "nome": "Hugo Motta",
+       "partido": "REPUBLICANOS",
+       "uf": "PB",
+       "voto": "Sim"
+      },
+      {
+       "id": 220563,
+       "nome": "Icaro de Valmir",
+       "partido": "REPUBLICANOS",
+       "uf": "SE",
+       "voto": "Sim"
+      },
+      {
+       "id": 204508,
+       "nome": "Igor Timo",
+       "partido": "UNIÃO",
+       "uf": "MG",
+       "voto": "Sim"
+      },
+      {
+       "id": 74295,
+       "nome": "Inácio Arruda",
+       "partido": "PCdoB",
+       "uf": "CE",
+       "voto": "Sim"
+      },
+      {
+       "id": 98615,
+       "nome": "Ismael",
+       "partido": "PL",
+       "uf": "SC",
+       "voto": "Sim"
+      },
+      {
+       "id": 204436,
+       "nome": "Isnaldo Bulhões Jr.",
+       "partido": "MDB",
+       "uf": "AL",
+       "voto": "Sim"
+      },
+      {
+       "id": 225846,
+       "nome": "Itamar Paim",
+       "partido": "PL",
+       "uf": "PR",
+       "voto": "Sim"
+      },
+      {
+       "id": 220696,
+       "nome": "Ivoneide Caetano",
+       "partido": "PT",
+       "uf": "BA",
+       "voto": "Sim"
+      },
+      {
+       "id": 220670,
+       "nome": "Iza Arruda",
+       "partido": "MDB",
+       "uf": "PE",
+       "voto": "Sim"
+      },
+      {
+       "id": 220527,
+       "nome": "Jack Rocha",
+       "partido": "PT",
+       "uf": "ES",
+       "voto": "Sim"
+      },
+      {
+       "id": 220697,
+       "nome": "Jadyel Alencar",
+       "partido": "REPUBLICANOS",
+       "uf": "PI",
+       "voto": "Sim"
+      },
+      {
+       "id": 74848,
+       "nome": "Jandira Feghali",
+       "partido": "PCdoB",
+       "uf": "RJ",
+       "voto": "Sim"
+      },
+      {
+       "id": 220567,
+       "nome": "Jeferson Rodrigues",
+       "partido": "PSDB",
+       "uf": "GO",
+       "voto": "Sim"
+      },
+      {
+       "id": 74273,
+       "nome": "Jefferson Campos",
+       "partido": "PL",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 141456,
+       "nome": "Jilmar Tatto",
+       "partido": "PT",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 178910,
+       "nome": "Joaquim Passarinho",
+       "partido": "PL",
+       "uf": "PA",
+       "voto": "Sim"
+      },
+      {
+       "id": 160548,
+       "nome": "Jonas Donizette",
+       "partido": "PSB",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 214694,
+       "nome": "Jorge Goetten",
+       "partido": "REPUBLICANOS",
+       "uf": "SC",
+       "voto": "Sim"
+      },
+      {
+       "id": 178857,
+       "nome": "Jorge Solla",
+       "partido": "PT",
+       "uf": "BA",
+       "voto": "Sim"
+      },
+      {
+       "id": 209189,
+       "nome": "Joseildo Ramos",
+       "partido": "PT",
+       "uf": "BA",
+       "voto": "Sim"
+      },
+      {
+       "id": 220578,
+       "nome": "Josenildo",
+       "partido": "PDT",
+       "uf": "AP",
+       "voto": "Sim"
+      },
+      {
+       "id": 204563,
+       "nome": "Josimar Maranhãozinho",
+       "partido": "PL",
+       "uf": "MA",
+       "voto": "Sim"
+      },
+      {
+       "id": 215043,
+       "nome": "Josivaldo JP",
+       "partido": "UNIÃO",
+       "uf": "MA",
+       "voto": "Sim"
+      },
+      {
+       "id": 204472,
+       "nome": "José Medeiros",
+       "partido": "PL",
+       "uf": "MT",
+       "voto": "Sim"
+      },
+      {
+       "id": 204391,
+       "nome": "José Nelto",
+       "partido": "UNIÃO",
+       "uf": "GO",
+       "voto": "Sim"
+      },
+      {
+       "id": 74554,
+       "nome": "José Rocha",
+       "partido": "UNIÃO",
+       "uf": "BA",
+       "voto": "Sim"
+      },
+      {
+       "id": 141458,
+       "nome": "João Carlos Bacelar",
+       "partido": "PL",
+       "uf": "BA",
+       "voto": "Sim"
+      },
+      {
+       "id": 230957,
+       "nome": "João Cury",
+       "partido": "MDB",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 178970,
+       "nome": "João Daniel",
+       "partido": "PT",
+       "uf": "SE",
+       "voto": "Sim"
+      },
+      {
+       "id": 74550,
+       "nome": "João Leão",
+       "partido": "PP",
+       "uf": "BA",
+       "voto": "Sim"
+      },
+      {
+       "id": 141459,
+       "nome": "João Maia",
+       "partido": "PP",
+       "uf": "RN",
+       "voto": "Sim"
+      },
+      {
+       "id": 220559,
+       "nome": "Julia Zanatta",
+       "partido": "PL",
+       "uf": "SC",
+       "voto": "Sim"
+      },
+      {
+       "id": 220640,
+       "nome": "Juliana Cardoso",
+       "partido": "PT",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 66385,
+       "nome": "Julio Arcoverde",
+       "partido": "PP",
+       "uf": "PI",
+       "voto": "Sim"
+      },
+      {
+       "id": 204372,
+       "nome": "Julio Cesar Ribeiro",
+       "partido": "REPUBLICANOS",
+       "uf": "DF",
+       "voto": "Sim"
+      },
+      {
+       "id": 74253,
+       "nome": "Julio Lopes",
+       "partido": "PP",
+       "uf": "RJ",
+       "voto": "Sim"
+      },
+      {
+       "id": 204457,
+       "nome": "Juninho do Pneu",
+       "partido": "PSDB",
+       "uf": "RJ",
+       "voto": "Sim"
+      },
+      {
+       "id": 204520,
+       "nome": "Junio Amaral",
+       "partido": "PL",
+       "uf": "MG",
+       "voto": "Sim"
+      },
+      {
+       "id": 204574,
+       "nome": "Junior Lourenço",
+       "partido": "MDB",
+       "uf": "MA",
+       "voto": "Sim"
+      },
+      {
+       "id": 178886,
+       "nome": "Juscelino Filho",
+       "partido": "PSDB",
+       "uf": "MA",
+       "voto": "Sim"
+      },
+      {
+       "id": 74317,
+       "nome": "Júlio Cesar",
+       "partido": "PSD",
+       "uf": "PI",
+       "voto": "Sim"
+      },
+      {
+       "id": 204497,
+       "nome": "Júnior Ferrari",
+       "partido": "PSD",
+       "uf": "PA",
+       "voto": "Sim"
+      },
+      {
+       "id": 204550,
+       "nome": "Júnior Mano",
+       "partido": "PSB",
+       "uf": "CE",
+       "voto": "Sim"
+      },
+      {
+       "id": 220677,
+       "nome": "Keniston Braga",
+       "partido": "MDB",
+       "uf": "PA",
+       "voto": "Sim"
+      },
+      {
+       "id": 162067,
+       "nome": "Kiko Celeguim",
+       "partido": "PT",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 204536,
+       "nome": "Kim Kataguiri",
+       "partido": "MISSÃO",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 98057,
+       "nome": "Lafayette de Andrada",
+       "partido": "PL",
+       "uf": "MG",
+       "voto": "Sim"
+      },
+      {
+       "id": 74856,
+       "nome": "Laura Carneiro",
+       "partido": "PSD",
+       "uf": "RJ",
+       "voto": "Sim"
+      },
+      {
+       "id": 80815,
+       "nome": "Leo Prates",
+       "partido": "REPUBLICANOS",
+       "uf": "BA",
+       "voto": "Sim"
+      },
+      {
+       "id": 74156,
+       "nome": "Leonardo Monteiro",
+       "partido": "PT",
+       "uf": "MG",
+       "voto": "Sim"
+      },
+      {
+       "id": 92102,
+       "nome": "Leur Lomanto Júnior",
+       "partido": "UNIÃO",
+       "uf": "BA",
+       "voto": "Sim"
+      },
+      {
+       "id": 74585,
+       "nome": "Lincoln Portela",
+       "partido": "PL",
+       "uf": "MG",
+       "voto": "Sim"
+      },
+      {
+       "id": 74858,
+       "nome": "Lindbergh Farias",
+       "partido": "PT",
+       "uf": "RJ",
+       "voto": "Sim"
+      },
+      {
+       "id": 204404,
+       "nome": "Lucas Redecker",
+       "partido": "PSD",
+       "uf": "RS",
+       "voto": "Sim"
+      },
+      {
+       "id": 220581,
+       "nome": "Luciano Amaral",
+       "partido": "PSD",
+       "uf": "AL",
+       "voto": "Sim"
+      },
+      {
+       "id": 74478,
+       "nome": "Luciano Bivar",
+       "partido": "MDB",
+       "uf": "PE",
+       "voto": "Sim"
+      },
+      {
+       "id": 178931,
+       "nome": "Luciano Ducci",
+       "partido": "PSB",
+       "uf": "PR",
+       "voto": "Sim"
+      },
+      {
+       "id": 220616,
+       "nome": "Luciano Vieira",
+       "partido": "PSDB",
+       "uf": "RJ",
+       "voto": "Sim"
+      },
+      {
+       "id": 160510,
+       "nome": "Luis Tibé",
+       "partido": "AVANTE",
+       "uf": "MG",
+       "voto": "Sim"
+      },
+      {
+       "id": 204410,
+       "nome": "Luisa Canziani",
+       "partido": "UNIÃO",
+       "uf": "PR",
+       "voto": "Sim"
+      },
+      {
+       "id": 141485,
+       "nome": "Luiz Carlos Busato",
+       "partido": "UNIÃO",
+       "uf": "RS",
+       "voto": "Sim"
+      },
+      {
+       "id": 73778,
+       "nome": "Luiz Carlos Hauly",
+       "partido": "PODE",
+       "uf": "PR",
+       "voto": "Sim"
+      },
+      {
+       "id": 204485,
+       "nome": "Luiz Carlos Motta",
+       "partido": "PL",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 74041,
+       "nome": "Luiz Couto",
+       "partido": "PT",
+       "uf": "PB",
+       "voto": "Sim"
+      },
+      {
+       "id": 141487,
+       "nome": "Luiz Fernando Faria",
+       "partido": "UNIÃO",
+       "uf": "MG",
+       "voto": "Sim"
+      },
+      {
+       "id": 220658,
+       "nome": "Luiz Gastão",
+       "partido": "PSD",
+       "uf": "CE",
+       "voto": "Sim"
+      },
+      {
+       "id": 204455,
+       "nome": "Luiz Lima",
+       "partido": "NOVO",
+       "uf": "RJ",
+       "voto": "Sim"
+      },
+      {
+       "id": 204526,
+       "nome": "Luiz Philippe de Orleans e Bragança",
+       "partido": "PL",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 74784,
+       "nome": "Luiza Erundina",
+       "partido": "PSOL",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 178866,
+       "nome": "Luizianne Lins",
+       "partido": "REDE",
+       "uf": "CE",
+       "voto": "Sim"
+      },
+      {
+       "id": 220566,
+       "nome": "Lêda Borges",
+       "partido": "REPUBLICANOS",
+       "uf": "GO",
+       "voto": "Sim"
+      },
+      {
+       "id": 139285,
+       "nome": "Lídice da Mata",
+       "partido": "PSB",
+       "uf": "BA",
+       "voto": "Sim"
+      },
+      {
+       "id": 166402,
+       "nome": "Magda Mofatto",
+       "partido": "PL",
+       "uf": "GO",
+       "voto": "Sim"
+      },
+      {
+       "id": 220648,
+       "nome": "Marangoni",
+       "partido": "PODE",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 156190,
+       "nome": "Marcel van Hattem",
+       "partido": "NOVO",
+       "uf": "RS",
+       "voto": "Sim"
+      },
+      {
+       "id": 220599,
+       "nome": "Marcelo Crivella",
+       "partido": "REPUBLICANOS",
+       "uf": "RJ",
+       "voto": "Sim"
+      },
+      {
+       "id": 133810,
+       "nome": "Marcelo Moraes",
+       "partido": "PL",
+       "uf": "RS",
+       "voto": "Sim"
+      },
+      {
+       "id": 204558,
+       "nome": "Marcelo Nilo",
+       "partido": "REPUBLICANOS",
+       "uf": "BA",
+       "voto": "Sim"
+      },
+      {
+       "id": 160161,
+       "nome": "Marcelo Queiroz",
+       "partido": "PSDB",
+       "uf": "RJ",
+       "voto": "Sim"
+      },
+      {
+       "id": 179000,
+       "nome": "Marcelo Álvaro Antônio",
+       "partido": "PL",
+       "uf": "MG",
+       "voto": "Sim"
+      },
+      {
+       "id": 178983,
+       "nome": "Marcio Alvino",
+       "partido": "PL",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 160535,
+       "nome": "Marcon",
+       "partido": "PT",
+       "uf": "RS",
+       "voto": "Sim"
+      },
+      {
+       "id": 204431,
+       "nome": "Marcos Aurélio Sampaio",
+       "partido": "MDB",
+       "uf": "PI",
+       "voto": "Sim"
+      },
+      {
+       "id": 204506,
+       "nome": "Marcos Pereira",
+       "partido": "REPUBLICANOS",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 220547,
+       "nome": "Marcos Pollon",
+       "partido": "PL",
+       "uf": "MS",
+       "voto": "Sim"
+      },
+      {
+       "id": 178943,
+       "nome": "Marcos Soares",
+       "partido": "PSDB",
+       "uf": "RJ",
+       "voto": "Sim"
+      },
+      {
+       "id": 220668,
+       "nome": "Maria Arraes",
+       "partido": "PSB",
+       "uf": "PE",
+       "voto": "Sim"
+      },
+      {
+       "id": 204540,
+       "nome": "Maria Rosas",
+       "partido": "REPUBLICANOS",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 74398,
+       "nome": "Maria do Rosário",
+       "partido": "PT",
+       "uf": "RS",
+       "voto": "Sim"
+      },
+      {
+       "id": 220637,
+       "nome": "Marina Silva",
+       "partido": "REDE",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 220655,
+       "nome": "Mario Frias",
+       "partido": "PL",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 204566,
+       "nome": "Marreca Filho",
+       "partido": "PODE",
+       "uf": "MA",
+       "voto": "Sim"
+      },
+      {
+       "id": 178843,
+       "nome": "Marx Beltrão",
+       "partido": "UNIÃO",
+       "uf": "AL",
+       "voto": "Sim"
+      },
+      {
+       "id": 220661,
+       "nome": "Matheus Noronha",
+       "partido": "PL",
+       "uf": "CE",
+       "voto": "Sim"
+      },
+      {
+       "id": 220550,
+       "nome": "Mauricio Marcon",
+       "partido": "PL",
+       "uf": "RS",
+       "voto": "Sim"
+      },
+      {
+       "id": 220628,
+       "nome": "Mauricio do Vôlei",
+       "partido": "PL",
+       "uf": "MG",
+       "voto": "Sim"
+      },
+      {
+       "id": 204486,
+       "nome": "Mauro Benevides Filho",
+       "partido": "UNIÃO",
+       "uf": "CE",
+       "voto": "Sim"
+      },
+      {
+       "id": 220609,
+       "nome": "Maurício Carvalho",
+       "partido": "UNIÃO",
+       "uf": "RO",
+       "voto": "Sim"
+      },
+      {
+       "id": 220607,
+       "nome": "Max Lemos",
+       "partido": "UNIÃO",
+       "uf": "RJ",
+       "voto": "Sim"
+      },
+      {
+       "id": 220591,
+       "nome": "Meire Serafim",
+       "partido": "UNIÃO",
+       "uf": "AC",
+       "voto": "Sim"
+      },
+      {
+       "id": 188097,
+       "nome": "Merlong Solano",
+       "partido": "PT",
+       "uf": "PI",
+       "voto": "Sim"
+      },
+      {
+       "id": 220585,
+       "nome": "Mersinho Lucena",
+       "partido": "PSD",
+       "uf": "PB",
+       "voto": "Sim"
+      },
+      {
+       "id": 220530,
+       "nome": "Messias Donato",
+       "partido": "UNIÃO",
+       "uf": "ES",
+       "voto": "Sim"
+      },
+      {
+       "id": 178985,
+       "nome": "Miguel Lombardi",
+       "partido": "PL",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 171786,
+       "nome": "Miguel Ângelo",
+       "partido": "PT",
+       "uf": "MG",
+       "voto": "Sim"
+      },
+      {
+       "id": 154178,
+       "nome": "Milton Vieira",
+       "partido": "REPUBLICANOS",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 178895,
+       "nome": "Misael Varella",
+       "partido": "PSD",
+       "uf": "MG",
+       "voto": "Sim"
+      },
+      {
+       "id": 160561,
+       "nome": "Missionário José Olimpio",
+       "partido": "PL",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 178997,
+       "nome": "Moses Rodrigues",
+       "partido": "UNIÃO",
+       "uf": "CE",
+       "voto": "Sim"
+      },
+      {
+       "id": 220617,
+       "nome": "Murillo Gouvea",
+       "partido": "PSDB",
+       "uf": "RJ",
+       "voto": "Sim"
+      },
+      {
+       "id": 220584,
+       "nome": "Murilo Galdino",
+       "partido": "REPUBLICANOS",
+       "uf": "PB",
+       "voto": "Sim"
+      },
+      {
+       "id": 179001,
+       "nome": "Márcio Biolchi",
+       "partido": "MDB",
+       "uf": "RS",
+       "voto": "Sim"
+      },
+      {
+       "id": 220687,
+       "nome": "Márcio Honaiser",
+       "partido": "SOLIDARIEDADE",
+       "uf": "MA",
+       "voto": "Sim"
+      },
+      {
+       "id": 81055,
+       "nome": "Márcio Jerry",
+       "partido": "PCdoB",
+       "uf": "MA",
+       "voto": "Sim"
+      },
+      {
+       "id": 150418,
+       "nome": "Márcio Marinho",
+       "partido": "REPUBLICANOS",
+       "uf": "BA",
+       "voto": "Sim"
+      },
+      {
+       "id": 74158,
+       "nome": "Mário Heringer",
+       "partido": "PDT",
+       "uf": "MG",
+       "voto": "Sim"
+      },
+      {
+       "id": 178858,
+       "nome": "Mário Negromonte Jr.",
+       "partido": "PSB",
+       "uf": "BA",
+       "voto": "Sim"
+      },
+      {
+       "id": 204453,
+       "nome": "Natália Bonavides",
+       "partido": "PT",
+       "uf": "RN",
+       "voto": "Sim"
+      },
+      {
+       "id": 233218,
+       "nome": "Nelinho Freitas",
+       "partido": "MDB",
+       "uf": "CE",
+       "voto": "Sim"
+      },
+      {
+       "id": 204449,
+       "nome": "Nelson Barbudo",
+       "partido": "PODE",
+       "uf": "MT",
+       "voto": "Sim"
+      },
+      {
+       "id": 220622,
+       "nome": "Nely Aquino",
+       "partido": "PODE",
+       "uf": "MG",
+       "voto": "Sim"
+      },
+      {
+       "id": 220703,
+       "nome": "Neto Carletto",
+       "partido": "AVANTE",
+       "uf": "BA",
+       "voto": "Sim"
+      },
+      {
+       "id": 178896,
+       "nome": "Newton Cardoso Jr",
+       "partido": "MDB",
+       "uf": "MG",
+       "voto": "Sim"
+      },
+      {
+       "id": 204479,
+       "nome": "Nicoletti",
+       "partido": "PL",
+       "uf": "RR",
+       "voto": "Sim"
+      },
+      {
+       "id": 209787,
+       "nome": "Nikolas Ferreira",
+       "partido": "PL",
+       "uf": "MG",
+       "voto": "Sim"
+      },
+      {
+       "id": 178986,
+       "nome": "Nilto Tatto",
+       "partido": "PT",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 204498,
+       "nome": "Olival Marques",
+       "partido": "PODE",
+       "uf": "PA",
+       "voto": "Sim"
+      },
+      {
+       "id": 178987,
+       "nome": "Orlando Silva",
+       "partido": "PCdoB",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 73692,
+       "nome": "Osmar Terra",
+       "partido": "PL",
+       "uf": "RS",
+       "voto": "Sim"
+      },
+      {
+       "id": 204441,
+       "nome": "Otoni de Paula",
+       "partido": "PSD",
+       "uf": "RJ",
+       "voto": "Sim"
+      },
+      {
+       "id": 220706,
+       "nome": "Padovani",
+       "partido": "PP",
+       "uf": "PR",
+       "voto": "Sim"
+      },
+      {
+       "id": 160556,
+       "nome": "Padre João",
+       "partido": "PT",
+       "uf": "MG",
+       "voto": "Sim"
+      },
+      {
+       "id": 180214,
+       "nome": "Pastor Diniz",
+       "partido": "UNIÃO",
+       "uf": "RR",
+       "voto": "Sim"
+      },
+      {
+       "id": 204570,
+       "nome": "Pastor Gil",
+       "partido": "PL",
+       "uf": "MA",
+       "voto": "Sim"
+      },
+      {
+       "id": 220615,
+       "nome": "Pastor Henrique Vieira",
+       "partido": "PSOL",
+       "uf": "RJ",
+       "voto": "Sim"
+      },
+      {
+       "id": 204553,
+       "nome": "Pastor Sargento Isidório",
+       "partido": "AVANTE",
+       "uf": "BA",
+       "voto": "Sim"
+      },
+      {
+       "id": 74160,
+       "nome": "Patrus Ananias",
+       "partido": "PT",
+       "uf": "MG",
+       "voto": "Sim"
+      },
+      {
+       "id": 220650,
+       "nome": "Paulo Alexandre Barbosa",
+       "partido": "PSD",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 178860,
+       "nome": "Paulo Azi",
+       "partido": "UNIÃO",
+       "uf": "BA",
+       "voto": "Sim"
+      },
+      {
+       "id": 160558,
+       "nome": "Paulo Freire Costa",
+       "partido": "PL",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 204492,
+       "nome": "Paulo Guedes",
+       "partido": "PT",
+       "uf": "MG",
+       "voto": "Sim"
+      },
+      {
+       "id": 233592,
+       "nome": "Paulo Lemos",
+       "partido": "PT",
+       "uf": "AP",
+       "voto": "Sim"
+      },
+      {
+       "id": 220685,
+       "nome": "Paulo Litro",
+       "partido": "UNIÃO",
+       "uf": "PR",
+       "voto": "Sim"
+      },
+      {
+       "id": 74574,
+       "nome": "Paulo Magalhães",
+       "partido": "PSD",
+       "uf": "BA",
+       "voto": "Sim"
+      },
+      {
+       "id": 74400,
+       "nome": "Paulo Pimenta",
+       "partido": "PT",
+       "uf": "RS",
+       "voto": "Sim"
+      },
+      {
+       "id": 141488,
+       "nome": "Paulo Teixeira",
+       "partido": "PT",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 171617,
+       "nome": "Paulão",
+       "partido": "PT",
+       "uf": "AL",
+       "voto": "Sim"
+      },
+      {
+       "id": 220630,
+       "nome": "Pedro Aihara",
+       "partido": "PP",
+       "uf": "MG",
+       "voto": "Sim"
+      },
+      {
+       "id": 220667,
+       "nome": "Pedro Campos",
+       "partido": "PSB",
+       "uf": "PE",
+       "voto": "Sim"
+      },
+      {
+       "id": 122974,
+       "nome": "Pedro Lucas Fernandes",
+       "partido": "UNIÃO",
+       "uf": "MA",
+       "voto": "Sim"
+      },
+      {
+       "id": 122158,
+       "nome": "Pedro Paulo",
+       "partido": "PSD",
+       "uf": "RJ",
+       "voto": "Sim"
+      },
+      {
+       "id": 160604,
+       "nome": "Pedro Uczai",
+       "partido": "PT",
+       "uf": "SC",
+       "voto": "Sim"
+      },
+      {
+       "id": 204406,
+       "nome": "Pedro Westphalen",
+       "partido": "PP",
+       "uf": "RS",
+       "voto": "Sim"
+      },
+      {
+       "id": 161440,
+       "nome": "Pezenti",
+       "partido": "MDB",
+       "uf": "SC",
+       "voto": "Sim"
+      },
+      {
+       "id": 73486,
+       "nome": "Pompeo de Mattos",
+       "partido": "PDT",
+       "uf": "RS",
+       "voto": "Sim"
+      },
+      {
+       "id": 226075,
+       "nome": "Priscila Costa",
+       "partido": "PL",
+       "uf": "CE",
+       "voto": "Sim"
+      },
+      {
+       "id": 220533,
+       "nome": "Prof. Reginaldo Veras",
+       "partido": "PV",
+       "uf": "DF",
+       "voto": "Sim"
+      },
+      {
+       "id": 204390,
+       "nome": "Professor Alcides",
+       "partido": "PSDB",
+       "uf": "GO",
+       "voto": "Sim"
+      },
+      {
+       "id": 221338,
+       "nome": "Professora Luciene Cavalcante",
+       "partido": "PSOL",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 160641,
+       "nome": "Professora Marcivania",
+       "partido": "PCdoB",
+       "uf": "AP",
+       "voto": "Sim"
+      },
+      {
+       "id": 220586,
+       "nome": "Rafael Brito",
+       "partido": "MDB",
+       "uf": "AL",
+       "voto": "Sim"
+      },
+      {
+       "id": 233594,
+       "nome": "Rafael Fera",
+       "partido": "PODE",
+       "uf": "RO",
+       "voto": "Sim"
+      },
+      {
+       "id": 220532,
+       "nome": "Rafael Prudente",
+       "partido": "MDB",
+       "uf": "DF",
+       "voto": "Sim"
+      },
+      {
+       "id": 220626,
+       "nome": "Rafael Simoes",
+       "partido": "UNIÃO",
+       "uf": "MG",
+       "voto": "Sim"
+      },
+      {
+       "id": 204567,
+       "nome": "Raimundo Costa",
+       "partido": "PSD",
+       "uf": "BA",
+       "voto": "Sim"
+      },
+      {
+       "id": 74084,
+       "nome": "Raimundo Santos",
+       "partido": "PSD",
+       "uf": "PA",
+       "voto": "Sim"
+      },
+      {
+       "id": 74161,
+       "nome": "Reginaldo Lopes",
+       "partido": "PT",
+       "uf": "MG",
+       "voto": "Sim"
+      },
+      {
+       "id": 153423,
+       "nome": "Renilce Nicodemos",
+       "partido": "MDB",
+       "uf": "PA",
+       "voto": "Sim"
+      },
+      {
+       "id": 73801,
+       "nome": "Renildo Calheiros",
+       "partido": "PCdoB",
+       "uf": "PE",
+       "voto": "Sim"
+      },
+      {
+       "id": 175765,
+       "nome": "Ribamar Silva",
+       "partido": "PODE",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 221329,
+       "nome": "Ricardo Abrão",
+       "partido": "PSDB",
+       "uf": "RJ",
+       "voto": "Sim"
+      },
+      {
+       "id": 220543,
+       "nome": "Ricardo Ayres",
+       "partido": "REPUBLICANOS",
+       "uf": "TO",
+       "voto": "Sim"
+      },
+      {
+       "id": 73788,
+       "nome": "Ricardo Barros",
+       "partido": "PP",
+       "uf": "PR",
+       "voto": "Sim"
+      },
+      {
+       "id": 204362,
+       "nome": "Ricardo Guidi",
+       "partido": "PL",
+       "uf": "SC",
+       "voto": "Sim"
+      },
+      {
+       "id": 220694,
+       "nome": "Ricardo Maia",
+       "partido": "MDB",
+       "uf": "BA",
+       "voto": "Sim"
+      },
+      {
+       "id": 220633,
+       "nome": "Ricardo Salles",
+       "partido": "NOVO",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 220693,
+       "nome": "Roberta Roma",
+       "partido": "PL",
+       "uf": "BA",
+       "voto": "Sim"
+      },
+      {
+       "id": 220588,
+       "nome": "Roberto Duarte",
+       "partido": "REPUBLICANOS",
+       "uf": "AC",
+       "voto": "Sim"
+      },
+      {
+       "id": 220624,
+       "nome": "Robinson Faria",
+       "partido": "PP",
+       "uf": "RN",
+       "voto": "Sim"
+      },
+      {
+       "id": 204489,
+       "nome": "Robério Monteiro",
+       "partido": "PSB",
+       "uf": "CE",
+       "voto": "Sim"
+      },
+      {
+       "id": 220546,
+       "nome": "Rodolfo Nogueira",
+       "partido": "PL",
+       "uf": "MS",
+       "voto": "Sim"
+      },
+      {
+       "id": 220641,
+       "nome": "Rodrigo Gambale",
+       "partido": "PODE",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 141533,
+       "nome": "Rodrigo Rollemberg",
+       "partido": "PSB",
+       "uf": "DF",
+       "voto": "Sim"
+      },
+      {
+       "id": 165470,
+       "nome": "Rodrigo Valadares",
+       "partido": "PL",
+       "uf": "SE",
+       "voto": "Não"
+      },
+      {
+       "id": 230767,
+       "nome": "Rodrigo da Zaeli",
+       "partido": "PL",
+       "uf": "MT",
+       "voto": "Sim"
+      },
+      {
+       "id": 141531,
+       "nome": "Rodrigo de Castro",
+       "partido": "UNIÃO",
+       "uf": "MG",
+       "voto": "Sim"
+      },
+      {
+       "id": 220695,
+       "nome": "Rogéria Santos",
+       "partido": "REPUBLICANOS",
+       "uf": "BA",
+       "voto": "Sim"
+      },
+      {
+       "id": 204480,
+       "nome": "Rogério Correia",
+       "partido": "PT",
+       "uf": "MG",
+       "voto": "Sim"
+      },
+      {
+       "id": 160629,
+       "nome": "Romero Rodrigues",
+       "partido": "PODE",
+       "uf": "PB",
+       "voto": "Sim"
+      },
+      {
+       "id": 178945,
+       "nome": "Rosangela Gomes",
+       "partido": "REPUBLICANOS",
+       "uf": "RJ",
+       "voto": "Sim"
+      },
+      {
+       "id": 220644,
+       "nome": "Rosangela Moro",
+       "partido": "PL",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 74371,
+       "nome": "Rubens Otoni",
+       "partido": "PT",
+       "uf": "GO",
+       "voto": "Sim"
+      },
+      {
+       "id": 178887,
+       "nome": "Rubens Pereira Júnior",
+       "partido": "PT",
+       "uf": "MA",
+       "voto": "Sim"
+      },
+      {
+       "id": 73604,
+       "nome": "Rui Falcão",
+       "partido": "PT",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 160635,
+       "nome": "Ruy Carneiro",
+       "partido": "PODE",
+       "uf": "PB",
+       "voto": "Sim"
+      },
+      {
+       "id": 220631,
+       "nome": "Samuel Viana",
+       "partido": "UNIÃO",
+       "uf": "MG",
+       "voto": "Sim"
+      },
+      {
+       "id": 204416,
+       "nome": "Sanderson",
+       "partido": "PL",
+       "uf": "RS",
+       "voto": "Sim"
+      },
+      {
+       "id": 160621,
+       "nome": "Sandro Alex",
+       "partido": "PSD",
+       "uf": "PR",
+       "voto": "Sim"
+      },
+      {
+       "id": 204387,
+       "nome": "Sargento Fahur",
+       "partido": "PL",
+       "uf": "PR",
+       "voto": "Sim"
+      },
+      {
+       "id": 220621,
+       "nome": "Sargento Gonçalves",
+       "partido": "PL",
+       "uf": "RN",
+       "voto": "Sim"
+      },
+      {
+       "id": 220618,
+       "nome": "Sargento Portugal",
+       "partido": "PODE",
+       "uf": "RJ",
+       "voto": "Sim"
+      },
+      {
+       "id": 220713,
+       "nome": "Saullo Vianna",
+       "partido": "MDB",
+       "uf": "AM",
+       "voto": "Sim"
+      },
+      {
+       "id": 226837,
+       "nome": "Saulo Pedroso",
+       "partido": "PSD",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 178933,
+       "nome": "Sergio Souza",
+       "partido": "MDB",
+       "uf": "PR",
+       "voto": "Sim"
+      },
+      {
+       "id": 204557,
+       "nome": "Sidney Leite",
+       "partido": "PSD",
+       "uf": "AM",
+       "voto": "Sim"
+      },
+      {
+       "id": 74356,
+       "nome": "Silas Câmara",
+       "partido": "REPUBLICANOS",
+       "uf": "AM",
+       "voto": "Não"
+      },
+      {
+       "id": 204360,
+       "nome": "Silvia Cristina",
+       "partido": "PP",
+       "uf": "RO",
+       "voto": "Sim"
+      },
+      {
+       "id": 204425,
+       "nome": "Silvio Costa Filho",
+       "partido": "REPUBLICANOS",
+       "uf": "PE",
+       "voto": "Sim"
+      },
+      {
+       "id": 220569,
+       "nome": "Silvye Alves",
+       "partido": "UNIÃO",
+       "uf": "GO",
+       "voto": "Sim"
+      },
+      {
+       "id": 220651,
+       "nome": "Simone Marquetto",
+       "partido": "PP",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 104552,
+       "nome": "Socorro Neri",
+       "partido": "PP",
+       "uf": "AC",
+       "voto": "Sim"
+      },
+      {
+       "id": 178946,
+       "nome": "Soraya Santos",
+       "partido": "PL",
+       "uf": "RJ",
+       "voto": "Sim"
+      },
+      {
+       "id": 92776,
+       "nome": "Stefano Aguiar",
+       "partido": "PSD",
+       "uf": "MG",
+       "voto": "Sim"
+      },
+      {
+       "id": 204535,
+       "nome": "Sâmia Bomfim",
+       "partido": "PSOL",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 178947,
+       "nome": "Sóstenes Cavalcante",
+       "partido": "PL",
+       "uf": "RJ",
+       "voto": "Sim"
+      },
+      {
+       "id": 220643,
+       "nome": "Sônia Guajajara",
+       "partido": "PSOL",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 204534,
+       "nome": "Tabata Amaral",
+       "partido": "PSB",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 220682,
+       "nome": "Tadeu Veneri",
+       "partido": "PT",
+       "uf": "PR",
+       "voto": "Sim"
+      },
+      {
+       "id": 204464,
+       "nome": "Talíria Petrone",
+       "partido": "PSOL",
+       "uf": "RJ",
+       "voto": "Sim"
+      },
+      {
+       "id": 220598,
+       "nome": "Tarcísio Motta",
+       "partido": "PSOL",
+       "uf": "RJ",
+       "voto": "Sim"
+      },
+      {
+       "id": 220597,
+       "nome": "Thiago Flores",
+       "partido": "UNIÃO",
+       "uf": "RO",
+       "voto": "Sim"
+      },
+      {
+       "id": 220560,
+       "nome": "Thiago de Joaldo",
+       "partido": "REPUBLICANOS",
+       "uf": "SE",
+       "voto": "Sim"
+      },
+      {
+       "id": 143084,
+       "nome": "Tiago Dimas",
+       "partido": "PODE",
+       "uf": "TO",
+       "voto": "Sim"
+      },
+      {
+       "id": 160976,
+       "nome": "Tiririca",
+       "partido": "PSD",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 220684,
+       "nome": "Tião Medeiros",
+       "partido": "PP",
+       "uf": "PR",
+       "voto": "Sim"
+      },
+      {
+       "id": 178934,
+       "nome": "Toninho Wandscheer",
+       "partido": "PP",
+       "uf": "PR",
+       "voto": "Sim"
+      },
+      {
+       "id": 157130,
+       "nome": "Túlio Gadêlha",
+       "partido": "PSD",
+       "uf": "PE",
+       "voto": "Sim"
+      },
+      {
+       "id": 74376,
+       "nome": "Vander Loubet",
+       "partido": "PT",
+       "uf": "MS",
+       "voto": "Sim"
+      },
+      {
+       "id": 204396,
+       "nome": "Vermelho",
+       "partido": "PL",
+       "uf": "PR",
+       "voto": "Sim"
+      },
+      {
+       "id": 137070,
+       "nome": "Vicentinho Júnior",
+       "partido": "PSDB",
+       "uf": "TO",
+       "voto": "Sim"
+      },
+      {
+       "id": 160591,
+       "nome": "Vinicius Gurgel",
+       "partido": "PL",
+       "uf": "AP",
+       "voto": "Sim"
+      },
+      {
+       "id": 91228,
+       "nome": "Waldemar Oliveira",
+       "partido": "AVANTE",
+       "uf": "PE",
+       "voto": "Sim"
+      },
+      {
+       "id": 160569,
+       "nome": "Waldenor Pereira",
+       "partido": "PT",
+       "uf": "BA",
+       "voto": "Sim"
+      },
+      {
+       "id": 160518,
+       "nome": "Weliton Prado",
+       "partido": "PSD",
+       "uf": "MG",
+       "voto": "Sim"
+      },
+      {
+       "id": 74043,
+       "nome": "Wellington Roberto",
+       "partido": "PSD",
+       "uf": "PB",
+       "voto": "Sim"
+      },
+      {
+       "id": 224333,
+       "nome": "Welter",
+       "partido": "PT",
+       "uf": "PR",
+       "voto": "Sim"
+      },
+      {
+       "id": 74044,
+       "nome": "Wilson Santiago",
+       "partido": "REPUBLICANOS",
+       "uf": "PB",
+       "voto": "Sim"
+      },
+      {
+       "id": 220564,
+       "nome": "Yandra Moura",
+       "partido": "UNIÃO",
+       "uf": "SE",
+       "voto": "Sim"
+      },
+      {
+       "id": 220660,
+       "nome": "Yury Bruno",
+       "partido": "MDB",
+       "uf": "CE",
+       "voto": "Sim"
+      },
+      {
+       "id": 160592,
+       "nome": "Zeca Dirceu",
+       "partido": "PT",
+       "uf": "PR",
+       "voto": "Sim"
+      },
+      {
+       "id": 220592,
+       "nome": "Zezinho Barbary",
+       "partido": "PP",
+       "uf": "AC",
+       "voto": "Sim"
+      },
+      {
+       "id": 230768,
+       "nome": "Zé Adriano",
+       "partido": "PP",
+       "uf": "AC",
+       "voto": "Sim"
+      },
+      {
+       "id": 220536,
+       "nome": "Zé Haroldo Cathedral",
+       "partido": "UNIÃO",
+       "uf": "RR",
+       "voto": "Sim"
+      },
+      {
+       "id": 204559,
+       "nome": "Zé Neto",
+       "partido": "PT",
+       "uf": "BA",
+       "voto": "Sim"
+      },
+      {
+       "id": 160632,
+       "nome": "Zé Silva",
+       "partido": "UNIÃO",
+       "uf": "MG",
+       "voto": "Sim"
+      },
+      {
+       "id": 220558,
+       "nome": "Zé Trovão",
+       "partido": "PL",
+       "uf": "SC",
+       "voto": "Sim"
+      },
+      {
+       "id": 204517,
+       "nome": "Zé Vitor",
+       "partido": "PL",
+       "uf": "MG",
+       "voto": "Sim"
+      },
+      {
+       "id": 74090,
+       "nome": "Átila Lins",
+       "partido": "PSD",
+       "uf": "AM",
+       "voto": "Sim"
+      },
+      {
+       "id": 123086,
+       "nome": "Átila Lira",
+       "partido": "PP",
+       "uf": "PI",
+       "voto": "Sim"
+      }
+     ]
+    },
+    {
+     "id": "2458742-136",
+     "casa": "Câmara",
+     "data_hora": "2026-12-04T11:57:40",
+     "descricao": "Aprovado o Requerimento nº 4.611/2026, dos Senhores Líderes, que solicita a quebra de interstício de 5 sessões previsto no § 6º do art. 202 do RICD, para apreciação do segundo turno da PEC 34, de 2024.",
+     "resultado": "aprovada",
+     "procedimento": true,
+     "nominal": false,
+     "placar": null,
+     "orientacoes": null,
+     "votos": []
+    },
+    {
+     "id": "2458742-137",
+     "casa": "Câmara",
+     "data_hora": "2026-12-04T12:43:43",
+     "descricao": "Aprovada, em segundo turno, a Proposta de Emenda à Constituição n° 34, de 2024. Sim: 465; Total: 465.",
+     "resultado": "aprovada",
+     "procedimento": false,
+     "nominal": true,
+     "placar": {
+      "sim": 465,
+      "nao": 0,
+      "abstencao": 0,
+      "outros": []
+     },
+     "orientacoes": [
+      [
+       "Maioria",
+       "Sim"
+      ],
+      [
+       "NOVO",
+       "Sim"
+      ],
+      [
+       "PL",
+       "Sim"
+      ],
+      [
+       "Bl UniPpPsd...",
+       "Sim"
+      ],
+      [
+       "PRD",
+       null
+      ],
+      [
+       "Fdr PSOL-REDE",
+       "Sim"
+      ],
+      [
+       "Fdr PT-PCdoB-PV",
+       "Sim"
+      ],
+      [
+       "Oposição",
+       "Sim"
+      ],
+      [
+       "Minoria",
+       "Sim"
+      ],
+      [
+       "PSB",
+       null
+      ],
+      [
+       "SOLIDARIEDADE",
+       null
+      ],
+      [
+       "Governo",
+       "Sim"
+      ],
+      [
+       "PDT",
+       null
+      ],
+      [
+       "AVANTE",
+       null
+      ],
+      [
+       "MISSÃO",
+       null
+      ]
+     ],
+     "votos": [
+      {
+       "id": 204549,
+       "nome": "AJ Albuquerque",
+       "partido": "PP",
+       "uf": "CE",
+       "voto": "Sim"
+      },
+      {
+       "id": 204379,
+       "nome": "Acácio Favacho",
+       "partido": "MDB",
+       "uf": "AP",
+       "voto": "Sim"
+      },
+      {
+       "id": 220714,
+       "nome": "Adail Filho",
+       "partido": "MDB",
+       "uf": "AM",
+       "voto": "Sim"
+      },
+      {
+       "id": 221328,
+       "nome": "Adilson Barroso",
+       "partido": "PL",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 204528,
+       "nome": "Adriana Ventura",
+       "partido": "NOVO",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 121948,
+       "nome": "Adriano do Baldy",
+       "partido": "PP",
+       "uf": "GO",
+       "voto": "Sim"
+      },
+      {
+       "id": 160508,
+       "nome": "Afonso Florence",
+       "partido": "PT",
+       "uf": "BA",
+       "voto": "Sim"
+      },
+      {
+       "id": 136811,
+       "nome": "Afonso Hamm",
+       "partido": "PP",
+       "uf": "RS",
+       "voto": "Sim"
+      },
+      {
+       "id": 178835,
+       "nome": "Afonso Motta",
+       "partido": "PDT",
+       "uf": "RS",
+       "voto": "Sim"
+      },
+      {
+       "id": 204495,
+       "nome": "Airton Faleiro",
+       "partido": "PT",
+       "uf": "PA",
+       "voto": "Sim"
+      },
+      {
+       "id": 73579,
+       "nome": "Alberto Fraga",
+       "partido": "PL",
+       "uf": "DF",
+       "voto": "Sim"
+      },
+      {
+       "id": 220538,
+       "nome": "Albuquerque",
+       "partido": "REPUBLICANOS",
+       "uf": "RR",
+       "voto": "Sim"
+      },
+      {
+       "id": 160559,
+       "nome": "Alceu Moreira",
+       "partido": "MDB",
+       "uf": "RS",
+       "voto": "Sim"
+      },
+      {
+       "id": 204501,
+       "nome": "Alencar Santana",
+       "partido": "PT",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 178972,
+       "nome": "Alex Manente",
+       "partido": "CIDADANIA",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 220542,
+       "nome": "Alexandre Guimarães",
+       "partido": "MDB",
+       "uf": "TO",
+       "voto": "Sim"
+      },
+      {
+       "id": 160545,
+       "nome": "Alexandre Leite",
+       "partido": "UNIÃO",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 220554,
+       "nome": "Alexandre Lindenmeyer",
+       "partido": "PT",
+       "uf": "RS",
+       "voto": "Sim"
+      },
+      {
+       "id": 221148,
+       "nome": "Alfredinho",
+       "partido": "PT",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 220576,
+       "nome": "Alfredo Gaspar",
+       "partido": "PL",
+       "uf": "AL",
+       "voto": "Sim"
+      },
+      {
+       "id": 74057,
+       "nome": "Alice Portugal",
+       "partido": "PCdoB",
+       "uf": "BA",
+       "voto": "Sim"
+      },
+      {
+       "id": 178927,
+       "nome": "Aliel Machado",
+       "partido": "PV",
+       "uf": "PR",
+       "voto": "Sim"
+      },
+      {
+       "id": 178937,
+       "nome": "Altineu Côrtes",
+       "partido": "PL",
+       "uf": "RJ",
+       "voto": "Sim"
+      },
+      {
+       "id": 178881,
+       "nome": "Aluisio Mendes",
+       "partido": "REPUBLICANOS",
+       "uf": "MA",
+       "voto": "Sim"
+      },
+      {
+       "id": 220707,
+       "nome": "Amanda Gentil",
+       "partido": "PP",
+       "uf": "MA",
+       "voto": "Sim"
+      },
+      {
+       "id": 204356,
+       "nome": "Amaro Neto",
+       "partido": "PP",
+       "uf": "ES",
+       "voto": "Sim"
+      },
+      {
+       "id": 220715,
+       "nome": "Amom Mandel",
+       "partido": "REPUBLICANOS",
+       "uf": "AM",
+       "voto": "Sim"
+      },
+      {
+       "id": 107970,
+       "nome": "Ana Paula Leão",
+       "partido": "PP",
+       "uf": "MG",
+       "voto": "Sim"
+      },
+      {
+       "id": 220556,
+       "nome": "Ana Paula Lima",
+       "partido": "PT",
+       "uf": "SC",
+       "voto": "Sim"
+      },
+      {
+       "id": 220632,
+       "nome": "Ana Pimentel",
+       "partido": "PT",
+       "uf": "MG",
+       "voto": "Sim"
+      },
+      {
+       "id": 220676,
+       "nome": "Andreia Siqueira",
+       "partido": "PSB",
+       "uf": "PA",
+       "voto": "Sim"
+      },
+      {
+       "id": 178831,
+       "nome": "André Abdon",
+       "partido": "PP",
+       "uf": "AP",
+       "voto": "Sim"
+      },
+      {
+       "id": 220657,
+       "nome": "André Fernandes",
+       "partido": "PL",
+       "uf": "CE",
+       "voto": "Sim"
+      },
+      {
+       "id": 204423,
+       "nome": "André Ferreira",
+       "partido": "PL",
+       "uf": "PE",
+       "voto": "Sim"
+      },
+      {
+       "id": 133439,
+       "nome": "André Figueiredo",
+       "partido": "PDT",
+       "uf": "CE",
+       "voto": "Sim"
+      },
+      {
+       "id": 178882,
+       "nome": "André Fufuca",
+       "partido": "PP",
+       "uf": "MA",
+       "voto": "Sim"
+      },
+      {
+       "id": 220544,
+       "nome": "Antonio Andrade",
+       "partido": "PSDB",
+       "uf": "TO",
+       "voto": "Sim"
+      },
+      {
+       "id": 160553,
+       "nome": "Antonio Brito",
+       "partido": "PSD",
+       "uf": "BA",
+       "voto": "Sim"
+      },
+      {
+       "id": 220638,
+       "nome": "Antonio Carlos Rodrigues",
+       "partido": "PODE",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 123756,
+       "nome": "Antônia Lúcia",
+       "partido": "MDB",
+       "uf": "AC",
+       "voto": "Sim"
+      },
+      {
+       "id": 220675,
+       "nome": "Antônio Doido",
+       "partido": "MDB",
+       "uf": "PA",
+       "voto": "Sim"
+      },
+      {
+       "id": 220549,
+       "nome": "Any Ortiz",
+       "partido": "PP",
+       "uf": "RS",
+       "voto": "Sim"
+      },
+      {
+       "id": 73433,
+       "nome": "Arlindo Chinaglia",
+       "partido": "PT",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 141391,
+       "nome": "Arnaldo Jardim",
+       "partido": "CIDADANIA",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 160600,
+       "nome": "Arthur Oliveira Maia",
+       "partido": "UNIÃO",
+       "uf": "BA",
+       "voto": "Sim"
+      },
+      {
+       "id": 160512,
+       "nome": "Aureo Ribeiro",
+       "partido": "SOLIDARIEDADE",
+       "uf": "RJ",
+       "voto": "Sim"
+      },
+      {
+       "id": 74646,
+       "nome": "Aécio Neves",
+       "partido": "PSDB",
+       "uf": "MG",
+       "voto": "Sim"
+      },
+      {
+       "id": 69871,
+       "nome": "Bacelar",
+       "partido": "PV",
+       "uf": "BA",
+       "voto": "Sim"
+      },
+      {
+       "id": 178975,
+       "nome": "Baleia Rossi",
+       "partido": "MDB",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 220605,
+       "nome": "Bandeira de Mello",
+       "partido": "PV",
+       "uf": "RJ",
+       "voto": "Sim"
+      },
+      {
+       "id": 220612,
+       "nome": "Bebeto",
+       "partido": "PP",
+       "uf": "RJ",
+       "voto": "Sim"
+      },
+      {
+       "id": 73701,
+       "nome": "Benedita da Silva",
+       "partido": "PT",
+       "uf": "RJ",
+       "voto": "Sim"
+      },
+      {
+       "id": 109429,
+       "nome": "Benes Leocádio",
+       "partido": "UNIÃO",
+       "uf": "RN",
+       "voto": "Sim"
+      },
+      {
+       "id": 204358,
+       "nome": "Beto Pereira",
+       "partido": "REPUBLICANOS",
+       "uf": "MS",
+       "voto": "Sim"
+      },
+      {
+       "id": 220683,
+       "nome": "Beto Richa",
+       "partido": "PSDB",
+       "uf": "PR",
+       "voto": "Sim"
+      },
+      {
+       "id": 204374,
+       "nome": "Bia Kicis",
+       "partido": "PL",
+       "uf": "DF",
+       "voto": "Sim"
+      },
+      {
+       "id": 160538,
+       "nome": "Bohn Gass",
+       "partido": "PT",
+       "uf": "RS",
+       "voto": "Sim"
+      },
+      {
+       "id": 210989,
+       "nome": "Bruno Farias",
+       "partido": "REPUBLICANOS",
+       "uf": "MG",
+       "voto": "Sim"
+      },
+      {
+       "id": 220635,
+       "nome": "Bruno Ganem",
+       "partido": "PODE",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 220574,
+       "nome": "Cabo Gilberto Silva",
+       "partido": "PL",
+       "uf": "PB",
+       "voto": "Sim"
+      },
+      {
+       "id": 220548,
+       "nome": "Camila Jara",
+       "partido": "PT",
+       "uf": "MS",
+       "voto": "Sim"
+      },
+      {
+       "id": 204572,
+       "nome": "Capitão Alberto Neto",
+       "partido": "PL",
+       "uf": "AM",
+       "voto": "Sim"
+      },
+      {
+       "id": 220690,
+       "nome": "Capitão Alden",
+       "partido": "PL",
+       "uf": "BA",
+       "voto": "Sim"
+      },
+      {
+       "id": 178829,
+       "nome": "Capitão Augusto",
+       "partido": "PL",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 178962,
+       "nome": "Carlos Gomes",
+       "partido": "REPUBLICANOS",
+       "uf": "RS",
+       "voto": "Sim"
+      },
+      {
+       "id": 178993,
+       "nome": "Carlos Henrique Gaguim",
+       "partido": "UNIÃO",
+       "uf": "TO",
+       "voto": "Sim"
+      },
+      {
+       "id": 204460,
+       "nome": "Carlos Jordy",
+       "partido": "PL",
+       "uf": "RJ",
+       "voto": "Sim"
+      },
+      {
+       "id": 74262,
+       "nome": "Carlos Sampaio",
+       "partido": "PSD",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 204426,
+       "nome": "Carlos Veras",
+       "partido": "PT",
+       "uf": "PE",
+       "voto": "Sim"
+      },
+      {
+       "id": 141398,
+       "nome": "Carlos Zarattini",
+       "partido": "PT",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 220704,
+       "nome": "Carol Dartora",
+       "partido": "PT",
+       "uf": "PR",
+       "voto": "Sim"
+      },
+      {
+       "id": 204369,
+       "nome": "Caroline de Toni",
+       "partido": "PL",
+       "uf": "SC",
+       "voto": "Sim"
+      },
+      {
+       "id": 220699,
+       "nome": "Castro Neto",
+       "partido": "MDB",
+       "uf": "PI",
+       "voto": "Sim"
+      },
+      {
+       "id": 73441,
+       "nome": "Celso Russomanno",
+       "partido": "REPUBLICANOS",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 204496,
+       "nome": "Celso Sabino",
+       "partido": "PDT",
+       "uf": "PA",
+       "voto": "Sim"
+      },
+      {
+       "id": 205476,
+       "nome": "Charles Fernandes",
+       "partido": "PSD",
+       "uf": "BA",
+       "voto": "Sim"
+      },
+      {
+       "id": 74171,
+       "nome": "Chico Alencar",
+       "partido": "PSOL",
+       "uf": "RJ",
+       "voto": "Sim"
+      },
+      {
+       "id": 204462,
+       "nome": "Chris Tonietto",
+       "partido": "PL",
+       "uf": "RJ",
+       "voto": "Sim"
+      },
+      {
+       "id": 220665,
+       "nome": "Clarissa Tércio",
+       "partido": "PP",
+       "uf": "PE",
+       "voto": "Sim"
+      },
+      {
+       "id": 74537,
+       "nome": "Claudio Cajado",
+       "partido": "PP",
+       "uf": "BA",
+       "voto": "Sim"
+      },
+      {
+       "id": 141408,
+       "nome": "Cleber Verde",
+       "partido": "MDB",
+       "uf": "MA",
+       "voto": "Sim"
+      },
+      {
+       "id": 88256,
+       "nome": "Clodoaldo Magalhães",
+       "partido": "PV",
+       "uf": "PE",
+       "voto": "Sim"
+      },
+      {
+       "id": 98148,
+       "nome": "Cobalchini",
+       "partido": "MDB",
+       "uf": "SC",
+       "voto": "Sim"
+      },
+      {
+       "id": 220594,
+       "nome": "Coronel Assis",
+       "partido": "PL",
+       "uf": "MT",
+       "voto": "Sim"
+      },
+      {
+       "id": 204378,
+       "nome": "Coronel Chrisóstomo",
+       "partido": "PL",
+       "uf": "RO",
+       "voto": "Sim"
+      },
+      {
+       "id": 220595,
+       "nome": "Coronel Fernanda",
+       "partido": "PL",
+       "uf": "MT",
+       "voto": "Sim"
+      },
+      {
+       "id": 220666,
+       "nome": "Coronel Meira",
+       "partido": "PL",
+       "uf": "PE",
+       "voto": "Sim"
+      },
+      {
+       "id": 220590,
+       "nome": "Coronel Ulysses",
+       "partido": "UNIÃO",
+       "uf": "AC",
+       "voto": "Sim"
+      },
+      {
+       "id": 178963,
+       "nome": "Covatti Filho",
+       "partido": "PP",
+       "uf": "RS",
+       "voto": "Sim"
+      },
+      {
+       "id": 220608,
+       "nome": "Cristiane Lopes",
+       "partido": "PODE",
+       "uf": "RO",
+       "voto": "Sim"
+      },
+      {
+       "id": 206018,
+       "nome": "Célia Xakriabá",
+       "partido": "PSOL",
+       "uf": "MG",
+       "voto": "Sim"
+      },
+      {
+       "id": 178876,
+       "nome": "Célio Silveira",
+       "partido": "MDB",
+       "uf": "GO",
+       "voto": "Sim"
+      },
+      {
+       "id": 204488,
+       "nome": "Célio Studart",
+       "partido": "PSD",
+       "uf": "CE",
+       "voto": "Sim"
+      },
+      {
+       "id": 204355,
+       "nome": "Da Vitoria",
+       "partido": "PP",
+       "uf": "ES",
+       "voto": "Sim"
+      },
+      {
+       "id": 141411,
+       "nome": "Dagoberto Nogueira",
+       "partido": "PP",
+       "uf": "MS",
+       "voto": "Sim"
+      },
+      {
+       "id": 220555,
+       "nome": "Daiana Santos",
+       "partido": "PCdoB",
+       "uf": "RS",
+       "voto": "Sim"
+      },
+      {
+       "id": 220692,
+       "nome": "Dal Barreto",
+       "partido": "UNIÃO",
+       "uf": "BA",
+       "voto": "Sim"
+      },
+      {
+       "id": 74467,
+       "nome": "Damião Feliciano",
+       "partido": "UNIÃO",
+       "uf": "PB",
+       "voto": "Sim"
+      },
+      {
+       "id": 220629,
+       "nome": "Dandara",
+       "partido": "PT",
+       "uf": "MG",
+       "voto": "Sim"
+      },
+      {
+       "id": 220603,
+       "nome": "Dani Cunha",
+       "partido": "PL",
+       "uf": "RJ",
+       "voto": "Sim"
+      },
+      {
+       "id": 220571,
+       "nome": "Daniel Agrobom",
+       "partido": "PSD",
+       "uf": "GO",
+       "voto": "Sim"
+      },
+      {
+       "id": 74060,
+       "nome": "Daniel Almeida",
+       "partido": "PCdoB",
+       "uf": "BA",
+       "voto": "Sim"
+      },
+      {
+       "id": 220582,
+       "nome": "Daniel Barbosa",
+       "partido": "PP",
+       "uf": "AL",
+       "voto": "Sim"
+      },
+      {
+       "id": 204367,
+       "nome": "Daniel Freitas",
+       "partido": "PL",
+       "uf": "SC",
+       "voto": "Sim"
+      },
+      {
+       "id": 204409,
+       "nome": "Daniel Trzeciak",
+       "partido": "PSDB",
+       "uf": "RS",
+       "voto": "Sim"
+      },
+      {
+       "id": 220557,
+       "nome": "Daniela Reinehr",
+       "partido": "PL",
+       "uf": "SC",
+       "voto": "Sim"
+      },
+      {
+       "id": 204459,
+       "nome": "Daniela do Waguinho",
+       "partido": "REPUBLICANOS",
+       "uf": "RJ",
+       "voto": "Sim"
+      },
+      {
+       "id": 62881,
+       "nome": "Danilo Forte",
+       "partido": "PP",
+       "uf": "CE",
+       "voto": "Sim"
+      },
+      {
+       "id": 160552,
+       "nome": "Danrlei de Deus Hinterholz",
+       "partido": "PSD",
+       "uf": "RS",
+       "voto": "Sim"
+      },
+      {
+       "id": 204511,
+       "nome": "David Soares",
+       "partido": "PODE",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 220539,
+       "nome": "Defensor Stélio Dener",
+       "partido": "UNIÃO",
+       "uf": "RR",
+       "voto": "Sim"
+      },
+      {
+       "id": 220625,
+       "nome": "Delegada Ione",
+       "partido": "PL",
+       "uf": "MG",
+       "voto": "Sim"
+      },
+      {
+       "id": 220561,
+       "nome": "Delegada Katarina",
+       "partido": "PSD",
+       "uf": "SE",
+       "voto": "Sim"
+      },
+      {
+       "id": 220642,
+       "nome": "Delegado Bruno Lima",
+       "partido": "PODE",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 220673,
+       "nome": "Delegado Caveira",
+       "partido": "PL",
+       "uf": "PA",
+       "voto": "Sim"
+      },
+      {
+       "id": 220583,
+       "nome": "Delegado Fabio Costa",
+       "partido": "PP",
+       "uf": "AL",
+       "voto": "Sim"
+      },
+      {
+       "id": 204512,
+       "nome": "Delegado Marcelo Freitas",
+       "partido": "UNIÃO",
+       "uf": "MG",
+       "voto": "Sim"
+      },
+      {
+       "id": 220701,
+       "nome": "Delegado Matheus Laiola",
+       "partido": "UNIÃO",
+       "uf": "PR",
+       "voto": "Sim"
+      },
+      {
+       "id": 220652,
+       "nome": "Delegado Palumbo",
+       "partido": "PODE",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 220654,
+       "nome": "Delegado Paulo Bilynskyj",
+       "partido": "PL",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 220649,
+       "nome": "Delegado da Cunha",
+       "partido": "UNIÃO",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 178908,
+       "nome": "Delegado Éder Mauro",
+       "partido": "PL",
+       "uf": "PA",
+       "voto": "Sim"
+      },
+      {
+       "id": 220553,
+       "nome": "Denise Pessôa",
+       "partido": "PT",
+       "uf": "RS",
+       "voto": "Sim"
+      },
+      {
+       "id": 220689,
+       "nome": "Detinha",
+       "partido": "PL",
+       "uf": "MA",
+       "voto": "Sim"
+      },
+      {
+       "id": 160588,
+       "nome": "Diego Andrade",
+       "partido": "PSD",
+       "uf": "MG",
+       "voto": "Sim"
+      },
+      {
+       "id": 220691,
+       "nome": "Diego Coronel",
+       "partido": "REPUBLICANOS",
+       "uf": "BA",
+       "voto": "Sim"
+      },
+      {
+       "id": 178929,
+       "nome": "Diego Garcia",
+       "partido": "UNIÃO",
+       "uf": "PR",
+       "voto": "Sim"
+      },
+      {
+       "id": 73768,
+       "nome": "Dilceu Sperafico",
+       "partido": "PP",
+       "uf": "PR",
+       "voto": "Sim"
+      },
+      {
+       "id": 220671,
+       "nome": "Dilvanda Faro",
+       "partido": "PT",
+       "uf": "PA",
+       "voto": "Sim"
+      },
+      {
+       "id": 160599,
+       "nome": "Dimas Fabiano",
+       "partido": "PP",
+       "uf": "MG",
+       "voto": "Sim"
+      },
+      {
+       "id": 220602,
+       "nome": "Dimas Gadelha",
+       "partido": "PT",
+       "uf": "RJ",
+       "voto": "Sim"
+      },
+      {
+       "id": 143632,
+       "nome": "Domingos Neto",
+       "partido": "PSD",
+       "uf": "CE",
+       "voto": "Sim"
+      },
+      {
+       "id": 160758,
+       "nome": "Domingos Sávio",
+       "partido": "PL",
+       "uf": "MG",
+       "voto": "Sim"
+      },
+      {
+       "id": 220573,
+       "nome": "Dorinaldo Malafaia",
+       "partido": "PDT",
+       "uf": "AP",
+       "voto": "Sim"
+      },
+      {
+       "id": 204450,
+       "nome": "Doutor Luizinho",
+       "partido": "PP",
+       "uf": "RJ",
+       "voto": "Sim"
+      },
+      {
+       "id": 227991,
+       "nome": "Dr Flávio",
+       "partido": "PL",
+       "uf": "RJ",
+       "voto": "Sim"
+      },
+      {
+       "id": 220614,
+       "nome": "Dr. Daniel Soranz",
+       "partido": "PSD",
+       "uf": "RJ",
+       "voto": "Sim"
+      },
+      {
+       "id": 220688,
+       "nome": "Dr. Francisco",
+       "partido": "PT",
+       "uf": "PI",
+       "voto": "Sim"
+      },
+      {
+       "id": 204481,
+       "nome": "Dr. Jaziel",
+       "partido": "PL",
+       "uf": "CE",
+       "voto": "Sim"
+      },
+      {
+       "id": 204351,
+       "nome": "Dr. Luiz Ovando",
+       "partido": "PP",
+       "uf": "MS",
+       "voto": "Sim"
+      },
+      {
+       "id": 220674,
+       "nome": "Dra. Alessandra Haber",
+       "partido": "PODE",
+       "uf": "PA",
+       "voto": "Sim"
+      },
+      {
+       "id": 220686,
+       "nome": "Duarte Jr.",
+       "partido": "AVANTE",
+       "uf": "MA",
+       "voto": "Sim"
+      },
+      {
+       "id": 220540,
+       "nome": "Duda Ramos",
+       "partido": "PODE",
+       "uf": "RR",
+       "voto": "Sim"
+      },
+      {
+       "id": 220623,
+       "nome": "Duda Salabert",
+       "partido": "PSOL",
+       "uf": "MG",
+       "voto": "Sim"
+      },
+      {
+       "id": 204541,
+       "nome": "Eduardo Bismarck",
+       "partido": "PV",
+       "uf": "CE",
+       "voto": "Sim"
+      },
+      {
+       "id": 220589,
+       "nome": "Eduardo Velloso",
+       "partido": "SOLIDARIEDADE",
+       "uf": "AC",
+       "voto": "Sim"
+      },
+      {
+       "id": 141421,
+       "nome": "Eduardo da Fonte",
+       "partido": "PP",
+       "uf": "PE",
+       "voto": "Sim"
+      },
+      {
+       "id": 74075,
+       "nome": "Elcione Barbalho",
+       "partido": "MDB",
+       "uf": "PA",
+       "voto": "Sim"
+      },
+      {
+       "id": 204364,
+       "nome": "Eli Borges",
+       "partido": "REPUBLICANOS",
+       "uf": "TO",
+       "voto": "Sim"
+      },
+      {
+       "id": 198783,
+       "nome": "Emanuel Pinheiro Neto",
+       "partido": "PSD",
+       "uf": "MT",
+       "voto": "Sim"
+      },
+      {
+       "id": 161550,
+       "nome": "Emidinho Madeira",
+       "partido": "PL",
+       "uf": "MG",
+       "voto": "Sim"
+      },
+      {
+       "id": 220663,
+       "nome": "Eriberto Medeiros",
+       "partido": "PSB",
+       "uf": "PE",
+       "voto": "Sim"
+      },
+      {
+       "id": 220645,
+       "nome": "Erika Hilton",
+       "partido": "PSOL",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 160575,
+       "nome": "Erika Kokay",
+       "partido": "PT",
+       "uf": "DF",
+       "voto": "Sim"
+      },
+      {
+       "id": 160640,
+       "nome": "Eros Biondini",
+       "partido": "PL",
+       "uf": "MG",
+       "voto": "Sim"
+      },
+      {
+       "id": 204482,
+       "nome": "Euclydes Pettersen",
+       "partido": "REPUBLICANOS",
+       "uf": "MG",
+       "voto": "Sim"
+      },
+      {
+       "id": 178871,
+       "nome": "Evair Vieira de Melo",
+       "partido": "REPUBLICANOS",
+       "uf": "ES",
+       "voto": "Sim"
+      },
+      {
+       "id": 178905,
+       "nome": "Fabio Garcia",
+       "partido": "UNIÃO",
+       "uf": "MT",
+       "voto": "Sim"
+      },
+      {
+       "id": 171623,
+       "nome": "Fabio Reis",
+       "partido": "PSD",
+       "uf": "SE",
+       "voto": "Sim"
+      },
+      {
+       "id": 204368,
+       "nome": "Fabio Schiochet",
+       "partido": "UNIÃO",
+       "uf": "SC",
+       "voto": "Sim"
+      },
+      {
+       "id": 220712,
+       "nome": "Fausto Jr.",
+       "partido": "UNIÃO",
+       "uf": "AM",
+       "voto": "Sim"
+      },
+      {
+       "id": 66828,
+       "nome": "Fausto Pinato",
+       "partido": "UNIÃO",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 220646,
+       "nome": "Felipe Becari",
+       "partido": "PODE",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 72442,
+       "nome": "Felipe Carreras",
+       "partido": "PSB",
+       "uf": "PE",
+       "voto": "Sim"
+      },
+      {
+       "id": 204398,
+       "nome": "Felipe Francischini",
+       "partido": "PODE",
+       "uf": "PR",
+       "voto": "Sim"
+      },
+      {
+       "id": 204407,
+       "nome": "Fernanda Melchionna",
+       "partido": "PSOL",
+       "uf": "RS",
+       "voto": "Sim"
+      },
+      {
+       "id": 220656,
+       "nome": "Fernanda Pessoa",
+       "partido": "PSD",
+       "uf": "CE",
+       "voto": "Sim"
+      },
+      {
+       "id": 141431,
+       "nome": "Fernando Coelho Filho",
+       "partido": "UNIÃO",
+       "uf": "PE",
+       "voto": "Sim"
+      },
+      {
+       "id": 204445,
+       "nome": "Fernando Mineiro",
+       "partido": "PT",
+       "uf": "RN",
+       "voto": "Sim"
+      },
+      {
+       "id": 92699,
+       "nome": "Fernando Monteiro",
+       "partido": "PSD",
+       "uf": "PE",
+       "voto": "Sim"
+      },
+      {
+       "id": 204427,
+       "nome": "Fernando Rodolfo",
+       "partido": "PRD",
+       "uf": "PE",
+       "voto": "Sim"
+      },
+      {
+       "id": 204411,
+       "nome": "Filipe Barros",
+       "partido": "PL",
+       "uf": "PR",
+       "voto": "Sim"
+      },
+      {
+       "id": 220545,
+       "nome": "Filipe Martins",
+       "partido": "PL",
+       "uf": "TO",
+       "voto": "Sim"
+      },
+      {
+       "id": 220700,
+       "nome": "Florentino Neto",
+       "partido": "PT",
+       "uf": "PI",
+       "voto": "Sim"
+      },
+      {
+       "id": 160598,
+       "nome": "Flávia Morais",
+       "partido": "MDB",
+       "uf": "GO",
+       "voto": "Sim"
+      },
+      {
+       "id": 191923,
+       "nome": "Flávio Nogueira",
+       "partido": "PT",
+       "uf": "PI",
+       "voto": "Sim"
+      },
+      {
+       "id": 220551,
+       "nome": "Franciane Bayer",
+       "partido": "REPUBLICANOS",
+       "uf": "RS",
+       "voto": "Sim"
+      },
+      {
+       "id": 204494,
+       "nome": "Fred Costa",
+       "partido": "PRD",
+       "uf": "MG",
+       "voto": "Sim"
+      },
+      {
+       "id": 220534,
+       "nome": "Fred Linhares",
+       "partido": "REPUBLICANOS",
+       "uf": "DF",
+       "voto": "Sim"
+      },
+      {
+       "id": 220681,
+       "nome": "Fábio Macedo",
+       "partido": "PODE",
+       "uf": "MA",
+       "voto": "Sim"
+      },
+      {
+       "id": 220653,
+       "nome": "Fábio Teruel",
+       "partido": "MDB",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 160666,
+       "nome": "Félix Mendonça Júnior",
+       "partido": "PDT",
+       "uf": "BA",
+       "voto": "Sim"
+      },
+      {
+       "id": 224117,
+       "nome": "Gabriel Mota",
+       "partido": "UNIÃO",
+       "uf": "RR",
+       "voto": "Sim"
+      },
+      {
+       "id": 220708,
+       "nome": "Gabriel Nunes",
+       "partido": "PSD",
+       "uf": "BA",
+       "voto": "Sim"
+      },
+      {
+       "id": 204473,
+       "nome": "General Girão",
+       "partido": "PL",
+       "uf": "RN",
+       "voto": "Sim"
+      },
+      {
+       "id": 220611,
+       "nome": "General Pazuello",
+       "partido": "PL",
+       "uf": "RJ",
+       "voto": "Sim"
+      },
+      {
+       "id": 178966,
+       "nome": "Geovania de Sá",
+       "partido": "REPUBLICANOS",
+       "uf": "SC",
+       "voto": "Sim"
+      },
+      {
+       "id": 220702,
+       "nome": "Geraldo Mendes",
+       "partido": "UNIÃO",
+       "uf": "PR",
+       "voto": "Sim"
+      },
+      {
+       "id": 74374,
+       "nome": "Geraldo Resende",
+       "partido": "UNIÃO",
+       "uf": "MS",
+       "voto": "Sim"
+      },
+      {
+       "id": 204394,
+       "nome": "Gervásio Maia",
+       "partido": "PCdoB",
+       "uf": "PB",
+       "voto": "Sim"
+      },
+      {
+       "id": 74270,
+       "nome": "Gilberto Nascimento",
+       "partido": "PODE",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 74581,
+       "nome": "Gilmar Machado",
+       "partido": "PT",
+       "uf": "MG",
+       "voto": "Sim"
+      },
+      {
+       "id": 220529,
+       "nome": "Gilson Daniel",
+       "partido": "PODE",
+       "uf": "ES",
+       "voto": "Sim"
+      },
+      {
+       "id": 204365,
+       "nome": "Gilson Marques",
+       "partido": "NOVO",
+       "uf": "SC",
+       "voto": "Sim"
+      },
+      {
+       "id": 220526,
+       "nome": "Gilvan da Federal",
+       "partido": "PL",
+       "uf": "ES",
+       "voto": "Sim"
+      },
+      {
+       "id": 160673,
+       "nome": "Giovani Cherini",
+       "partido": "PL",
+       "uf": "RS",
+       "voto": "Sim"
+      },
+      {
+       "id": 152605,
+       "nome": "Glauber Braga",
+       "partido": "PSOL",
+       "uf": "RJ",
+       "voto": "Sim"
+      },
+      {
+       "id": 204419,
+       "nome": "Glaustin da Fokus",
+       "partido": "PODE",
+       "uf": "GO",
+       "voto": "Sim"
+      },
+      {
+       "id": 107283,
+       "nome": "Gleisi Hoffmann",
+       "partido": "PT",
+       "uf": "PR",
+       "voto": "Sim"
+      },
+      {
+       "id": 198197,
+       "nome": "Greyce Elias",
+       "partido": "PL",
+       "uf": "MG",
+       "voto": "Sim"
+      },
+      {
+       "id": 204531,
+       "nome": "Guilherme Derrite",
+       "partido": "PP",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 220664,
+       "nome": "Guilherme Uchoa",
+       "partido": "PSD",
+       "uf": "PE",
+       "voto": "Sim"
+      },
+      {
+       "id": 220568,
+       "nome": "Gustavo Gayer",
+       "partido": "PL",
+       "uf": "GO",
+       "voto": "Sim"
+      },
+      {
+       "id": 204408,
+       "nome": "Gustinho Ribeiro",
+       "partido": "PP",
+       "uf": "SE",
+       "voto": "Sim"
+      },
+      {
+       "id": 204456,
+       "nome": "Gutemberg Reis",
+       "partido": "MDB",
+       "uf": "RJ",
+       "voto": "Sim"
+      },
+      {
+       "id": 178964,
+       "nome": "Heitor Schuch",
+       "partido": "PSD",
+       "uf": "RS",
+       "voto": "Sim"
+      },
+      {
+       "id": 178873,
+       "nome": "Helder Salomão",
+       "partido": "PT",
+       "uf": "ES",
+       "voto": "Sim"
+      },
+      {
+       "id": 220537,
+       "nome": "Helena Lima",
+       "partido": "PSD",
+       "uf": "RR",
+       "voto": "Sim"
+      },
+      {
+       "id": 220672,
+       "nome": "Henderson Pinto",
+       "partido": "UNIÃO",
+       "uf": "PA",
+       "voto": "Sim"
+      },
+      {
+       "id": 204539,
+       "nome": "Hercílio Coelho Diniz",
+       "partido": "MDB",
+       "uf": "MG",
+       "voto": "Sim"
+      },
+      {
+       "id": 178884,
+       "nome": "Hildo Rocha",
+       "partido": "MDB",
+       "uf": "MA",
+       "voto": "Sim"
+      },
+      {
+       "id": 141450,
+       "nome": "Hugo Leal",
+       "partido": "PSD",
+       "uf": "RJ",
+       "voto": "Sim"
+      },
+      {
+       "id": 160674,
+       "nome": "Hugo Motta",
+       "partido": "REPUBLICANOS",
+       "uf": "PB",
+       "voto": "Sim"
+      },
+      {
+       "id": 220563,
+       "nome": "Icaro de Valmir",
+       "partido": "REPUBLICANOS",
+       "uf": "SE",
+       "voto": "Sim"
+      },
+      {
+       "id": 204533,
+       "nome": "Idilvan Alencar",
+       "partido": "PSB",
+       "uf": "CE",
+       "voto": "Sim"
+      },
+      {
+       "id": 204508,
+       "nome": "Igor Timo",
+       "partido": "UNIÃO",
+       "uf": "MG",
+       "voto": "Sim"
+      },
+      {
+       "id": 74295,
+       "nome": "Inácio Arruda",
+       "partido": "PCdoB",
+       "uf": "CE",
+       "voto": "Sim"
+      },
+      {
+       "id": 98615,
+       "nome": "Ismael",
+       "partido": "PL",
+       "uf": "SC",
+       "voto": "Sim"
+      },
+      {
+       "id": 225846,
+       "nome": "Itamar Paim",
+       "partido": "PL",
+       "uf": "PR",
+       "voto": "Sim"
+      },
+      {
+       "id": 220696,
+       "nome": "Ivoneide Caetano",
+       "partido": "PT",
+       "uf": "BA",
+       "voto": "Sim"
+      },
+      {
+       "id": 220670,
+       "nome": "Iza Arruda",
+       "partido": "MDB",
+       "uf": "PE",
+       "voto": "Sim"
+      },
+      {
+       "id": 220527,
+       "nome": "Jack Rocha",
+       "partido": "PT",
+       "uf": "ES",
+       "voto": "Sim"
+      },
+      {
+       "id": 220697,
+       "nome": "Jadyel Alencar",
+       "partido": "REPUBLICANOS",
+       "uf": "PI",
+       "voto": "Sim"
+      },
+      {
+       "id": 74848,
+       "nome": "Jandira Feghali",
+       "partido": "PCdoB",
+       "uf": "RJ",
+       "voto": "Sim"
+      },
+      {
+       "id": 220567,
+       "nome": "Jeferson Rodrigues",
+       "partido": "PSDB",
+       "uf": "GO",
+       "voto": "Sim"
+      },
+      {
+       "id": 74273,
+       "nome": "Jefferson Campos",
+       "partido": "PL",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 141456,
+       "nome": "Jilmar Tatto",
+       "partido": "PT",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 178910,
+       "nome": "Joaquim Passarinho",
+       "partido": "PL",
+       "uf": "PA",
+       "voto": "Sim"
+      },
+      {
+       "id": 160548,
+       "nome": "Jonas Donizette",
+       "partido": "PSB",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 214694,
+       "nome": "Jorge Goetten",
+       "partido": "REPUBLICANOS",
+       "uf": "SC",
+       "voto": "Sim"
+      },
+      {
+       "id": 178857,
+       "nome": "Jorge Solla",
+       "partido": "PT",
+       "uf": "BA",
+       "voto": "Sim"
+      },
+      {
+       "id": 209189,
+       "nome": "Joseildo Ramos",
+       "partido": "PT",
+       "uf": "BA",
+       "voto": "Sim"
+      },
+      {
+       "id": 220578,
+       "nome": "Josenildo",
+       "partido": "PDT",
+       "uf": "AP",
+       "voto": "Sim"
+      },
+      {
+       "id": 204563,
+       "nome": "Josimar Maranhãozinho",
+       "partido": "PL",
+       "uf": "MA",
+       "voto": "Sim"
+      },
+      {
+       "id": 215043,
+       "nome": "Josivaldo JP",
+       "partido": "UNIÃO",
+       "uf": "MA",
+       "voto": "Sim"
+      },
+      {
+       "id": 141464,
+       "nome": "José Airton Félix Cirilo",
+       "partido": "PT",
+       "uf": "CE",
+       "voto": "Sim"
+      },
+      {
+       "id": 204472,
+       "nome": "José Medeiros",
+       "partido": "PL",
+       "uf": "MT",
+       "voto": "Sim"
+      },
+      {
+       "id": 204391,
+       "nome": "José Nelto",
+       "partido": "UNIÃO",
+       "uf": "GO",
+       "voto": "Sim"
+      },
+      {
+       "id": 74079,
+       "nome": "José Priante",
+       "partido": "MDB",
+       "uf": "PA",
+       "voto": "Sim"
+      },
+      {
+       "id": 74554,
+       "nome": "José Rocha",
+       "partido": "UNIÃO",
+       "uf": "BA",
+       "voto": "Sim"
+      },
+      {
+       "id": 141458,
+       "nome": "João Carlos Bacelar",
+       "partido": "PL",
+       "uf": "BA",
+       "voto": "Sim"
+      },
+      {
+       "id": 230957,
+       "nome": "João Cury",
+       "partido": "MDB",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 178970,
+       "nome": "João Daniel",
+       "partido": "PT",
+       "uf": "SE",
+       "voto": "Sim"
+      },
+      {
+       "id": 74550,
+       "nome": "João Leão",
+       "partido": "PP",
+       "uf": "BA",
+       "voto": "Sim"
+      },
+      {
+       "id": 141459,
+       "nome": "João Maia",
+       "partido": "PP",
+       "uf": "RN",
+       "voto": "Sim"
+      },
+      {
+       "id": 220559,
+       "nome": "Julia Zanatta",
+       "partido": "PL",
+       "uf": "SC",
+       "voto": "Sim"
+      },
+      {
+       "id": 220640,
+       "nome": "Juliana Cardoso",
+       "partido": "PT",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 66385,
+       "nome": "Julio Arcoverde",
+       "partido": "PP",
+       "uf": "PI",
+       "voto": "Sim"
+      },
+      {
+       "id": 204372,
+       "nome": "Julio Cesar Ribeiro",
+       "partido": "REPUBLICANOS",
+       "uf": "DF",
+       "voto": "Sim"
+      },
+      {
+       "id": 74253,
+       "nome": "Julio Lopes",
+       "partido": "PP",
+       "uf": "RJ",
+       "voto": "Sim"
+      },
+      {
+       "id": 204457,
+       "nome": "Juninho do Pneu",
+       "partido": "PSDB",
+       "uf": "RJ",
+       "voto": "Sim"
+      },
+      {
+       "id": 204520,
+       "nome": "Junio Amaral",
+       "partido": "PL",
+       "uf": "MG",
+       "voto": "Sim"
+      },
+      {
+       "id": 204574,
+       "nome": "Junior Lourenço",
+       "partido": "MDB",
+       "uf": "MA",
+       "voto": "Sim"
+      },
+      {
+       "id": 178886,
+       "nome": "Juscelino Filho",
+       "partido": "PSDB",
+       "uf": "MA",
+       "voto": "Sim"
+      },
+      {
+       "id": 74317,
+       "nome": "Júlio Cesar",
+       "partido": "PSD",
+       "uf": "PI",
+       "voto": "Sim"
+      },
+      {
+       "id": 204497,
+       "nome": "Júnior Ferrari",
+       "partido": "PSD",
+       "uf": "PA",
+       "voto": "Sim"
+      },
+      {
+       "id": 220677,
+       "nome": "Keniston Braga",
+       "partido": "MDB",
+       "uf": "PA",
+       "voto": "Sim"
+      },
+      {
+       "id": 162067,
+       "nome": "Kiko Celeguim",
+       "partido": "PT",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 204536,
+       "nome": "Kim Kataguiri",
+       "partido": "MISSÃO",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 98057,
+       "nome": "Lafayette de Andrada",
+       "partido": "PL",
+       "uf": "MG",
+       "voto": "Sim"
+      },
+      {
+       "id": 74856,
+       "nome": "Laura Carneiro",
+       "partido": "PSD",
+       "uf": "RJ",
+       "voto": "Sim"
+      },
+      {
+       "id": 80815,
+       "nome": "Leo Prates",
+       "partido": "REPUBLICANOS",
+       "uf": "BA",
+       "voto": "Sim"
+      },
+      {
+       "id": 74156,
+       "nome": "Leonardo Monteiro",
+       "partido": "PT",
+       "uf": "MG",
+       "voto": "Sim"
+      },
+      {
+       "id": 92102,
+       "nome": "Leur Lomanto Júnior",
+       "partido": "UNIÃO",
+       "uf": "BA",
+       "voto": "Sim"
+      },
+      {
+       "id": 74585,
+       "nome": "Lincoln Portela",
+       "partido": "PL",
+       "uf": "MG",
+       "voto": "Sim"
+      },
+      {
+       "id": 74858,
+       "nome": "Lindbergh Farias",
+       "partido": "PT",
+       "uf": "RJ",
+       "voto": "Sim"
+      },
+      {
+       "id": 204404,
+       "nome": "Lucas Redecker",
+       "partido": "PSD",
+       "uf": "RS",
+       "voto": "Sim"
+      },
+      {
+       "id": 220581,
+       "nome": "Luciano Amaral",
+       "partido": "PSD",
+       "uf": "AL",
+       "voto": "Sim"
+      },
+      {
+       "id": 74478,
+       "nome": "Luciano Bivar",
+       "partido": "MDB",
+       "uf": "PE",
+       "voto": "Sim"
+      },
+      {
+       "id": 178931,
+       "nome": "Luciano Ducci",
+       "partido": "PSB",
+       "uf": "PR",
+       "voto": "Sim"
+      },
+      {
+       "id": 220616,
+       "nome": "Luciano Vieira",
+       "partido": "PSDB",
+       "uf": "RJ",
+       "voto": "Sim"
+      },
+      {
+       "id": 160510,
+       "nome": "Luis Tibé",
+       "partido": "AVANTE",
+       "uf": "MG",
+       "voto": "Sim"
+      },
+      {
+       "id": 204410,
+       "nome": "Luisa Canziani",
+       "partido": "UNIÃO",
+       "uf": "PR",
+       "voto": "Sim"
+      },
+      {
+       "id": 141485,
+       "nome": "Luiz Carlos Busato",
+       "partido": "UNIÃO",
+       "uf": "RS",
+       "voto": "Sim"
+      },
+      {
+       "id": 73778,
+       "nome": "Luiz Carlos Hauly",
+       "partido": "PODE",
+       "uf": "PR",
+       "voto": "Sim"
+      },
+      {
+       "id": 204485,
+       "nome": "Luiz Carlos Motta",
+       "partido": "PL",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 74041,
+       "nome": "Luiz Couto",
+       "partido": "PT",
+       "uf": "PB",
+       "voto": "Sim"
+      },
+      {
+       "id": 141487,
+       "nome": "Luiz Fernando Faria",
+       "partido": "UNIÃO",
+       "uf": "MG",
+       "voto": "Sim"
+      },
+      {
+       "id": 220658,
+       "nome": "Luiz Gastão",
+       "partido": "PSD",
+       "uf": "CE",
+       "voto": "Sim"
+      },
+      {
+       "id": 204455,
+       "nome": "Luiz Lima",
+       "partido": "NOVO",
+       "uf": "RJ",
+       "voto": "Sim"
+      },
+      {
+       "id": 162332,
+       "nome": "Luiz Nishimori",
+       "partido": "PSD",
+       "uf": "PR",
+       "voto": "Sim"
+      },
+      {
+       "id": 204526,
+       "nome": "Luiz Philippe de Orleans e Bragança",
+       "partido": "PL",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 74784,
+       "nome": "Luiza Erundina",
+       "partido": "PSOL",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 178866,
+       "nome": "Luizianne Lins",
+       "partido": "REDE",
+       "uf": "CE",
+       "voto": "Sim"
+      },
+      {
+       "id": 220669,
+       "nome": "Lula da Fonte",
+       "partido": "PP",
+       "uf": "PE",
+       "voto": "Sim"
+      },
+      {
+       "id": 220566,
+       "nome": "Lêda Borges",
+       "partido": "REPUBLICANOS",
+       "uf": "GO",
+       "voto": "Sim"
+      },
+      {
+       "id": 139285,
+       "nome": "Lídice da Mata",
+       "partido": "PSB",
+       "uf": "BA",
+       "voto": "Sim"
+      },
+      {
+       "id": 166402,
+       "nome": "Magda Mofatto",
+       "partido": "PL",
+       "uf": "GO",
+       "voto": "Sim"
+      },
+      {
+       "id": 220648,
+       "nome": "Marangoni",
+       "partido": "PODE",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 156190,
+       "nome": "Marcel van Hattem",
+       "partido": "NOVO",
+       "uf": "RS",
+       "voto": "Sim"
+      },
+      {
+       "id": 220599,
+       "nome": "Marcelo Crivella",
+       "partido": "REPUBLICANOS",
+       "uf": "RJ",
+       "voto": "Sim"
+      },
+      {
+       "id": 133810,
+       "nome": "Marcelo Moraes",
+       "partido": "PL",
+       "uf": "RS",
+       "voto": "Sim"
+      },
+      {
+       "id": 204558,
+       "nome": "Marcelo Nilo",
+       "partido": "REPUBLICANOS",
+       "uf": "BA",
+       "voto": "Sim"
+      },
+      {
+       "id": 160161,
+       "nome": "Marcelo Queiroz",
+       "partido": "PSDB",
+       "uf": "RJ",
+       "voto": "Sim"
+      },
+      {
+       "id": 179000,
+       "nome": "Marcelo Álvaro Antônio",
+       "partido": "PL",
+       "uf": "MG",
+       "voto": "Sim"
+      },
+      {
+       "id": 178983,
+       "nome": "Marcio Alvino",
+       "partido": "PL",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 160535,
+       "nome": "Marcon",
+       "partido": "PT",
+       "uf": "RS",
+       "voto": "Sim"
+      },
+      {
+       "id": 204431,
+       "nome": "Marcos Aurélio Sampaio",
+       "partido": "MDB",
+       "uf": "PI",
+       "voto": "Sim"
+      },
+      {
+       "id": 204506,
+       "nome": "Marcos Pereira",
+       "partido": "REPUBLICANOS",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 220547,
+       "nome": "Marcos Pollon",
+       "partido": "PL",
+       "uf": "MS",
+       "voto": "Sim"
+      },
+      {
+       "id": 178943,
+       "nome": "Marcos Soares",
+       "partido": "PSDB",
+       "uf": "RJ",
+       "voto": "Sim"
+      },
+      {
+       "id": 220668,
+       "nome": "Maria Arraes",
+       "partido": "PSB",
+       "uf": "PE",
+       "voto": "Sim"
+      },
+      {
+       "id": 204540,
+       "nome": "Maria Rosas",
+       "partido": "REPUBLICANOS",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 74398,
+       "nome": "Maria do Rosário",
+       "partido": "PT",
+       "uf": "RS",
+       "voto": "Sim"
+      },
+      {
+       "id": 220637,
+       "nome": "Marina Silva",
+       "partido": "REDE",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 220655,
+       "nome": "Mario Frias",
+       "partido": "PL",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 204566,
+       "nome": "Marreca Filho",
+       "partido": "PODE",
+       "uf": "MA",
+       "voto": "Sim"
+      },
+      {
+       "id": 220572,
+       "nome": "Marussa Boldrin",
+       "partido": "REPUBLICANOS",
+       "uf": "GO",
+       "voto": "Sim"
+      },
+      {
+       "id": 178843,
+       "nome": "Marx Beltrão",
+       "partido": "UNIÃO",
+       "uf": "AL",
+       "voto": "Sim"
+      },
+      {
+       "id": 220661,
+       "nome": "Matheus Noronha",
+       "partido": "PL",
+       "uf": "CE",
+       "voto": "Sim"
+      },
+      {
+       "id": 220550,
+       "nome": "Mauricio Marcon",
+       "partido": "PL",
+       "uf": "RS",
+       "voto": "Sim"
+      },
+      {
+       "id": 220628,
+       "nome": "Mauricio do Vôlei",
+       "partido": "PL",
+       "uf": "MG",
+       "voto": "Sim"
+      },
+      {
+       "id": 204486,
+       "nome": "Mauro Benevides Filho",
+       "partido": "UNIÃO",
+       "uf": "CE",
+       "voto": "Sim"
+      },
+      {
+       "id": 220609,
+       "nome": "Maurício Carvalho",
+       "partido": "UNIÃO",
+       "uf": "RO",
+       "voto": "Sim"
+      },
+      {
+       "id": 220607,
+       "nome": "Max Lemos",
+       "partido": "UNIÃO",
+       "uf": "RJ",
+       "voto": "Sim"
+      },
+      {
+       "id": 220591,
+       "nome": "Meire Serafim",
+       "partido": "UNIÃO",
+       "uf": "AC",
+       "voto": "Sim"
+      },
+      {
+       "id": 188097,
+       "nome": "Merlong Solano",
+       "partido": "PT",
+       "uf": "PI",
+       "voto": "Sim"
+      },
+      {
+       "id": 220585,
+       "nome": "Mersinho Lucena",
+       "partido": "PSD",
+       "uf": "PB",
+       "voto": "Sim"
+      },
+      {
+       "id": 220530,
+       "nome": "Messias Donato",
+       "partido": "UNIÃO",
+       "uf": "ES",
+       "voto": "Sim"
+      },
+      {
+       "id": 178985,
+       "nome": "Miguel Lombardi",
+       "partido": "PL",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 171786,
+       "nome": "Miguel Ângelo",
+       "partido": "PT",
+       "uf": "MG",
+       "voto": "Sim"
+      },
+      {
+       "id": 154178,
+       "nome": "Milton Vieira",
+       "partido": "REPUBLICANOS",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 160561,
+       "nome": "Missionário José Olimpio",
+       "partido": "PL",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 178997,
+       "nome": "Moses Rodrigues",
+       "partido": "UNIÃO",
+       "uf": "CE",
+       "voto": "Sim"
+      },
+      {
+       "id": 220617,
+       "nome": "Murillo Gouvea",
+       "partido": "PSDB",
+       "uf": "RJ",
+       "voto": "Sim"
+      },
+      {
+       "id": 220584,
+       "nome": "Murilo Galdino",
+       "partido": "REPUBLICANOS",
+       "uf": "PB",
+       "voto": "Sim"
+      },
+      {
+       "id": 179001,
+       "nome": "Márcio Biolchi",
+       "partido": "MDB",
+       "uf": "RS",
+       "voto": "Sim"
+      },
+      {
+       "id": 220687,
+       "nome": "Márcio Honaiser",
+       "partido": "SOLIDARIEDADE",
+       "uf": "MA",
+       "voto": "Sim"
+      },
+      {
+       "id": 81055,
+       "nome": "Márcio Jerry",
+       "partido": "PCdoB",
+       "uf": "MA",
+       "voto": "Sim"
+      },
+      {
+       "id": 150418,
+       "nome": "Márcio Marinho",
+       "partido": "REPUBLICANOS",
+       "uf": "BA",
+       "voto": "Sim"
+      },
+      {
+       "id": 74158,
+       "nome": "Mário Heringer",
+       "partido": "PDT",
+       "uf": "MG",
+       "voto": "Sim"
+      },
+      {
+       "id": 178858,
+       "nome": "Mário Negromonte Jr.",
+       "partido": "PSB",
+       "uf": "BA",
+       "voto": "Sim"
+      },
+      {
+       "id": 204453,
+       "nome": "Natália Bonavides",
+       "partido": "PT",
+       "uf": "RN",
+       "voto": "Sim"
+      },
+      {
+       "id": 204449,
+       "nome": "Nelson Barbudo",
+       "partido": "PODE",
+       "uf": "MT",
+       "voto": "Sim"
+      },
+      {
+       "id": 220622,
+       "nome": "Nely Aquino",
+       "partido": "PODE",
+       "uf": "MG",
+       "voto": "Sim"
+      },
+      {
+       "id": 220703,
+       "nome": "Neto Carletto",
+       "partido": "AVANTE",
+       "uf": "BA",
+       "voto": "Sim"
+      },
+      {
+       "id": 178896,
+       "nome": "Newton Cardoso Jr",
+       "partido": "MDB",
+       "uf": "MG",
+       "voto": "Sim"
+      },
+      {
+       "id": 204479,
+       "nome": "Nicoletti",
+       "partido": "PL",
+       "uf": "RR",
+       "voto": "Sim"
+      },
+      {
+       "id": 209787,
+       "nome": "Nikolas Ferreira",
+       "partido": "PL",
+       "uf": "MG",
+       "voto": "Sim"
+      },
+      {
+       "id": 178986,
+       "nome": "Nilto Tatto",
+       "partido": "PT",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 204498,
+       "nome": "Olival Marques",
+       "partido": "PODE",
+       "uf": "PA",
+       "voto": "Sim"
+      },
+      {
+       "id": 178987,
+       "nome": "Orlando Silva",
+       "partido": "PCdoB",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 73692,
+       "nome": "Osmar Terra",
+       "partido": "PL",
+       "uf": "RS",
+       "voto": "Sim"
+      },
+      {
+       "id": 204441,
+       "nome": "Otoni de Paula",
+       "partido": "PSD",
+       "uf": "RJ",
+       "voto": "Sim"
+      },
+      {
+       "id": 220706,
+       "nome": "Padovani",
+       "partido": "PP",
+       "uf": "PR",
+       "voto": "Sim"
+      },
+      {
+       "id": 160556,
+       "nome": "Padre João",
+       "partido": "PT",
+       "uf": "MG",
+       "voto": "Sim"
+      },
+      {
+       "id": 180214,
+       "nome": "Pastor Diniz",
+       "partido": "UNIÃO",
+       "uf": "RR",
+       "voto": "Sim"
+      },
+      {
+       "id": 204570,
+       "nome": "Pastor Gil",
+       "partido": "PL",
+       "uf": "MA",
+       "voto": "Sim"
+      },
+      {
+       "id": 220615,
+       "nome": "Pastor Henrique Vieira",
+       "partido": "PSOL",
+       "uf": "RJ",
+       "voto": "Sim"
+      },
+      {
+       "id": 204553,
+       "nome": "Pastor Sargento Isidório",
+       "partido": "AVANTE",
+       "uf": "BA",
+       "voto": "Sim"
+      },
+      {
+       "id": 74160,
+       "nome": "Patrus Ananias",
+       "partido": "PT",
+       "uf": "MG",
+       "voto": "Sim"
+      },
+      {
+       "id": 141518,
+       "nome": "Paulinho da Força",
+       "partido": "SOLIDARIEDADE",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 141516,
+       "nome": "Paulo Abi-Ackel",
+       "partido": "PSDB",
+       "uf": "MG",
+       "voto": "Sim"
+      },
+      {
+       "id": 220650,
+       "nome": "Paulo Alexandre Barbosa",
+       "partido": "PSD",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 178860,
+       "nome": "Paulo Azi",
+       "partido": "UNIÃO",
+       "uf": "BA",
+       "voto": "Sim"
+      },
+      {
+       "id": 160558,
+       "nome": "Paulo Freire Costa",
+       "partido": "PL",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 204492,
+       "nome": "Paulo Guedes",
+       "partido": "PT",
+       "uf": "MG",
+       "voto": "Sim"
+      },
+      {
+       "id": 233592,
+       "nome": "Paulo Lemos",
+       "partido": "PT",
+       "uf": "AP",
+       "voto": "Sim"
+      },
+      {
+       "id": 220685,
+       "nome": "Paulo Litro",
+       "partido": "UNIÃO",
+       "uf": "PR",
+       "voto": "Sim"
+      },
+      {
+       "id": 74574,
+       "nome": "Paulo Magalhães",
+       "partido": "PSD",
+       "uf": "BA",
+       "voto": "Sim"
+      },
+      {
+       "id": 74400,
+       "nome": "Paulo Pimenta",
+       "partido": "PT",
+       "uf": "RS",
+       "voto": "Sim"
+      },
+      {
+       "id": 141488,
+       "nome": "Paulo Teixeira",
+       "partido": "PT",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 171617,
+       "nome": "Paulão",
+       "partido": "PT",
+       "uf": "AL",
+       "voto": "Sim"
+      },
+      {
+       "id": 220630,
+       "nome": "Pedro Aihara",
+       "partido": "PP",
+       "uf": "MG",
+       "voto": "Sim"
+      },
+      {
+       "id": 220667,
+       "nome": "Pedro Campos",
+       "partido": "PSB",
+       "uf": "PE",
+       "voto": "Sim"
+      },
+      {
+       "id": 122974,
+       "nome": "Pedro Lucas Fernandes",
+       "partido": "UNIÃO",
+       "uf": "MA",
+       "voto": "Sim"
+      },
+      {
+       "id": 122158,
+       "nome": "Pedro Paulo",
+       "partido": "PSD",
+       "uf": "RJ",
+       "voto": "Sim"
+      },
+      {
+       "id": 160604,
+       "nome": "Pedro Uczai",
+       "partido": "PT",
+       "uf": "SC",
+       "voto": "Sim"
+      },
+      {
+       "id": 204406,
+       "nome": "Pedro Westphalen",
+       "partido": "PP",
+       "uf": "RS",
+       "voto": "Sim"
+      },
+      {
+       "id": 161440,
+       "nome": "Pezenti",
+       "partido": "MDB",
+       "uf": "SC",
+       "voto": "Sim"
+      },
+      {
+       "id": 204524,
+       "nome": "Pinheirinho",
+       "partido": "PP",
+       "uf": "MG",
+       "voto": "Sim"
+      },
+      {
+       "id": 73486,
+       "nome": "Pompeo de Mattos",
+       "partido": "PDT",
+       "uf": "RS",
+       "voto": "Sim"
+      },
+      {
+       "id": 226075,
+       "nome": "Priscila Costa",
+       "partido": "PL",
+       "uf": "CE",
+       "voto": "Sim"
+      },
+      {
+       "id": 220533,
+       "nome": "Prof. Reginaldo Veras",
+       "partido": "PV",
+       "uf": "DF",
+       "voto": "Sim"
+      },
+      {
+       "id": 204390,
+       "nome": "Professor Alcides",
+       "partido": "PSDB",
+       "uf": "GO",
+       "voto": "Sim"
+      },
+      {
+       "id": 221338,
+       "nome": "Professora Luciene Cavalcante",
+       "partido": "PSOL",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 160641,
+       "nome": "Professora Marcivania",
+       "partido": "PCdoB",
+       "uf": "AP",
+       "voto": "Sim"
+      },
+      {
+       "id": 220586,
+       "nome": "Rafael Brito",
+       "partido": "MDB",
+       "uf": "AL",
+       "voto": "Sim"
+      },
+      {
+       "id": 233594,
+       "nome": "Rafael Fera",
+       "partido": "PODE",
+       "uf": "RO",
+       "voto": "Sim"
+      },
+      {
+       "id": 220532,
+       "nome": "Rafael Prudente",
+       "partido": "MDB",
+       "uf": "DF",
+       "voto": "Sim"
+      },
+      {
+       "id": 220626,
+       "nome": "Rafael Simoes",
+       "partido": "UNIÃO",
+       "uf": "MG",
+       "voto": "Sim"
+      },
+      {
+       "id": 204567,
+       "nome": "Raimundo Costa",
+       "partido": "PSD",
+       "uf": "BA",
+       "voto": "Sim"
+      },
+      {
+       "id": 74084,
+       "nome": "Raimundo Santos",
+       "partido": "PSD",
+       "uf": "PA",
+       "voto": "Sim"
+      },
+      {
+       "id": 74161,
+       "nome": "Reginaldo Lopes",
+       "partido": "PT",
+       "uf": "MG",
+       "voto": "Sim"
+      },
+      {
+       "id": 153423,
+       "nome": "Renilce Nicodemos",
+       "partido": "MDB",
+       "uf": "PA",
+       "voto": "Sim"
+      },
+      {
+       "id": 73801,
+       "nome": "Renildo Calheiros",
+       "partido": "PCdoB",
+       "uf": "PE",
+       "voto": "Sim"
+      },
+      {
+       "id": 175765,
+       "nome": "Ribamar Silva",
+       "partido": "PODE",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 221329,
+       "nome": "Ricardo Abrão",
+       "partido": "PSDB",
+       "uf": "RJ",
+       "voto": "Sim"
+      },
+      {
+       "id": 220543,
+       "nome": "Ricardo Ayres",
+       "partido": "REPUBLICANOS",
+       "uf": "TO",
+       "voto": "Sim"
+      },
+      {
+       "id": 73788,
+       "nome": "Ricardo Barros",
+       "partido": "PP",
+       "uf": "PR",
+       "voto": "Sim"
+      },
+      {
+       "id": 204362,
+       "nome": "Ricardo Guidi",
+       "partido": "PL",
+       "uf": "SC",
+       "voto": "Sim"
+      },
+      {
+       "id": 220694,
+       "nome": "Ricardo Maia",
+       "partido": "MDB",
+       "uf": "BA",
+       "voto": "Sim"
+      },
+      {
+       "id": 220693,
+       "nome": "Roberta Roma",
+       "partido": "PL",
+       "uf": "BA",
+       "voto": "Sim"
+      },
+      {
+       "id": 220588,
+       "nome": "Roberto Duarte",
+       "partido": "REPUBLICANOS",
+       "uf": "AC",
+       "voto": "Sim"
+      },
+      {
+       "id": 220613,
+       "nome": "Roberto Monteiro Pai",
+       "partido": "PL",
+       "uf": "RJ",
+       "voto": "Sim"
+      },
+      {
+       "id": 220624,
+       "nome": "Robinson Faria",
+       "partido": "PP",
+       "uf": "RN",
+       "voto": "Sim"
+      },
+      {
+       "id": 204489,
+       "nome": "Robério Monteiro",
+       "partido": "PSB",
+       "uf": "CE",
+       "voto": "Sim"
+      },
+      {
+       "id": 220546,
+       "nome": "Rodolfo Nogueira",
+       "partido": "PL",
+       "uf": "MS",
+       "voto": "Sim"
+      },
+      {
+       "id": 220641,
+       "nome": "Rodrigo Gambale",
+       "partido": "PODE",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 141533,
+       "nome": "Rodrigo Rollemberg",
+       "partido": "PSB",
+       "uf": "DF",
+       "voto": "Sim"
+      },
+      {
+       "id": 165470,
+       "nome": "Rodrigo Valadares",
+       "partido": "PL",
+       "uf": "SE",
+       "voto": "Sim"
+      },
+      {
+       "id": 230767,
+       "nome": "Rodrigo da Zaeli",
+       "partido": "PL",
+       "uf": "MT",
+       "voto": "Sim"
+      },
+      {
+       "id": 141531,
+       "nome": "Rodrigo de Castro",
+       "partido": "UNIÃO",
+       "uf": "MG",
+       "voto": "Sim"
+      },
+      {
+       "id": 220695,
+       "nome": "Rogéria Santos",
+       "partido": "REPUBLICANOS",
+       "uf": "BA",
+       "voto": "Sim"
+      },
+      {
+       "id": 204480,
+       "nome": "Rogério Correia",
+       "partido": "PT",
+       "uf": "MG",
+       "voto": "Sim"
+      },
+      {
+       "id": 160629,
+       "nome": "Romero Rodrigues",
+       "partido": "PODE",
+       "uf": "PB",
+       "voto": "Sim"
+      },
+      {
+       "id": 178945,
+       "nome": "Rosangela Gomes",
+       "partido": "REPUBLICANOS",
+       "uf": "RJ",
+       "voto": "Sim"
+      },
+      {
+       "id": 220644,
+       "nome": "Rosangela Moro",
+       "partido": "PL",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 220620,
+       "nome": "Rosângela Reis",
+       "partido": "PL",
+       "uf": "MG",
+       "voto": "Sim"
+      },
+      {
+       "id": 178887,
+       "nome": "Rubens Pereira Júnior",
+       "partido": "PT",
+       "uf": "MA",
+       "voto": "Sim"
+      },
+      {
+       "id": 73604,
+       "nome": "Rui Falcão",
+       "partido": "PT",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 160635,
+       "nome": "Ruy Carneiro",
+       "partido": "PODE",
+       "uf": "PB",
+       "voto": "Sim"
+      },
+      {
+       "id": 204416,
+       "nome": "Sanderson",
+       "partido": "PL",
+       "uf": "RS",
+       "voto": "Sim"
+      },
+      {
+       "id": 160621,
+       "nome": "Sandro Alex",
+       "partido": "PSD",
+       "uf": "PR",
+       "voto": "Sim"
+      },
+      {
+       "id": 204387,
+       "nome": "Sargento Fahur",
+       "partido": "PL",
+       "uf": "PR",
+       "voto": "Sim"
+      },
+      {
+       "id": 220621,
+       "nome": "Sargento Gonçalves",
+       "partido": "PL",
+       "uf": "RN",
+       "voto": "Sim"
+      },
+      {
+       "id": 220618,
+       "nome": "Sargento Portugal",
+       "partido": "PODE",
+       "uf": "RJ",
+       "voto": "Sim"
+      },
+      {
+       "id": 220713,
+       "nome": "Saullo Vianna",
+       "partido": "MDB",
+       "uf": "AM",
+       "voto": "Sim"
+      },
+      {
+       "id": 226837,
+       "nome": "Saulo Pedroso",
+       "partido": "PSD",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 178933,
+       "nome": "Sergio Souza",
+       "partido": "MDB",
+       "uf": "PR",
+       "voto": "Sim"
+      },
+      {
+       "id": 204557,
+       "nome": "Sidney Leite",
+       "partido": "PSD",
+       "uf": "AM",
+       "voto": "Sim"
+      },
+      {
+       "id": 74356,
+       "nome": "Silas Câmara",
+       "partido": "REPUBLICANOS",
+       "uf": "AM",
+       "voto": "Sim"
+      },
+      {
+       "id": 204360,
+       "nome": "Silvia Cristina",
+       "partido": "PP",
+       "uf": "RO",
+       "voto": "Sim"
+      },
+      {
+       "id": 204425,
+       "nome": "Silvio Costa Filho",
+       "partido": "REPUBLICANOS",
+       "uf": "PE",
+       "voto": "Sim"
+      },
+      {
+       "id": 220569,
+       "nome": "Silvye Alves",
+       "partido": "UNIÃO",
+       "uf": "GO",
+       "voto": "Sim"
+      },
+      {
+       "id": 104552,
+       "nome": "Socorro Neri",
+       "partido": "PP",
+       "uf": "AC",
+       "voto": "Sim"
+      },
+      {
+       "id": 178946,
+       "nome": "Soraya Santos",
+       "partido": "PL",
+       "uf": "RJ",
+       "voto": "Sim"
+      },
+      {
+       "id": 92776,
+       "nome": "Stefano Aguiar",
+       "partido": "PSD",
+       "uf": "MG",
+       "voto": "Sim"
+      },
+      {
+       "id": 204535,
+       "nome": "Sâmia Bomfim",
+       "partido": "PSOL",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 73808,
+       "nome": "Sérgio Brito",
+       "partido": "PSD",
+       "uf": "BA",
+       "voto": "Sim"
+      },
+      {
+       "id": 178947,
+       "nome": "Sóstenes Cavalcante",
+       "partido": "PL",
+       "uf": "RJ",
+       "voto": "Sim"
+      },
+      {
+       "id": 220643,
+       "nome": "Sônia Guajajara",
+       "partido": "PSOL",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 204534,
+       "nome": "Tabata Amaral",
+       "partido": "PSB",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 220682,
+       "nome": "Tadeu Veneri",
+       "partido": "PT",
+       "uf": "PR",
+       "voto": "Sim"
+      },
+      {
+       "id": 204464,
+       "nome": "Talíria Petrone",
+       "partido": "PSOL",
+       "uf": "RJ",
+       "voto": "Sim"
+      },
+      {
+       "id": 220598,
+       "nome": "Tarcísio Motta",
+       "partido": "PSOL",
+       "uf": "RJ",
+       "voto": "Sim"
+      },
+      {
+       "id": 220597,
+       "nome": "Thiago Flores",
+       "partido": "UNIÃO",
+       "uf": "RO",
+       "voto": "Sim"
+      },
+      {
+       "id": 220560,
+       "nome": "Thiago de Joaldo",
+       "partido": "REPUBLICANOS",
+       "uf": "SE",
+       "voto": "Sim"
+      },
+      {
+       "id": 143084,
+       "nome": "Tiago Dimas",
+       "partido": "PODE",
+       "uf": "TO",
+       "voto": "Sim"
+      },
+      {
+       "id": 160976,
+       "nome": "Tiririca",
+       "partido": "PSD",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 220684,
+       "nome": "Tião Medeiros",
+       "partido": "PP",
+       "uf": "PR",
+       "voto": "Sim"
+      },
+      {
+       "id": 178934,
+       "nome": "Toninho Wandscheer",
+       "partido": "PP",
+       "uf": "PR",
+       "voto": "Sim"
+      },
+      {
+       "id": 157130,
+       "nome": "Túlio Gadêlha",
+       "partido": "PSD",
+       "uf": "PE",
+       "voto": "Sim"
+      },
+      {
+       "id": 74376,
+       "nome": "Vander Loubet",
+       "partido": "PT",
+       "uf": "MS",
+       "voto": "Sim"
+      },
+      {
+       "id": 204396,
+       "nome": "Vermelho",
+       "partido": "PL",
+       "uf": "PR",
+       "voto": "Sim"
+      },
+      {
+       "id": 137070,
+       "nome": "Vicentinho Júnior",
+       "partido": "PSDB",
+       "uf": "TO",
+       "voto": "Sim"
+      },
+      {
+       "id": 160591,
+       "nome": "Vinicius Gurgel",
+       "partido": "PL",
+       "uf": "AP",
+       "voto": "Sim"
+      },
+      {
+       "id": 178992,
+       "nome": "Vitor Lippi",
+       "partido": "PSD",
+       "uf": "SP",
+       "voto": "Sim"
+      },
+      {
+       "id": 91228,
+       "nome": "Waldemar Oliveira",
+       "partido": "AVANTE",
+       "uf": "PE",
+       "voto": "Sim"
+      },
+      {
+       "id": 160569,
+       "nome": "Waldenor Pereira",
+       "partido": "PT",
+       "uf": "BA",
+       "voto": "Sim"
+      },
+      {
+       "id": 160518,
+       "nome": "Weliton Prado",
+       "partido": "PSD",
+       "uf": "MG",
+       "voto": "Sim"
+      },
+      {
+       "id": 74043,
+       "nome": "Wellington Roberto",
+       "partido": "PSD",
+       "uf": "PB",
+       "voto": "Sim"
+      },
+      {
+       "id": 224333,
+       "nome": "Welter",
+       "partido": "PT",
+       "uf": "PR",
+       "voto": "Sim"
+      },
+      {
+       "id": 74044,
+       "nome": "Wilson Santiago",
+       "partido": "REPUBLICANOS",
+       "uf": "PB",
+       "voto": "Sim"
+      },
+      {
+       "id": 220564,
+       "nome": "Yandra Moura",
+       "partido": "UNIÃO",
+       "uf": "SE",
+       "voto": "Sim"
+      },
+      {
+       "id": 220660,
+       "nome": "Yury Bruno",
+       "partido": "MDB",
+       "uf": "CE",
+       "voto": "Sim"
+      },
+      {
+       "id": 160592,
+       "nome": "Zeca Dirceu",
+       "partido": "PT",
+       "uf": "PR",
+       "voto": "Sim"
+      },
+      {
+       "id": 220592,
+       "nome": "Zezinho Barbary",
+       "partido": "PP",
+       "uf": "AC",
+       "voto": "Sim"
+      },
+      {
+       "id": 230768,
+       "nome": "Zé Adriano",
+       "partido": "PP",
+       "uf": "AC",
+       "voto": "Sim"
+      },
+      {
+       "id": 220536,
+       "nome": "Zé Haroldo Cathedral",
+       "partido": "UNIÃO",
+       "uf": "RR",
+       "voto": "Sim"
+      },
+      {
+       "id": 204559,
+       "nome": "Zé Neto",
+       "partido": "PT",
+       "uf": "BA",
+       "voto": "Sim"
+      },
+      {
+       "id": 160632,
+       "nome": "Zé Silva",
+       "partido": "UNIÃO",
+       "uf": "MG",
+       "voto": "Sim"
+      },
+      {
+       "id": 220558,
+       "nome": "Zé Trovão",
+       "partido": "PL",
+       "uf": "SC",
+       "voto": "Sim"
+      },
+      {
+       "id": 204517,
+       "nome": "Zé Vitor",
+       "partido": "PL",
+       "uf": "MG",
+       "voto": "Sim"
+      },
+      {
+       "id": 123086,
+       "nome": "Átila Lira",
+       "partido": "PP",
+       "uf": "PI",
+       "voto": "Sim"
+      }
+     ]
+    },
+    {
+     "id": "2458742-139",
+     "casa": "Câmara",
+     "data_hora": "2026-12-04T12:44:18",
+     "descricao": "Aprovada a Redação Final assinada pela relatora, Dep. Amanda Gentil (PP-MA).",
+     "resultado": "aprovada",
+     "procedimento": true,
+     "nominal": false,
+     "placar": null,
+     "orientacoes": null,
+     "votos": []
+    }
+   ]
+  },
+  "PL 1134/2025": {
+   "chave": "PL 1134/2025",
+   "slug": "pl-1134-2025",
+   "sigla": "PL",
+   "numero": 1134,
+   "ano": 2025,
+   "tipo": "Projeto de Lei",
+   "ementa": "Altera a Lei 9.503/1997 - Código de Trânsito Brasileiro – e dá outras providências.",
+   "apelido": null,
+   "autores": [
+    "Reginaldo Lopes"
+   ],
+   "data_apresentacao": "2025-03-19",
+   "casa_inicial": "Câmara",
+   "temas": [
+    "Cidades e Desenvolvimento Urbano",
+    "Defesa e Segurança",
+    "Indústria, Comércio e Serviços",
+    "Trabalho e Emprego",
+    "Viação, Transporte e Mobilidade"
+   ],
+   "situacao": {
+    "descricao": "Incluída em ordem do dia",
+    "data": "2026-11-27",
+    "casa": "Senado",
+    "norma": null
+   },
+   "url_camara": "https://www.camara.leg.br/propostas-legislativas/2487944",
+   "url_senado": "https://www25.senado.leg.br/web/atividade/materias/-/materia/173897",
+   "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2869689",
    "votacoes": []
   },
   "PL 1969/2022": {
@@ -5417,35 +12117,6 @@
     }
    ]
   },
-  "PL 2427/2026": {
-   "chave": "PL 2427/2026",
-   "slug": "pl-2427-2026",
-   "sigla": "PL",
-   "numero": 2427,
-   "ano": 2026,
-   "tipo": "Projeto de Lei",
-   "ementa": "Dispõe sobre a possibilidade dos fundos constitucionais de que trata o art. 159, inciso I, alínea c da Constituição Federal, e do Fundo de Desenvolvimento do Nordeste (FDNE), instituído pela Medida Provisória 2.156-5, de 24 de agosto de 2001, oferecerem garantias a operações de crédito voltadas à execução de projetos estruturantes.",
-   "apelido": null,
-   "autores": [
-    "Pedro Lucas Fernandes"
-   ],
-   "data_apresentacao": "2026-05-18",
-   "casa_inicial": "Câmara",
-   "temas": [
-    "Economia",
-    "Finanças Públicas e Orçamento"
-   ],
-   "situacao": {
-    "descricao": "Aguardando Deliberação",
-    "data": "2026-12-04",
-    "casa": "Câmara",
-    "norma": null
-   },
-   "url_camara": "https://www.camara.leg.br/propostas-legislativas/2625306",
-   "url_senado": null,
-   "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3131334",
-   "votacoes": []
-  },
   "PL 2475/2025": {
    "chave": "PL 2475/2025",
    "slug": "pl-2475-2025",
@@ -5504,35 +12175,6 @@
      "votos": []
     }
    ]
-  },
-  "PL 2500/2025": {
-   "chave": "PL 2500/2025",
-   "slug": "pl-2500-2025",
-   "sigla": "PL",
-   "numero": 2500,
-   "ano": 2025,
-   "tipo": "Projeto de Lei",
-   "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 – Código Penal, e a Lei nº 7.210, de 11 de julho de 1984 – Lei de Execução Penal, para endurecer os requisitos de progressão de regime e livramento condicional de reincidentes em crimes patrimoniais praticados com violência ou grave ameaça à pessoa.",
-   "apelido": null,
-   "autores": [
-    "Capitão Alden"
-   ],
-   "data_apresentacao": "2025-05-22",
-   "casa_inicial": "Câmara",
-   "temas": [
-    "Defesa e Segurança",
-    "Direito Penal e Processual Penal"
-   ],
-   "situacao": {
-    "descricao": "Aguardando Deliberação",
-    "data": "2026-12-04",
-    "casa": "Câmara",
-    "norma": null
-   },
-   "url_camara": "https://www.camara.leg.br/propostas-legislativas/2515664",
-   "url_senado": null,
-   "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2916635",
-   "votacoes": []
   },
   "PL 2559/2022": {
    "chave": "PL 2559/2022",
@@ -5673,7 +12315,7 @@
     "norma": null
    },
    "url_camara": "https://www.camara.leg.br/propostas-legislativas/2628054",
-   "url_senado": null,
+   "url_senado": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176749",
    "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3137744",
    "votacoes": [
     {
@@ -5722,8 +12364,8 @@
     "Homenagens e Datas Comemorativas"
    ],
    "situacao": {
-    "descricao": "Aguardando Remessa à Sanção",
-    "data": "2026-12-03",
+    "descricao": "Aguardando Encaminhamento",
+    "data": "2026-12-04",
     "casa": "Câmara",
     "norma": null
    },
@@ -5781,6 +12423,35 @@
     }
    ]
   },
+  "PL 2720/2023": {
+   "chave": "PL 2720/2023",
+   "slug": "pl-2720-2023",
+   "sigla": "PL",
+   "numero": 2720,
+   "ano": 2023,
+   "tipo": "Projeto de Lei",
+   "ementa": "Esta Lei tipifica os crimes de discriminação contra pessoas politicamente expostas e altera a Lei nº 8.078, de 11 de setembro de 1990 (Código de Defesa do Consumidor), para prescrever os procedimentos a serem adotados pelas instituições financeiras nos casos de negativa de abertura ou manutenção de conta.\n\n\r\nNOVA EMENTA: Tipifica crimes de discriminação contra pessoas expostas politicamente, contra pessoas que estejam respondendo a investigação preliminar, a termo circunstanciado, a inquérito ou a qualquer outro procedimento investigatório de infração penal, civil ou administrativa ou contra pessoas que figurem como parte ré de processo judicial em curso; altera a Lei nº 13.506, de 13 de novembro de 2017, para  prescrever os procedimentos a serem adotados pelas instituições financeiras nos casos de negativa de abertura ou manutenção de conta ou de recusa na concessão de crédito; e dá outras providências.",
+   "apelido": null,
+   "autores": [
+    "Dani Cunha"
+   ],
+   "data_apresentacao": "2023-05-22",
+   "casa_inicial": "Câmara",
+   "temas": [
+    "Direito Civil e Processual Civil",
+    "Direito e Defesa do Consumidor"
+   ],
+   "situacao": {
+    "descricao": "Incluída em ordem do dia",
+    "data": "2026-12-04",
+    "casa": "Senado",
+    "norma": null
+   },
+   "url_camara": "https://www.camara.leg.br/propostas-legislativas/2364109",
+   "url_senado": "https://www25.senado.leg.br/web/atividade/materias/-/materia/158351",
+   "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2276307",
+   "votacoes": []
+  },
   "PL 2726/2022": {
    "chave": "PL 2726/2022",
    "slug": "pl-2726-2022",
@@ -5801,13 +12472,13 @@
     "Direitos Humanos e Minorias"
    ],
    "situacao": {
-    "descricao": "Aguardando Envio ao Senado Federal",
-    "data": "2026-12-02",
-    "casa": "Câmara",
+    "descricao": "Aguardando despacho",
+    "data": "2026-12-07",
+    "casa": "Senado",
     "norma": null
    },
    "url_camara": "https://www.camara.leg.br/propostas-legislativas/2336566",
-   "url_senado": null,
+   "url_senado": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176762",
    "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2212779",
    "votacoes": [
     {
@@ -5989,34 +12660,6 @@
     }
    ]
   },
-  "PL 294/2015": {
-   "chave": "PL 294/2015",
-   "slug": "pl-294-2015",
-   "sigla": "PL",
-   "numero": 294,
-   "ano": 2015,
-   "tipo": "Projeto de Lei",
-   "ementa": "Altera as Leis nos 8.212 e 8.213, ambas de 24 de julho de 1991, que dispõem sobre os Planos de Custeio e de Benefícios da Previdência Social, para incluir o ministro de confissão religiosa de matriz africana como segurado individual.",
-   "apelido": null,
-   "autores": [
-    "Valmir Assunção"
-   ],
-   "data_apresentacao": "2015-02-10",
-   "casa_inicial": "Câmara",
-   "temas": [
-    "Previdência e Assistência Social"
-   ],
-   "situacao": {
-    "descricao": "Aguardando Deliberação",
-    "data": "2026-12-04",
-    "casa": "Câmara",
-    "norma": null
-   },
-   "url_camara": "https://www.camara.leg.br/propostas-legislativas/946429",
-   "url_senado": null,
-   "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1299646",
-   "votacoes": []
-  },
   "PL 3099/2019": {
    "chave": "PL 3099/2019",
    "slug": "pl-3099-2019",
@@ -6035,10 +12678,10 @@
     "Homenagens e Datas Comemorativas"
    ],
    "situacao": {
-    "descricao": "Remetida à sanção",
-    "data": "2026-11-19",
+    "descricao": "Transformada em norma jurídica",
+    "data": "2026-12-07",
     "casa": "Senado",
-    "norma": null
+    "norma": "Lei nº 15.571 de 04/12/2026"
    },
    "url_camara": "https://www.camara.leg.br/propostas-legislativas/2204495",
    "url_senado": "https://www25.senado.leg.br/web/atividade/materias/-/materia/170101",
@@ -6070,128 +12713,6 @@
     }
    ]
   },
-  "PL 3220/2019": {
-   "chave": "PL 3220/2019",
-   "slug": "pl-3220-2019",
-   "sigla": "PL",
-   "numero": 3220,
-   "ano": 2019,
-   "tipo": "Projeto de Lei",
-   "ementa": "Dispõe sobre o compartilhamento de infraestrutura física aérea de titularidade de prestadoras de serviços de distribuição de energia elétrica com prestadoras de serviços de telecomunicações, altera a Lei nº 9.427, de 26 de dezembro de 1996, a Lei nº 9.472, de 16 de julho de 1997, e a Lei nº 14.947, de 2 de agosto de 2024, e dá outras providências.",
-   "apelido": null,
-   "autores": [
-    "Senado Federal - Senador Weverton"
-   ],
-   "data_apresentacao": "2019-05-29",
-   "casa_inicial": "Senado",
-   "temas": [
-    "Cidades e Desenvolvimento Urbano",
-    "Comunicações",
-    "Energia, Recursos Hídricos e Minerais",
-    "Indústria, Comércio e Serviços",
-    "Viação, Transporte e Mobilidade"
-   ],
-   "situacao": {
-    "descricao": "Aguardando Autógrafos na Mesa",
-    "data": "2026-11-19",
-    "casa": "Câmara",
-    "norma": null
-   },
-   "url_camara": "https://www.camara.leg.br/propostas-legislativas/2617269",
-   "url_senado": "https://www25.senado.leg.br/web/atividade/materias/-/materia/137047",
-   "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3115561",
-   "votacoes": [
-    {
-     "id": "2617269-32",
-     "casa": "Câmara",
-     "data_hora": "2026-11-04T17:17:53",
-     "descricao": "Aprovado o Substitutivo ao Projeto de Lei nº 3.220, de 2019, adotado pelo relator da Comissão de Comunicação.",
-     "resultado": "aprovada",
-     "procedimento": false,
-     "nominal": false,
-     "placar": null,
-     "orientacoes": null,
-     "votos": []
-    },
-    {
-     "id": "2617269-35",
-     "casa": "Câmara",
-     "data_hora": "2026-11-04T17:18:46",
-     "descricao": "Rejeitada a Emenda de Plenário.",
-     "resultado": "rejeitada",
-     "procedimento": false,
-     "nominal": false,
-     "placar": null,
-     "orientacoes": null,
-     "votos": []
-    },
-    {
-     "id": "2617269-37",
-     "casa": "Câmara",
-     "data_hora": "2026-11-04T17:19:22",
-     "descricao": "Aprovada a Redação Final assinada pelo relator, Dep. Juscelino Filho (PSDB/MA).",
-     "resultado": "aprovada",
-     "procedimento": true,
-     "nominal": false,
-     "placar": null,
-     "orientacoes": null,
-     "votos": []
-    }
-   ]
-  },
-  "PL 3220/2025": {
-   "chave": "PL 3220/2025",
-   "slug": "pl-3220-2025",
-   "sigla": "PL",
-   "numero": 3220,
-   "ano": 2025,
-   "tipo": "Projeto de Lei",
-   "ementa": "Institui o Dia Nacional da Consolidação da Independência do Brasil.",
-   "apelido": null,
-   "autores": [
-    "Poder Executivo"
-   ],
-   "data_apresentacao": "2025-07-01",
-   "casa_inicial": "Câmara",
-   "temas": [
-    "Homenagens e Datas Comemorativas"
-   ],
-   "situacao": {
-    "descricao": "Aguardando despacho",
-    "data": "2026-11-12",
-    "casa": "Senado",
-    "norma": null
-   },
-   "url_camara": "https://www.camara.leg.br/propostas-legislativas/2531613",
-   "url_senado": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176344",
-   "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2948514",
-   "votacoes": [
-    {
-     "id": "2531613-28",
-     "casa": "Câmara",
-     "data_hora": "2026-11-04T17:42:20",
-     "descricao": "Aprovado o Projeto de Lei nº 3.220, de 2025.",
-     "resultado": "aprovada",
-     "procedimento": false,
-     "nominal": false,
-     "placar": null,
-     "orientacoes": null,
-     "votos": []
-    },
-    {
-     "id": "2531613-30",
-     "casa": "Câmara",
-     "data_hora": "2026-11-04T17:42:53",
-     "descricao": "Aprovada a Redação Final assinada pela relatora, Dep. Lídice da Mata (PSB/BA).",
-     "resultado": "aprovada",
-     "procedimento": true,
-     "nominal": false,
-     "placar": null,
-     "orientacoes": null,
-     "votos": []
-    }
-   ]
-  },
   "PL 3402/2026": {
    "chave": "PL 3402/2026",
    "slug": "pl-3402-2026",
@@ -6211,13 +12732,13 @@
     "Indústria, Comércio e Serviços"
    ],
    "situacao": {
-    "descricao": "Aguardando Apreciação pelo Senado Federal",
-    "data": "2026-12-03",
-    "casa": "Câmara",
+    "descricao": "Aguardando despacho",
+    "data": "2026-12-04",
+    "casa": "Senado",
     "norma": null
    },
    "url_camara": "https://www.camara.leg.br/propostas-legislativas/2636164",
-   "url_senado": null,
+   "url_senado": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176737",
    "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3154929",
    "votacoes": [
     {
@@ -9195,90 +15716,6 @@
     }
    ]
   },
-  "PL 3507/2026": {
-   "chave": "PL 3507/2026",
-   "slug": "pl-3507-2026",
-   "sigla": "PL",
-   "numero": 3507,
-   "ano": 2026,
-   "tipo": "Projeto de Lei",
-   "ementa": "Reconhece o artesanato tradicional do Estado do Maranhão como manifestação da cultura nacional.",
-   "apelido": null,
-   "autores": [
-    "Pedro Lucas Fernandes"
-   ],
-   "data_apresentacao": "2026-07-07",
-   "casa_inicial": "Câmara",
-   "temas": [
-    "Arte, Cultura e Religião",
-    "Homenagens e Datas Comemorativas"
-   ],
-   "situacao": {
-    "descricao": "Aguardando despacho",
-    "data": "2026-11-12",
-    "casa": "Senado",
-    "norma": null
-   },
-   "url_camara": "https://www.camara.leg.br/propostas-legislativas/2637478",
-   "url_senado": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176342",
-   "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3157723",
-   "votacoes": [
-    {
-     "id": "2637478-26",
-     "casa": "Câmara",
-     "data_hora": "2026-11-05T11:37:08",
-     "descricao": "Aprovado o Projeto de Lei nº 3.507, de 2026.",
-     "resultado": "aprovada",
-     "procedimento": false,
-     "nominal": false,
-     "placar": null,
-     "orientacoes": null,
-     "votos": []
-    },
-    {
-     "id": "2637478-28",
-     "casa": "Câmara",
-     "data_hora": "2026-11-05T11:37:36",
-     "descricao": "Aprovada a Redação Final assinada pelo relator, Dep. Hildo Rocha (MDB-MA).",
-     "resultado": "aprovada",
-     "procedimento": true,
-     "nominal": false,
-     "placar": null,
-     "orientacoes": null,
-     "votos": []
-    }
-   ]
-  },
-  "PL 3716/2026": {
-   "chave": "PL 3716/2026",
-   "slug": "pl-3716-2026",
-   "sigla": "PL",
-   "numero": 3716,
-   "ano": 2026,
-   "tipo": "Projeto de Lei",
-   "ementa": "Revoga dispositivo da Lei nº 10.848, de 15 de março de 2004.",
-   "apelido": null,
-   "autores": [
-    "Arnaldo Jardim"
-   ],
-   "data_apresentacao": "2026-07-15",
-   "casa_inicial": "Câmara",
-   "temas": [
-    "Energia, Recursos Hídricos e Minerais",
-    "Finanças Públicas e Orçamento",
-    "Administração Pública"
-   ],
-   "situacao": {
-    "descricao": "Aguardando Deliberação",
-    "data": "2026-12-04",
-    "casa": "Câmara",
-    "norma": null
-   },
-   "url_camara": "https://www.camara.leg.br/propostas-legislativas/2639692",
-   "url_senado": null,
-   "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3162743",
-   "votacoes": []
-  },
   "PL 3965/2024": {
    "chave": "PL 3965/2024",
    "slug": "pl-3965-2024",
@@ -9299,7 +15736,7 @@
     "Trabalho e Emprego"
    ],
    "situacao": {
-    "descricao": "Aguardando Envio ao Senado Federal",
+    "descricao": "Aguardando Autógrafos na Mesa",
     "data": "2026-12-03",
     "casa": "Câmara",
     "norma": null
@@ -9381,6 +15818,38 @@
      "votos": []
     }
    ]
+  },
+  "PL 3984/2025": {
+   "chave": "PL 3984/2025",
+   "slug": "pl-3984-2025",
+   "sigla": "PL",
+   "numero": 3984,
+   "ano": 2025,
+   "tipo": "Projeto de Lei",
+   "ementa": "Institui a Lei da Dignidade Sexual; altera o Decreto-Lei nº 2.848/1940 (Código Penal), a Lei nº 7.210/1984 (Lei de Execução Penal), a Lei nº 8.069/1990 (Estatuto da Criança e do Adolescente), a Lei nº 8.072/1990 (Lei dos Crimes Hediondos), a Lei nº 10.406/2002 (Código Civil), e dá outras providências.",
+   "apelido": null,
+   "autores": [
+    "Delegada Katarina"
+   ],
+   "data_apresentacao": "2025-08-13",
+   "casa_inicial": "Câmara",
+   "temas": [
+    "Defesa e Segurança",
+    "Direito Civil e Processual Civil",
+    "Direito e Justiça",
+    "Direito Penal e Processual Penal",
+    "Direitos Humanos e Minorias"
+   ],
+   "situacao": {
+    "descricao": "Incluída em ordem do dia",
+    "data": "2026-12-07",
+    "casa": "Senado",
+    "norma": null
+   },
+   "url_camara": "https://www.camara.leg.br/propostas-legislativas/2545048",
+   "url_senado": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174274",
+   "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2973838",
+   "votacoes": []
   },
   "PL 4159/2025": {
    "chave": "PL 4159/2025",
@@ -16324,35 +22793,6 @@
     }
    ]
   },
-  "PL 4754/2024": {
-   "chave": "PL 4754/2024",
-   "slug": "pl-4754-2024",
-   "sigla": "PL",
-   "numero": 4754,
-   "ano": 2024,
-   "tipo": "Projeto de Lei",
-   "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 – Código Penal, para prever a perda automática de cargo, função pública ou mandato eletivo em caso de condenação por estupro de vulnerável.",
-   "apelido": null,
-   "autores": [
-    "Cabo Gilberto Silva"
-   ],
-   "data_apresentacao": "2024-12-09",
-   "casa_inicial": "Câmara",
-   "temas": [
-    "Administração Pública",
-    "Direito Penal e Processual Penal"
-   ],
-   "situacao": {
-    "descricao": "Aguardando Deliberação",
-    "data": "2026-12-04",
-    "casa": "Câmara",
-    "norma": null
-   },
-   "url_camara": "https://www.camara.leg.br/propostas-legislativas/2476909",
-   "url_senado": null,
-   "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2836245",
-   "votacoes": []
-  },
   "PL 479/2015": {
    "chave": "PL 479/2015",
    "slug": "pl-479-2015",
@@ -19653,7 +26093,7 @@
     "norma": null
    },
    "url_camara": "https://www.camara.leg.br/propostas-legislativas/2643736",
-   "url_senado": null,
+   "url_senado": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176745",
    "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3172248",
    "votacoes": [
     {
@@ -19817,7 +26257,7 @@
     "norma": null
    },
    "url_camara": "https://www.camara.leg.br/propostas-legislativas/2405324",
-   "url_senado": null,
+   "url_senado": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176752",
    "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2362038",
    "votacoes": [
     {
@@ -19846,279 +26286,62 @@
     }
    ]
   },
-  "PL 565/2020": {
-   "chave": "PL 565/2020",
-   "slug": "pl-565-2020",
+  "PL 5807/2025": {
+   "chave": "PL 5807/2025",
+   "slug": "pl-5807-2025",
    "sigla": "PL",
-   "numero": 565,
-   "ano": 2020,
-   "tipo": "Projeto de Lei",
-   "ementa": "Altera a Lei nº 8.080, de 19 de setembro de 1990, para tratar de ações de educação em saúde executadas pelos profissionais do Sistema Único de Saúde.",
-   "apelido": null,
-   "autores": [
-    "Comissão de Seguridade Social e Família"
-   ],
-   "data_apresentacao": "2020-03-05",
-   "casa_inicial": "Câmara",
-   "temas": [
-    "Direitos Humanos e Minorias",
-    "Saúde"
-   ],
-   "situacao": {
-    "descricao": "Aguardando Encaminhamento",
-    "data": "2026-11-26",
-    "casa": "Câmara",
-    "norma": null
-   },
-   "url_camara": "https://www.camara.leg.br/propostas-legislativas/2238560",
-   "url_senado": null,
-   "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1864114",
-   "votacoes": [
-    {
-     "id": "2238560-42",
-     "casa": "Câmara",
-     "data_hora": "2026-11-05T11:24:47",
-     "descricao": "Aprovado o Projeto de Lei nº 565, de 2020.",
-     "resultado": "aprovada",
-     "procedimento": false,
-     "nominal": false,
-     "placar": null,
-     "orientacoes": null,
-     "votos": []
-    },
-    {
-     "id": "2238560-44",
-     "casa": "Câmara",
-     "data_hora": "2026-11-05T11:25:20",
-     "descricao": "Aprovada a Emenda de Redação.",
-     "resultado": "aprovada",
-     "procedimento": true,
-     "nominal": false,
-     "placar": null,
-     "orientacoes": null,
-     "votos": []
-    }
-   ]
-  },
-  "PL 5742/2026": {
-   "chave": "PL 5742/2026",
-   "slug": "pl-5742-2026",
-   "sigla": "PL",
-   "numero": 5742,
-   "ano": 2026,
-   "tipo": "Projeto de Lei",
-   "ementa": "Dispõe sobre medidas tributárias e aduaneiras referentes à realização da Copa do Mundo Feminina da Fédération Internationale de Football Association – FIFA 2027 na República Federativa do Brasil.",
-   "apelido": null,
-   "autores": [
-    "Poder Executivo"
-   ],
-   "data_apresentacao": "2026-11-03",
-   "casa_inicial": "Câmara",
-   "temas": [
-    "Finanças Públicas e Orçamento",
-    "Esporte e Lazer"
-   ],
-   "situacao": {
-    "descricao": "Publicação de Proposição",
-    "data": "2026-12-04",
-    "casa": "Câmara",
-    "norma": null
-   },
-   "url_camara": "https://www.camara.leg.br/propostas-legislativas/2650051",
-   "url_senado": null,
-   "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3188506",
-   "votacoes": []
-  },
-  "PL 5815/2025": {
-   "chave": "PL 5815/2025",
-   "slug": "pl-5815-2025",
-   "sigla": "PL",
-   "numero": 5815,
+   "numero": 5807,
    "ano": 2025,
    "tipo": "Projeto de Lei",
-   "ementa": "Institui e cria o Programa Nacional de Acompanhamento Anual Pediátrico/Médico e Emocional/Psicossocial da Infância e Adolescência - PNAPE, com o objetivo de colocar crianças e adolescentes, os filhos da sociedade brasileira, a salvo das mais  diversas forma de transtorno mental, negligência, discriminação, exploração, violência, automutilação, crueldade, opressão, tráfico humano e especialmente prevenindo abuso e exploração sexual (Lei Augusto Cury). A partir da Lei Augusto Cury o Estado brasileiro não será apenas o  responsável teórico pelo desenvolvimento saudável dos seus filhos, mas acompanhará anualmente este desenvolvimento! Os predadores sexuais, em destaque, saberão que o Estado Brasileiro estará de olho em suas crianças e adolescentes através de escuta ativa e periódica.",
+   "ementa": "Inclui inciso VIII na Lei dos Crimes Hediondos, Lei nº 8.072, de 25 de julho 1990, classificando como crime hediondo a adulteração de alimentos como especifica.",
    "apelido": null,
    "autores": [
-    "Rosângela Reis"
+    "Otavio Leite"
    ],
-   "data_apresentacao": "2025-11-12",
+   "data_apresentacao": "2007-10-30",
    "casa_inicial": "Câmara",
    "temas": [
-    "Defesa e Segurança",
-    "Direitos Humanos e Minorias",
+    "Direito e Defesa do Consumidor",
+    "Direito Penal e Processual Penal",
     "Saúde"
    ],
    "situacao": {
-    "descricao": "Aguardando despacho",
-    "data": "2026-11-12",
+    "descricao": "Incluída em ordem do dia",
+    "data": "2026-11-25",
     "casa": "Senado",
     "norma": null
    },
-   "url_camara": "https://www.camara.leg.br/propostas-legislativas/2584437",
-   "url_senado": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176341",
-   "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3045101",
-   "votacoes": [
-    {
-     "id": "2584437-50",
-     "casa": "Câmara",
-     "data_hora": "2026-11-04T18:04:42",
-     "descricao": "Aprovado o Substitutivo ao Projeto de Lei nº 5.815, de 2025, adotado pelo relator da Comissão de Saúde.",
-     "resultado": "aprovada",
-     "procedimento": false,
-     "nominal": false,
-     "placar": null,
-     "orientacoes": null,
-     "votos": []
-    },
-    {
-     "id": "2584437-53",
-     "casa": "Câmara",
-     "data_hora": "2026-11-04T18:05:42",
-     "descricao": "Aprovada a Redação Final assinada pelo relator, Dep. Waldemar Oliveira (AVANTE/PE).",
-     "resultado": "aprovada",
-     "procedimento": true,
-     "nominal": false,
-     "placar": null,
-     "orientacoes": null,
-     "votos": []
-    }
-   ]
+   "url_camara": "https://www.camara.leg.br/propostas-legislativas/374450",
+   "url_senado": "https://www25.senado.leg.br/web/atividade/materias/-/materia/171596",
+   "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=518137",
+   "votacoes": []
   },
-  "PL 5902/2023": {
-   "chave": "PL 5902/2023",
-   "slug": "pl-5902-2023",
+  "PL 6047/2026": {
+   "chave": "PL 6047/2026",
+   "slug": "pl-6047-2026",
    "sigla": "PL",
-   "numero": 5902,
-   "ano": 2023,
-   "tipo": "Projeto de Lei",
-   "ementa": "Altera o Decreto-Lei nº 2848, de 07 de dezembro de 1940 – Código Penal, para dispor sobre o uso de drones no espaço aéreo dos presídios.",
-   "apelido": null,
-   "autores": [
-    "Kim Kataguiri"
-   ],
-   "data_apresentacao": "2023-12-06",
-   "casa_inicial": "Câmara",
-   "temas": [
-    "Direito Penal e Processual Penal"
-   ],
-   "situacao": {
-    "descricao": "Aguardando despacho",
-    "data": "2026-11-12",
-    "casa": "Senado",
-    "norma": null
-   },
-   "url_camara": "https://www.camara.leg.br/propostas-legislativas/2410357",
-   "url_senado": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176343",
-   "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2371207",
-   "votacoes": [
-    {
-     "id": "2410357-44",
-     "casa": "Câmara",
-     "data_hora": "2026-11-04T16:45:13",
-     "descricao": "Aprovada a Subemenda Substitutiva ao Projeto de Lei nº 5.902, de 2023, adotada pelo relator da Comissão de Constituição e Justiça e de Cidadania.",
-     "resultado": "aprovada",
-     "procedimento": false,
-     "nominal": false,
-     "placar": null,
-     "orientacoes": null,
-     "votos": []
-    },
-    {
-     "id": "2410357-48",
-     "casa": "Câmara",
-     "data_hora": "2026-11-04T16:47:10",
-     "descricao": "Aprovada a Redação Final assinada pelo relator, Dep. Nikolas Ferreira (PL-MG).",
-     "resultado": "aprovada",
-     "procedimento": true,
-     "nominal": false,
-     "placar": null,
-     "orientacoes": null,
-     "votos": []
-    }
-   ]
-  },
-  "PL 5974/2023": {
-   "chave": "PL 5974/2023",
-   "slug": "pl-5974-2023",
-   "sigla": "PL",
-   "numero": 5974,
-   "ano": 2023,
-   "tipo": "Projeto de Lei",
-   "ementa": "Dispõe sobre a permissão de reprodução adaptada de obras para pessoas com deficiência intelectual.",
-   "apelido": null,
-   "autores": [
-    "Comissão de Legislação Participativa"
-   ],
-   "data_apresentacao": "2023-12-12",
-   "casa_inicial": "Câmara",
-   "temas": [
-    "Arte, Cultura e Religião",
-    "Direito Constitucional",
-    "Direitos Humanos e Minorias"
-   ],
-   "situacao": {
-    "descricao": "Pronta para Pauta",
-    "data": "2026-12-03",
-    "casa": "Câmara",
-    "norma": null
-   },
-   "url_camara": "https://www.camara.leg.br/propostas-legislativas/2412504",
-   "url_senado": null,
-   "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2374424",
-   "votacoes": [
-    {
-     "id": "2412504-60",
-     "casa": "Câmara",
-     "data_hora": "2026-11-05T11:46:25",
-     "descricao": "Aprovado o Substitutivo ao Projeto de Lei nº 5.974, de 2023, da Comissão de Defesa dos Direitos das Pessoas com Deficiência.",
-     "resultado": "aprovada",
-     "procedimento": false,
-     "nominal": false,
-     "placar": null,
-     "orientacoes": null,
-     "votos": []
-    },
-    {
-     "id": "2412504-64",
-     "casa": "Câmara",
-     "data_hora": "2026-11-05T11:57:14",
-     "descricao": "Aprovadas as Subemendas nºs 1 e 2 ao Substitutivo da Comissão de Cultura.",
-     "resultado": "aprovada",
-     "procedimento": false,
-     "nominal": false,
-     "placar": null,
-     "orientacoes": null,
-     "votos": []
-    }
-   ]
-  },
-  "PL 6063/2026": {
-   "chave": "PL 6063/2026",
-   "slug": "pl-6063-2026",
-   "sigla": "PL",
-   "numero": 6063,
+   "numero": 6047,
    "ano": 2026,
-   "tipo": "Projeto de Lei",
-   "ementa": "Altera o art. 40 da Lei nº 9.096, de 19 de setembro de 1995, para determinar a consignação da previsão orçamentária do Fundo Partidário no Anexo do Poder Executivo.",
+   "tipo": "Projeto de Lei Ordinária",
+   "ementa": "Denomina \"Lago Senador Eunício Oliveira\" o reservatório do Açude Público Fronteiras, conhecido como Lago de Fronteiras, no Município de Crateús, no Estado do Ceará.",
    "apelido": null,
    "autores": [
-    "Augusto Coutinho"
+    "Senador Camilo Santana (PT/CE)"
    ],
-   "data_apresentacao": "2026-12-02",
-   "casa_inicial": "Câmara",
+   "data_apresentacao": "2026-12-01",
+   "casa_inicial": "Senado",
    "temas": [
-    "Política, Partidos e Eleições",
-    "Finanças Públicas e Orçamento"
+    "Homenagem"
    ],
    "situacao": {
-    "descricao": "Apresentação de Requerimento",
-    "data": "2026-12-02",
-    "casa": "Câmara",
+    "descricao": "Incluída em ordem do dia",
+    "data": "2026-12-04",
+    "casa": "Senado",
     "norma": null
    },
-   "url_camara": "https://www.camara.leg.br/propostas-legislativas/2661298",
-   "url_senado": null,
-   "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3208619",
+   "url_camara": null,
+   "url_senado": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176660",
+   "url_inteiro_teor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/35215a7c-98a9-459c-a30b-604d04911585",
    "votacoes": []
   },
   "PL 6461/2019": {
@@ -20163,9 +26386,9 @@
     "Trabalho e Emprego"
    ],
    "situacao": {
-    "descricao": "Aprovada",
-    "data": "2026-12-02",
-    "casa": "Senado",
+    "descricao": "Apresentação de Proposição",
+    "data": "2026-12-04",
+    "casa": "Câmara",
     "norma": null
    },
    "url_camara": "https://www.camara.leg.br/propostas-legislativas/2234260",
@@ -20897,36 +27120,6 @@
      "votos": []
     }
    ]
-  },
-  "PL 7687/2017": {
-   "chave": "PL 7687/2017",
-   "slug": "pl-7687-2017",
-   "sigla": "PL",
-   "numero": 7687,
-   "ano": 2017,
-   "tipo": "Projeto de Lei",
-   "ementa": "Estabelece sanções para a discriminação contra profissionais de limpeza pública.",
-   "apelido": null,
-   "autores": [
-    "Dimas Fabiano",
-    "Erika Kokay"
-   ],
-   "data_apresentacao": "2017-05-22",
-   "casa_inicial": "Câmara",
-   "temas": [
-    "Direitos Humanos e Minorias",
-    "Trabalho e Emprego"
-   ],
-   "situacao": {
-    "descricao": "Aguardando Deliberação",
-    "data": "2026-12-04",
-    "casa": "Câmara",
-    "norma": null
-   },
-   "url_camara": "https://www.camara.leg.br/propostas-legislativas/2138680",
-   "url_senado": null,
-   "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1561405",
-   "votacoes": []
   },
   "PLP 109/2025": {
    "chave": "PLP 109/2025",
@@ -27790,10 +33983,10 @@
     "Finanças Públicas e Orçamento"
    ],
    "situacao": {
-    "descricao": "Remetida à sanção",
-    "data": "2026-11-16",
+    "descricao": "Transformada em norma jurídica com veto parcial",
+    "data": "2026-12-07",
     "casa": "Senado",
-    "norma": null
+    "norma": "Lei Complementar nº 240 de 04/12/2026"
    },
    "url_camara": "https://www.camara.leg.br/propostas-legislativas/2580259",
    "url_senado": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175647",
@@ -62180,59 +68373,64 @@
     }
    ]
   },
-  "PRC 113/2023": {
-   "chave": "PRC 113/2023",
-   "slug": "prc-113-2023",
-   "sigla": "PRC",
-   "numero": 113,
-   "ano": 2023,
-   "tipo": "Projeto de Resolução",
-   "ementa": "Dá ao túnel que conecta os anexos II e IV da Câmara dos Deputados a denominação José Richa.",
+  "PLP 80/2026": {
+   "chave": "PLP 80/2026",
+   "slug": "plp-80-2026",
+   "sigla": "PLP",
+   "numero": 80,
+   "ano": 2026,
+   "tipo": "Projeto de Lei Complementar",
+   "ementa": "Altera a Lei nº 14.301, de 7 de janeiro de 2022, para prorrogar o prazo de vigência da não incidência do Adicional ao Frete para Renovação da Marinha Mercante (AFRMM) prevista no art. 17 da Lei nº 9.432, de 8 de janeiro de 1997, nas navegações de cabotagem, interior fluvial e lacustre, desde que a origem ou o destino seja porto localizado na Região Norte ou Nordeste do País.",
    "apelido": null,
    "autores": [
-    "Pompeo de Mattos"
+    "Benes Leocádio"
    ],
-   "data_apresentacao": "2023-09-21",
+   "data_apresentacao": "2026-03-25",
    "casa_inicial": "Câmara",
    "temas": [
-    "Homenagens e Datas Comemorativas",
-    "Processo Legislativo e Atuação Parlamentar"
+    "Economia",
+    "Finanças Públicas e Orçamento",
+    "Indústria, Comércio e Serviços",
+    "Viação, Transporte e Mobilidade"
    ],
    "situacao": {
-    "descricao": "Transformado em Norma Jurídica",
-    "data": "2026-11-10",
-    "casa": "Câmara",
+    "descricao": "Incluída em ordem do dia",
+    "data": "2026-11-27",
+    "casa": "Senado",
     "norma": null
    },
-   "url_camara": "https://www.camara.leg.br/propostas-legislativas/2389679",
-   "url_senado": null,
-   "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2331762",
-   "votacoes": [
-    {
-     "id": "2389679-27",
-     "casa": "Câmara",
-     "data_hora": "2026-11-05T11:18:41",
-     "descricao": "Aprovado o Projeto de Resolução nº 113, de 2023.",
-     "resultado": "aprovada",
-     "procedimento": false,
-     "nominal": false,
-     "placar": null,
-     "orientacoes": null,
-     "votos": []
-    },
-    {
-     "id": "2389679-29",
-     "casa": "Câmara",
-     "data_hora": "2026-11-05T11:20:44",
-     "descricao": "Aprovada a Redação Final, assinada pelo relator, Dep. Aécio Neves (PSDB/MG).",
-     "resultado": "aprovada",
-     "procedimento": true,
-     "nominal": false,
-     "placar": null,
-     "orientacoes": null,
-     "votos": []
-    }
-   ]
+   "url_camara": "https://www.camara.leg.br/propostas-legislativas/2611992",
+   "url_senado": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175516",
+   "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3104722",
+   "votacoes": []
+  },
+  "PLS 49/2015": {
+   "chave": "PLS 49/2015",
+   "slug": "pls-49-2015",
+   "sigla": "PLS",
+   "numero": 49,
+   "ano": 2015,
+   "tipo": "Projeto de Lei Ordinária",
+   "ementa": "Institui a Política Nacional do Livro e regulação de preços.",
+   "apelido": null,
+   "autores": [
+    "Senadora Fátima Bezerra (PT/RN)"
+   ],
+   "data_apresentacao": "2015-02-25",
+   "casa_inicial": "Senado",
+   "temas": [
+    "Cultura"
+   ],
+   "situacao": {
+    "descricao": "Incluída em ordem do dia",
+    "data": "2026-12-04",
+    "casa": "Senado",
+    "norma": null
+   },
+   "url_camara": null,
+   "url_senado": "https://www25.senado.leg.br/web/atividade/materias/-/materia/119760",
+   "url_inteiro_teor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/96d69308-41b2-4bcd-a24e-5d6e026d82a8",
+   "votacoes": []
   },
   "PRC 25/2026": {
    "chave": "PRC 25/2026",

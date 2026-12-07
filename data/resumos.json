@@ -202,19 +202,19 @@
    "gerado_em": "2026-11-10T12:21:27+00:00"
   },
   "PEC 1/2025": {
-   "titulo": "Correção anual do fundo que financia a segurança pública do Distrito Federal",
-   "o_que_muda": "Os recursos que a União repassa ao Fundo Constitucional do Distrito Federal (FCDF) passam a ser corrigidos todo ano pela variação da receita corrente líquida (RCL) da União. A RCL é a receita da União após descontos previstos em lei. A variação considera a RCL dos doze meses encerrados em junho do ano anterior ao repasse. O texto muda o art. 21, inciso XIV, da Constituição, e vale desde a publicação.",
-   "quem_e_afetado": "O Governo do Distrito Federal e as polícias civil, penal e militar e o corpo de bombeiros do DF, financiados pelo fundo, além da União, que faz os repasses.",
+   "titulo": "Custeio das forças de segurança do DF pela União por meio do Fundo Constitucional",
+   "o_que_muda": "A proposta muda o art. 21 da Constituição para dizer que a União custeia a organização e a manutenção das polícias civil, penal e militar e do corpo de bombeiros militar do Distrito Federal. Também prevê assistência financeira da União para serviços públicos do DF. O custeio e a assistência ocorrem por meio do Fundo Constitucional do Distrito Federal (FCDF), nas formas e nos limites da lei federal que o institui. A proposta revoga o § 4º do art. 32 da Constituição e vale a partir da publicação.",
+   "quem_e_afetado": "Os integrantes das polícias civil, penal e militar e do corpo de bombeiros militar do Distrito Federal, além da União e do governo do DF, responsáveis pelo financiamento e pela gestão desses serviços.",
    "uso": {
     "modelo": "claude-sonnet-5-5",
-    "entrada": 3669,
-    "saida": 278
+    "entrada": 1552,
+    "saida": 323
    },
    "fonte": "texto integral",
    "entrada": "texto",
-   "fonte_hash": "536c8a450994e755",
+   "fonte_hash": "c4678f0e66218f04",
    "modelo": "claude-sonnet-5-5",
-   "gerado_em": "2026-11-30T22:12:00+00:00"
+   "gerado_em": "2026-12-07T22:43:01+00:00"
   },
   "PEC 137/2019": {
    "titulo": "Define a educação como vetor do progresso do País na Constituição",
@@ -852,6 +852,21 @@
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-12-03T11:09:41+00:00"
   },
+  "PL 2720/2023": {
+   "titulo": "Crime de discriminação contra pessoas politicamente expostas e regras para bancos",
+   "o_que_muda": "Cria crimes, com pena de reclusão de 2 a 4 anos e multa, para quem discriminar pessoas politicamente expostas ou réus em processo em curso. Bancos só poderão negar conta ou crédito com justificativa técnica por escrito, entregue em até 72 horas (conta) ou 10 dias (crédito). O atraso gera multa de R$ 10.000,00 por dia. A lei vale a partir da publicação.",
+   "quem_e_afetado": "Pessoas politicamente expostas, seus familiares e colaboradores próximos, e réus em processo judicial em curso. Também afeta bancos, administradoras de cartão e meios de pagamento, empregadores e órgãos públicos.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 9154,
+    "saida": 288
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "9ae6762edc74b3a8",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-07T22:43:05+00:00"
+  },
   "PL 2726/2022": {
    "titulo": "Política nacional de centros de convivência e economia solidária",
    "o_que_muda": "Cria a Política Nacional de Convivência Sociocultural e Economia Solidária (PNCS), de adesão voluntária, para centros de convivência com oficinas gratuitas de arte, cultura, esporte e geração de renda. Os centros ficam no SUS, em espaços públicos de acesso livre, com equipes de várias profissões, e podem receber recursos de fundos públicos e firmar convênios. Autoriza o Executivo a instituir o Imposto sobre Grandes Fortunas para financiar a política. A lei vale desde a publicação.",
@@ -1073,6 +1088,21 @@
    "fonte_hash": "59aa355ce4c0558e",
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-11-18T17:57:28+00:00"
+  },
+  "PL 3984/2025": {
+   "titulo": "Lei da Dignidade Sexual: penas maiores para estupro e apoio às vítimas",
+   "o_que_muda": "Aumenta as penas do estupro, que passam a ser de 10 a 20 anos de reclusão, e cria um novo crime de estupro agravado, com pena de 20 a 40 anos. Endurece a progressão de regime: exige 60% da pena em crimes contra menores de 14 anos ou em reincidência, e laudo que ateste ausência de periculosidade. Garante atendimento psicológico e jurídico gratuito às vítimas por no mínimo 24 meses. Inclui o tema nas escolas e cria a Semana Nacional de Enfrentamento aos Crimes Sexuais.",
+   "quem_e_afetado": "Pessoas condenadas por crimes sexuais e vítimas desses crimes. Também afeta escolas de ensino fundamental e médio, o Poder Público, a Justiça e as defensorias públicas.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 6856,
+    "saida": 337
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "f6f53e33188447b5",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-07T22:43:08+00:00"
   },
   "PL 4035/2023": {
    "titulo": "Agosto como mês de combate às desigualdades",
@@ -1469,6 +1499,21 @@
    "fonte_hash": "df33d0893bdc66dc",
    "modelo": "claude-opus-5-5",
    "gerado_em": "2026-11-10T12:16:59+00:00"
+  },
+  "PL 6047/2026": {
+   "titulo": "Dá o nome de Eunício Oliveira ao Lago de Fronteiras, em Crateús (CE)",
+   "o_que_muda": "O reservatório do Açude Público Fronteiras, conhecido como Lago de Fronteiras, passa a se chamar \"Lago Senador Eunício Oliveira\". Ele fica no rio Poti, em Crateús, no Ceará. A lei entra em vigor na data de sua publicação.",
+   "quem_e_afetado": "A mudança vale para a denominação oficial do reservatório em Crateús (CE). A homenagem é ao ex-senador Eunício Oliveira, citado na justificação do projeto.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 3112,
+    "saida": 232
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "65baa7f2b559bf17",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-07T22:43:14+00:00"
   },
   "PL 6063/2026": {
    "titulo": "Muda onde fica previsto no orçamento o dinheiro do Fundo Partidário",
@@ -1874,6 +1919,21 @@
    "fonte_hash": "4b263b959765d5b8",
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-11-30T22:12:13+00:00"
+  },
+  "PLS 49/2015": {
+   "titulo": "Preço único para livros novos e regras de venda ao consumidor",
+   "o_que_muda": "Cria a Política Nacional do Livro e obriga editoras e importadoras a fixar um preço único de capa para cada livro, impresso ou eletrônico, por 1 ano após o lançamento ou a importação. A partir da segunda edição ou importação, o prazo cai para 6 meses. O preço de capa deve ser de 90% a 100% maior que o valor pago pela livraria. Vender abaixo do preço de capa ou dar livro como brinde é infração, com multa de 100 a 250 vezes o preço por exemplar, multiplicado pelo total da edição.",
+   "quem_e_afetado": "Editoras, importadoras, distribuidores, livrarias (físicas e virtuais) e autores que publicam por conta própria. Consumidores veem o preço de venda do livro fixado no período. Procons e órgãos federais fiscalizam.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 10516,
+    "saida": 327
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "d22072681a507f9c",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-07T22:43:18+00:00"
   },
   "PRC 113/2023": {
    "titulo": "Túnel entre os anexos II e IV da Câmara passa a se chamar José Richa",

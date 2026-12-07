@@ -1911,13 +1911,12 @@
   },
   "PEC 1/2025": {
    "assuntos": [
-    "Orçamento e regras fiscais",
     "Polícias e segurança pública",
-    "Servidores e órgãos públicos"
+    "Orçamento e regras fiscais"
    ],
-   "fonte_hash": "52c809d5efc6c64a",
+   "fonte_hash": "85a551d1416fccd4",
    "modelo": "claude-sonnet-5-5",
-   "gerado_em": "2026-12-03T11:10:16+00:00"
+   "gerado_em": "2026-12-07T22:43:23+00:00"
   },
   "PEC 137/2019": {
    "assuntos": [
@@ -2056,6 +2055,14 @@
    "fonte_hash": "305b1242c764863b",
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-11-18T17:46:06+00:00"
+  },
+  "PEC 34/2024": {
+   "assuntos": [
+    "Crianças e adolescentes"
+   ],
+   "fonte_hash": "05adff22d695e22c",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-07T22:43:23+00:00"
   },
   "PEC 37/2022": {
    "assuntos": [
@@ -7009,6 +7016,15 @@
    "fonte_hash": "e3db29d5dbc30216",
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-11-18T17:47:55+00:00"
+  },
+  "PL 5990/2026": {
+   "assuntos": [
+    "Servidores e órgãos públicos",
+    "Eleições e partidos"
+   ],
+   "fonte_hash": "fe01b82546b586e3",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-07T22:43:23+00:00"
   },
   "PL 6001/2019": {
    "assuntos": [

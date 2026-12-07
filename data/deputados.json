@@ -1,10 +1,10 @@
 {
-  "coletado_em": "2026-12-04T17:49:32+00:00",
+  "coletado_em": "2026-12-07T22:39:29+00:00",
   "fonte": "https://dadosabertos.camara.leg.br/api/v2",
   "resumo": {
     "sexo": {
       "mulheres": 89,
-      "homens": 424,
+      "homens": 423,
       "mulheres_por_partido": {
         "PL": 18,
         "PT": 16,
@@ -6658,24 +6658,6 @@
       },
       "uri_api": "https://dadosabertos.camara.leg.br/api/v2/deputados/204453",
       "url_site": "https://www.camara.leg.br/deputados/204453"
-    },
-    {
-      "id": 233218,
-      "nome": "Nelinho Freitas",
-      "partido": "MDB",
-      "uf": "CE",
-      "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/233218.jpg",
-      "situacao": "Exercício",
-      "condicao_eleitoral": "Efetivado",
-      "gabinete": {
-        "predio": "4",
-        "sala": "917",
-        "andar": "9",
-        "telefone": "3215-5917",
-        "email": "dep.nelinhofreitas@camara.leg.br"
-      },
-      "uri_api": "https://dadosabertos.camara.leg.br/api/v2/deputados/233218",
-      "url_site": "https://www.camara.leg.br/deputados/233218"
     },
     {
       "id": 204449,
