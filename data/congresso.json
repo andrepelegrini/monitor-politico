@@ -1,16 +1,10 @@
 {
- "coletado_em": "2026-12-07T22:42:50+00:00",
+ "coletado_em": "2026-12-08T21:19:11+00:00",
  "periodo": {
-  "votacoes_desde": "2026-11-07",
-  "pauta_ate": "2026-12-13"
+  "votacoes_desde": "2026-11-08",
+  "pauta_ate": "2026-12-14"
  },
  "pauta": [
-  {
-   "casa": "Câmara",
-   "data_hora": "2026-12-08T13:55",
-   "sessao": "Sessão Deliberativa",
-   "itens": []
-  },
   {
    "casa": "Senado",
    "data_hora": "2026-12-08T14:00",
@@ -40,6 +34,233 @@
      "chave": "PL 6047/2026",
      "ementa": "Denomina \"Lago Senador Eunício Oliveira\" o reservatório do Açude Público Fronteiras, conhecido como Lago de Fronteiras, no Município de Crateús, no Estado do Ceará.",
      "fase": null
+    }
+   ]
+  },
+  {
+   "casa": "Câmara",
+   "data_hora": "2026-12-08T14:42",
+   "sessao": "Sessão Deliberativa",
+   "itens": [
+    {
+     "chave": "PL 1242/2024",
+     "ementa": "Dispõe sobre a criação de um aplicativo nacional para denúncia de violência doméstica contra mulheres com deficiência.",
+     "fase": "Requerimentos de Urgência Art. 155"
+    },
+    {
+     "chave": "PL 3269/2025",
+     "ementa": "Altera a Lei nº 9.503, de 23 de setembro de 1997, Código de Trânsito Brasileiro, e o Decreto-Lei nº 5.452, de 1º de maio de 1943, Consolidação das Leis do Trabalho, para dispor sobre o tempo de descanso dos motoristas profissionais e para estabelecer novo meio de aferição dos tempos de direção.",
+     "fase": "Requerimentos de Urgência Art. 155"
+    },
+    {
+     "chave": "MSC 513/2026",
+     "ementa": "Submete à consideração do Congresso Nacional o Texto do “Tratado da OMPI sobre Propriedade Intelectual, Recursos Genéticos e Conhecimentos Tradicionais Associados a Recursos Genéticos”, assinado em Genebra no dia 24 de maio de 2024",
+     "fase": "Requerimentos de Urgência Art. 155"
+    },
+    {
+     "chave": "PL 5294/2025",
+     "ementa": "Institui a Política Nacional de Tecnologia e Inovação Social, define suas diretrizes e objetivos, estabelece atribuições para instituições de ciência e tecnologia, cria o Comitê Técnico de Avaliação de Conformidade, disciplina mecanismos de compras públicas e o regime de propriedade intelectual, e dá outras providências.",
+     "fase": "Requerimentos de Urgência Art. 155"
+    },
+    {
+     "chave": "MSC 878/2026",
+     "ementa": "Submete à consideração do Congresso Nacional o texto do Acordo sobre a Criação da Organização Mundial de Cooperação em Inteligência Artificial (WAICO), assinado em Xangai, em 16 de julho de 2026.",
+     "fase": "Requerimentos de Urgência Art. 155"
+    },
+    {
+     "chave": "PL 1993/2021",
+     "ementa": "Altera a Lei nº 13.426, de 30 de março de 2017, para dispor sobre método de esterilização de caninos e felinos domésticos de vida livre.",
+     "fase": "Requerimentos de Urgência Art. 155"
+    },
+    {
+     "chave": "PL 6569/2025",
+     "ementa": "Institui o Programa Nacional de Incentivo à Leitura na Primeira Infância – “Ler desde o Berço”",
+     "fase": "Requerimentos de Urgência Art. 155"
+    },
+    {
+     "chave": "PL 6059/2026",
+     "ementa": "Dispõe sobre medidas de prevenção e segurança para a prática de atividades físicas em academias de ginástica, centros de treinamento físico e estabelecimentos similares.",
+     "fase": "Requerimentos de Urgência Art. 155"
+    },
+    {
+     "chave": "PL 6063/2026",
+     "ementa": "Altera o art. 40 da Lei nº 9.096, de 19 de setembro de 1995, para determinar a consignação da previsão orçamentária do Fundo Partidário no Anexo do Poder Executivo.",
+     "fase": "Requerimentos de Urgência Art. 155"
+    },
+    {
+     "chave": "PL 657/2025",
+     "ementa": "Altera a Lei nº 9.394, de 20 de dezembro de 1996, de diretrizes e bases da educação nacional (LDB), para dispensar a existência de diagnóstico clínico ou apresentação de laudo médico para educação especial.",
+     "fase": "Requerimentos de Urgência Art. 155"
+    },
+    {
+     "chave": "PL 5049/2025",
+     "ementa": "Institui o Dia Nacional das Mulheres no Setor Marítimo",
+     "fase": "Requerimentos de Urgência Art. 155"
+    },
+    {
+     "chave": "PL 3485/2024",
+     "ementa": "Cria e regulamenta a profissão de Brigadista Florestal.",
+     "fase": "Requerimentos de Urgência Art. 155"
+    },
+    {
+     "chave": "PL 4794/2020",
+     "ementa": "Dispõe, no âmbito federal, sobre a conversão de multa ambiental em serviços de preservação, de melhoria e de recuperação da qualidade do meio ambiente.",
+     "fase": "Requerimentos de Urgência Art. 155"
+    },
+    {
+     "chave": "PL 6147/2026",
+     "ementa": "Altera o Decreto-Lei n.º 2.848, de 7 de dezembro de 1940 (Código Penal), para incluir o uso de capacete de motociclista que dificulte a identificação do agente como causa especial de aumento de pena no crime de roubo.",
+     "fase": "Requerimentos de Urgência Art. 155"
+    },
+    {
+     "chave": "PL 5325/2026",
+     "ementa": "Altera o art. 149-A do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 – Código Penal, para tornar crime o aliciamento ou recrutamento de pessoa com a finalidade de combate em conflito armado.",
+     "fase": "Requerimentos de Urgência Art. 155"
+    },
+    {
+     "chave": "PL 6155/2026",
+     "ementa": "Institui a Contribuição de Intervenção no Domínio Econômico devida por agentes econômicos de grande porte da economia digital que realizam serviços digitais de exploração da atenção digital, intermediação digital de bens, serviços ou conteúdos ou exploração econômica de dados (CIDE-Digital), com fundamento no art. 149, caput e § 5º, da Constituição Federal, dispõe sobre o tratamento das diferenças temporárias oriundas de perdas relativas aos créditos inadimplidos, a que se refere o art. 6º da Lei nº 14.467, de 16 de novembro de 2022; e altera a legislação tributária.",
+     "fase": "Requerimentos de Urgência Art. 155"
+    },
+    {
+     "chave": "PL 5742/2026",
+     "ementa": "Dispõe sobre medidas tributárias e aduaneiras referentes à realização da Copa do Mundo Feminina da Fédération Internationale de Football Association – FIFA 2027 na República Federativa do Brasil.",
+     "fase": "Votação"
+    },
+    {
+     "chave": "PL 5875/2013",
+     "ementa": "Acrescenta art. 47-A à Lei nº 8.080, de 19 de setembro de 1990, para determinar a criação do cartão de identificação do usuário do Sistema Único de Saúde (SUS).",
+     "fase": "Discussão"
+    },
+    {
+     "chave": "PL 8132/2014",
+     "ementa": "Dispõe sobre a criação de 82 (oitenta e dois) cargos de Juiz de Tribunal Regional Federal; altera a composição quantitativa dos Tribunais Regionais Federais da 1ª, 2ª, 3ª, 4ª e 5ª Regiões; cria cargos de provimento efetivo e em comissão e funções comissionadas nos seus Quadros de Pessoal; e estabelece normas de funcionamento.",
+     "fase": "Discussão"
+    },
+    {
+     "chave": "PL 294/2015",
+     "ementa": "Altera as Leis nos 8.212 e 8.213, ambas de 24 de julho de 1991, que dispõem sobre os Planos de Custeio e de Benefícios da Previdência Social, para incluir o ministro de confissão religiosa de matriz africana como segurado individual.",
+     "fase": "Discussão"
+    },
+    {
+     "chave": "PL 3492/2019",
+     "ementa": "Altera os arts. 75, 121 e 129 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para prever o homicídio e lesão corporal de criança e adolescente como circunstância qualificadora do crime de homicídio e da lesão corporal e o art. 1º da Lei nº 8.072, de 25 de julho de 1990, para incluir o homicídio contra criança e adolescente e para impor ideologia de gênero no rol dos crimes hediondos.",
+     "fase": "Discussão"
+    },
+    {
+     "chave": "PL 4558/2019",
+     "ementa": "Declara direitos das pessoas portadoras de sequelas graves advindas de queimaduras e dá outras providências.  NOVA EMENTA: Dispõe sobre a atenção e os direitos das pessoas vitimadas por queimaduras.",
+     "fase": "Discussão"
+    },
+    {
+     "chave": "PL 6461/2019",
+     "ementa": "Institui o Estatuto do Aprendiz e dá outras providências.",
+     "fase": "Discussão"
+    },
+    {
+     "chave": "PL 2611/2021",
+     "ementa": "Institui o Dia Nacional do Nascituro e de Conscientização sobre os Riscos do Aborto, a ser comemorado, anualmente, em 8 de outubro.",
+     "fase": "Discussão"
+    },
+    {
+     "chave": "PL 4309/2021",
+     "ementa": "Institui a Política Nacional de Arborização Urbana, cria o Sistema Nacional de Informações sobre Arborização Urbana, e dá outras providências.",
+     "fase": "Discussão"
+    },
+    {
+     "chave": "PL 1922/2022",
+     "ementa": "Altera a Lei n.º 11.445, de 5 de janeiro de 2007 (Lei de Saneamento Básico), para garantir o acesso à água potável e ao esgotamento sanitário como direitos humanos, e dá outras providências.",
+     "fase": "Discussão"
+    },
+    {
+     "chave": "PL 2374/2023",
+     "ementa": "Altera a Lei n.º 11.947, de 16 de junho de 2009 e a Lei n.º 14.113, de 25 de dezembro de 2020 de modo a assegurar que haja a inclusão das escolas comunitárias e o repasse direto dos recursos do Programa Nacional de Alimentação Escolar – PNAE e do Programa Dinheiro Direto na Escola – PDDE, e dá outras providências.",
+     "fase": "Discussão"
+    },
+    {
+     "chave": "PL 2525/2023",
+     "ementa": "Institui a Política de Convivência com a Seca Nordestina.",
+     "fase": "Discussão"
+    },
+    {
+     "chave": "PL 573/2024",
+     "ementa": "Autoriza a destinação de recursos oriundos de sites, redes sociais e plataformas digitais de entes públicos aos Fundos de Cultura.",
+     "fase": "Discussão"
+    },
+    {
+     "chave": "PL 2616/2024",
+     "ementa": "Altera o art. 127 da Lei nº 7.210, de 11 de julho de 1984 – Lei de Execução Penal, para dispor sobre a perda dos dias remidos.",
+     "fase": "Discussão"
+    },
+    {
+     "chave": "PL 4734/2024",
+     "ementa": "Altera a Lei nº 8.078, de 11 de setembro de 1990 (Código de Defesa do Consumidor), para dispor sobre opção de cancelamento imediato em contratos de adesão com renovação automática.",
+     "fase": "Discussão"
+    },
+    {
+     "chave": "PL 4754/2024",
+     "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 – Código Penal, para prever a perda automática de cargo, função pública ou mandato eletivo em caso de condenação por estupro de vulnerável.",
+     "fase": "Discussão"
+    },
+    {
+     "chave": "PL 2500/2025",
+     "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 – Código Penal, e a Lei nº 7.210, de 11 de julho de 1984 – Lei de Execução Penal, para endurecer os requisitos de progressão de regime e livramento condicional de reincidentes em crimes patrimoniais praticados com violência ou grave ameaça à pessoa.",
+     "fase": "Discussão"
+    },
+    {
+     "chave": "PRC 71/2025",
+     "ementa": "Cria a Bancada Cristã da Câmara dos Deputados e dá outras providências",
+     "fase": "Discussão"
+    },
+    {
+     "chave": "PL 5430/2025",
+     "ementa": "Institui a campanha “Setembro Dourado”, com o objetivo de conscientizar a população a respeito do câncer infantojuvenil.",
+     "fase": "Discussão"
+    },
+    {
+     "chave": "PL 5478/2025",
+     "ementa": "Institui a Política Nacional de Diagnóstico Laboratorial (PNDL), estabelece diretrizes para sua implementação no Sistema Único de Saúde (SUS) e dá outras providências.",
+     "fase": "Discussão"
+    },
+    {
+     "chave": "PLP 226/2025",
+     "ementa": "Altera a Lei Complementar n.º 210, de 25 de novembro de 2024, que dispõe sobre a proposição e a execução de emendas parlamentares na lei orçamentária anual; e dá outras providências.",
+     "fase": "Discussão"
+    },
+    {
+     "chave": "PL 896/2023",
+     "ementa": "Altera a Lei nº 7.716, de 5 de janeiro de 1989, e o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para dispor sobre crimes praticados em razão de misoginia.",
+     "fase": "Discussão"
+    },
+    {
+     "chave": "PLP 131/2026",
+     "ementa": "Altera a Lei Complementar nº 214, de 16 de janeiro de 2025, para permitir a adesão ao regime de transição aplicável à alienação de imóvel decorrente de parcelamento do solo aos parcelamentos em relação aos quais haja contrato de parceria averbado na matrícula do imóvel.",
+     "fase": "Discussão"
+    },
+    {
+     "chave": "PL 2427/2026",
+     "ementa": "Dispõe sobre a possibilidade dos fundos constitucionais de que trata o art. 159, inciso I, alínea c da Constituição Federal, e do Fundo de Desenvolvimento do Nordeste (FDNE), instituído pela Medida Provisória 2.156-5, de 24 de agosto de 2001, oferecerem garantias a operações de crédito voltadas à execução de projetos estruturantes.",
+     "fase": "Discussão"
+    },
+    {
+     "chave": "PL 2493/2026",
+     "ementa": "Tipifica o crime de “indução, instigação e auxílio ao suicídio no contexto de violência doméstica",
+     "fase": "Discussão"
+    },
+    {
+     "chave": "PL 3716/2026",
+     "ementa": "Revoga dispositivo da Lei nº 10.848, de 15 de março de 2004.",
+     "fase": "Discussão"
+    },
+    {
+     "chave": "PL 5538/2026",
+     "ementa": "Altera a Lei nº 12.764, de 27 de dezembro de 2012, para dispor sobre a inclusão no trabalho, a atenção à saúde mental e a prevenção do suicídio de pessoas com transtorno do espectro autista na adolescência e na vida adulta (Lei Fernanda Fialho).",
+     "fase": "Discussão"
+    },
+    {
+     "chave": "PDC 863/2017",
+     "ementa": "Aprova o texto da Convenção Interamericana sobre a Proteção dos Direitos Humanos dos Idosos, concluída no âmbito da Organização dos Estados Americanos (OEA), celebrada em Washington, em 15 de junho de 2015.",
+     "fase": "Discussão"
     }
    ]
   },
@@ -87,10 +308,10 @@
     "Finanças Públicas e Orçamento"
    ],
    "situacao": {
-    "descricao": "Remetida à sanção",
-    "data": "2026-11-16",
+    "descricao": "Transformada em norma jurídica com veto parcial",
+    "data": "2026-12-08",
     "casa": "Senado",
-    "norma": null
+    "norma": "Lei nº 15.577 de 07/12/2026"
    },
    "url_camara": "https://www.camara.leg.br/propostas-legislativas/2639957",
    "url_senado": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175190",
@@ -154,10 +375,10 @@
     "Relações Internacionais e Comércio Exterior"
    ],
    "situacao": {
-    "descricao": "Aguardando Apreciação pelo Senado Federal",
-    "data": "2026-11-19",
-    "casa": "Câmara",
-    "norma": null
+    "descricao": "Transformada em norma jurídica",
+    "data": "2026-12-08",
+    "casa": "Senado",
+    "norma": "Lei nº 15.576 de 07/12/2026"
    },
    "url_camara": "https://www.camara.leg.br/propostas-legislativas/2641546",
    "url_senado": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175261",
@@ -535,6 +756,90 @@
      "votos": []
     }
    ]
+  },
+  "MSC 513/2026": {
+   "chave": "MSC 513/2026",
+   "slug": "msc-513-2026",
+   "sigla": "MSC",
+   "numero": 513,
+   "ano": 2026,
+   "tipo": "Mensagem de Acordos, convênios, tratados e atos internacionais",
+   "ementa": "Submete à consideração do Congresso Nacional o Texto do “Tratado da OMPI sobre Propriedade Intelectual, Recursos Genéticos e Conhecimentos Tradicionais Associados a Recursos Genéticos”, assinado em Genebra no dia 24 de maio de 2024",
+   "apelido": null,
+   "autores": [
+    "Poder Executivo"
+   ],
+   "data_apresentacao": "2026-06-10",
+   "casa_inicial": "Câmara",
+   "temas": [
+    "Indústria, Comércio e Serviços",
+    "Relações Internacionais e Comércio Exterior"
+   ],
+   "situacao": {
+    "descricao": "Designação de Relator(a)",
+    "data": "2026-12-08",
+    "casa": "Câmara",
+    "norma": null
+   },
+   "url_camara": "https://www.camara.leg.br/propostas-legislativas/2631193",
+   "url_senado": null,
+   "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3144211",
+   "votacoes": []
+  },
+  "MSC 878/2026": {
+   "chave": "MSC 878/2026",
+   "slug": "msc-878-2026",
+   "sigla": "MSC",
+   "numero": 878,
+   "ano": 2026,
+   "tipo": "Mensagem de Acordos, convênios, tratados e atos internacionais",
+   "ementa": "Submete à consideração do Congresso Nacional o texto do Acordo sobre a Criação da Organização Mundial de Cooperação em Inteligência Artificial (WAICO), assinado em Xangai, em 16 de julho de 2026.",
+   "apelido": null,
+   "autores": [
+    "Poder Executivo"
+   ],
+   "data_apresentacao": "2026-11-26",
+   "casa_inicial": "Câmara",
+   "temas": [],
+   "situacao": {
+    "descricao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
+    "data": "2026-12-08",
+    "casa": "Câmara",
+    "norma": null
+   },
+   "url_camara": "https://www.camara.leg.br/propostas-legislativas/2660332",
+   "url_senado": null,
+   "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3205991",
+   "votacoes": []
+  },
+  "PDC 863/2017": {
+   "chave": "PDC 863/2017",
+   "slug": "pdc-863-2017",
+   "sigla": "PDC",
+   "numero": 863,
+   "ano": 2017,
+   "tipo": "Projeto de Decreto Legislativo de Acordos, tratados ou atos internacionais",
+   "ementa": "Aprova o texto da Convenção Interamericana sobre a Proteção dos Direitos Humanos dos Idosos, concluída no âmbito da Organização dos Estados Americanos (OEA), celebrada em Washington, em 15 de junho de 2015.",
+   "apelido": null,
+   "autores": [
+    "Comissão de Relações Exteriores e de Defesa Nacional"
+   ],
+   "data_apresentacao": "2017-12-06",
+   "casa_inicial": "Câmara",
+   "temas": [
+    "Direitos Humanos e Minorias",
+    "Relações Internacionais e Comércio Exterior"
+   ],
+   "situacao": {
+    "descricao": "Pronta para Pauta",
+    "data": "2026-11-23",
+    "casa": "Câmara",
+    "norma": null
+   },
+   "url_camara": "https://www.camara.leg.br/propostas-legislativas/2164910",
+   "url_senado": null,
+   "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1629742",
+   "votacoes": []
   },
   "PDL 235/2025": {
    "chave": "PDL 235/2025",
@@ -2223,8 +2528,8 @@
     "Direitos Humanos e Minorias"
    ],
    "situacao": {
-    "descricao": "Aguardando Envio ao Senado Federal",
-    "data": "2026-12-04",
+    "descricao": "Aguardando Apreciação pelo Senado Federal",
+    "data": "2026-12-08",
     "casa": "Câmara",
     "norma": null
    },
@@ -8896,6 +9201,108 @@
    "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2869689",
    "votacoes": []
   },
+  "PL 1242/2024": {
+   "chave": "PL 1242/2024",
+   "slug": "pl-1242-2024",
+   "sigla": "PL",
+   "numero": 1242,
+   "ano": 2024,
+   "tipo": "Projeto de Lei",
+   "ementa": "Dispõe sobre a criação de um aplicativo nacional para denúncia de violência doméstica contra mulheres com deficiência.",
+   "apelido": null,
+   "autores": [
+    "Meire Serafim"
+   ],
+   "data_apresentacao": "2024-04-15",
+   "casa_inicial": "Câmara",
+   "temas": [
+    "Direito Penal e Processual Penal",
+    "Direitos Humanos e Minorias"
+   ],
+   "situacao": {
+    "descricao": "Publicação de Proposição",
+    "data": "2026-12-08",
+    "casa": "Câmara",
+    "norma": null
+   },
+   "url_camara": "https://www.camara.leg.br/propostas-legislativas/2426719",
+   "url_senado": null,
+   "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2406911",
+   "votacoes": []
+  },
+  "PL 1922/2022": {
+   "chave": "PL 1922/2022",
+   "slug": "pl-1922-2022",
+   "sigla": "PL",
+   "numero": 1922,
+   "ano": 2022,
+   "tipo": "Projeto de Lei",
+   "ementa": "Altera a Lei n.º 11.445, de 5 de janeiro de 2007 (Lei de Saneamento Básico), para garantir o acesso à água potável e ao esgotamento sanitário como direitos humanos, e dá outras providências.",
+   "apelido": null,
+   "autores": [
+    "Afonso Florence",
+    "Airton Faleiro",
+    "Alencar Santana",
+    "Alexandre Padilha",
+    "André Figueiredo",
+    "Áurea Carolina",
+    "Bacelar",
+    "Benedita da Silva",
+    "Bira do Pindaré",
+    "Bohn Gass",
+    "Célio Moura",
+    "Fernanda Melchionna",
+    "Frei Anastacio Ribeiro",
+    "Ivan Valente",
+    "João Daniel",
+    "Jorge Solla",
+    "José Airton Félix Cirilo",
+    "José Ricardo",
+    "Joseildo Ramos",
+    "Leo de Brito",
+    "Leonardo Monteiro",
+    "Luiza Erundina",
+    "Márcio Macêdo",
+    "Marcon",
+    "Maria do Rosário",
+    "Nilto Tatto",
+    "Orlando Silva",
+    "Padre João",
+    "Patrus Ananias",
+    "Paulo Guedes",
+    "Paulo Pimenta",
+    "Paulo Teixeira",
+    "Pedro Uczai",
+    "Reginaldo Lopes",
+    "Rejane Dias",
+    "Rogério Correia",
+    "Rubens Pereira Júnior",
+    "Talíria Petrone",
+    "Túlio Gadêlha",
+    "Valmir Assunção",
+    "Vicentinho",
+    "Vivi Reis",
+    "Wolney Queiroz",
+    "Zeca Dirceu"
+   ],
+   "data_apresentacao": "2022-07-06",
+   "casa_inicial": "Câmara",
+   "temas": [
+    "Cidades e Desenvolvimento Urbano",
+    "Direitos Humanos e Minorias",
+    "Saúde"
+   ],
+   "situacao": {
+    "descricao": "Pronta para Pauta",
+    "data": "2026-12-07",
+    "casa": "Câmara",
+    "norma": null
+   },
+   "url_camara": "https://www.camara.leg.br/propostas-legislativas/2331573",
+   "url_senado": null,
+   "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2195518",
+   "votacoes": []
+  },
   "PL 1969/2022": {
    "chave": "PL 1969/2022",
    "slug": "pl-1969-2022",
@@ -12117,6 +12524,92 @@
     }
    ]
   },
+  "PL 1993/2021": {
+   "chave": "PL 1993/2021",
+   "slug": "pl-1993-2021",
+   "sigla": "PL",
+   "numero": 1993,
+   "ano": 2021,
+   "tipo": "Projeto de Lei",
+   "ementa": "Altera a Lei nº 13.426, de 30 de março de 2017, para dispor sobre método de esterilização de caninos e felinos domésticos de vida livre.",
+   "apelido": null,
+   "autores": [
+    "Marx Beltrão"
+   ],
+   "data_apresentacao": "2021-05-28",
+   "casa_inicial": "Câmara",
+   "temas": [
+    "Meio Ambiente e Desenvolvimento Sustentável"
+   ],
+   "situacao": {
+    "descricao": "Tramitando em Conjunto",
+    "data": "2026-12-08",
+    "casa": "Câmara",
+    "norma": null
+   },
+   "url_camara": "https://www.camara.leg.br/propostas-legislativas/2285123",
+   "url_senado": null,
+   "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2020262",
+   "votacoes": []
+  },
+  "PL 2374/2023": {
+   "chave": "PL 2374/2023",
+   "slug": "pl-2374-2023",
+   "sigla": "PL",
+   "numero": 2374,
+   "ano": 2023,
+   "tipo": "Projeto de Lei",
+   "ementa": "Altera a Lei n.º 11.947, de 16 de junho de 2009 e a Lei n.º 14.113, de 25 de dezembro de 2020 de modo a assegurar que haja a inclusão das escolas comunitárias e o repasse direto dos recursos do Programa Nacional de Alimentação Escolar – PNAE e do Programa Dinheiro Direto na Escola – PDDE, e dá outras providências.",
+   "apelido": null,
+   "autores": [
+    "Duarte"
+   ],
+   "data_apresentacao": "2023-05-05",
+   "casa_inicial": "Câmara",
+   "temas": [
+    "Educação",
+    "Finanças Públicas e Orçamento"
+   ],
+   "situacao": {
+    "descricao": "Pronta para Pauta",
+    "data": "2026-11-24",
+    "casa": "Câmara",
+    "norma": null
+   },
+   "url_camara": "https://www.camara.leg.br/propostas-legislativas/2360367",
+   "url_senado": null,
+   "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2268837",
+   "votacoes": []
+  },
+  "PL 2427/2026": {
+   "chave": "PL 2427/2026",
+   "slug": "pl-2427-2026",
+   "sigla": "PL",
+   "numero": 2427,
+   "ano": 2026,
+   "tipo": "Projeto de Lei",
+   "ementa": "Dispõe sobre a possibilidade dos fundos constitucionais de que trata o art. 159, inciso I, alínea c da Constituição Federal, e do Fundo de Desenvolvimento do Nordeste (FDNE), instituído pela Medida Provisória 2.156-5, de 24 de agosto de 2001, oferecerem garantias a operações de crédito voltadas à execução de projetos estruturantes.",
+   "apelido": null,
+   "autores": [
+    "Pedro Lucas Fernandes"
+   ],
+   "data_apresentacao": "2026-05-18",
+   "casa_inicial": "Câmara",
+   "temas": [
+    "Economia",
+    "Finanças Públicas e Orçamento"
+   ],
+   "situacao": {
+    "descricao": "Pronta para Pauta",
+    "data": "2026-12-04",
+    "casa": "Câmara",
+    "norma": null
+   },
+   "url_camara": "https://www.camara.leg.br/propostas-legislativas/2625306",
+   "url_senado": null,
+   "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3131334",
+   "votacoes": []
+  },
   "PL 2475/2025": {
    "chave": "PL 2475/2025",
    "slug": "pl-2475-2025",
@@ -12175,6 +12668,92 @@
      "votos": []
     }
    ]
+  },
+  "PL 2493/2026": {
+   "chave": "PL 2493/2026",
+   "slug": "pl-2493-2026",
+   "sigla": "PL",
+   "numero": 2493,
+   "ano": 2026,
+   "tipo": "Projeto de Lei",
+   "ementa": "Tipifica o crime de “indução, instigação e auxílio ao suicídio no contexto de violência doméstica",
+   "apelido": null,
+   "autores": [
+    "Maria do Rosário"
+   ],
+   "data_apresentacao": "2026-05-20",
+   "casa_inicial": "Câmara",
+   "temas": [
+    "Direito Penal e Processual Penal",
+    "Direitos Humanos e Minorias"
+   ],
+   "situacao": {
+    "descricao": "Pronta para Pauta",
+    "data": "2026-12-07",
+    "casa": "Câmara",
+    "norma": null
+   },
+   "url_camara": "https://www.camara.leg.br/propostas-legislativas/2626137",
+   "url_senado": null,
+   "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3132976",
+   "votacoes": []
+  },
+  "PL 2500/2025": {
+   "chave": "PL 2500/2025",
+   "slug": "pl-2500-2025",
+   "sigla": "PL",
+   "numero": 2500,
+   "ano": 2025,
+   "tipo": "Projeto de Lei",
+   "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 – Código Penal, e a Lei nº 7.210, de 11 de julho de 1984 – Lei de Execução Penal, para endurecer os requisitos de progressão de regime e livramento condicional de reincidentes em crimes patrimoniais praticados com violência ou grave ameaça à pessoa.",
+   "apelido": null,
+   "autores": [
+    "Capitão Alden"
+   ],
+   "data_apresentacao": "2025-05-22",
+   "casa_inicial": "Câmara",
+   "temas": [
+    "Defesa e Segurança",
+    "Direito Penal e Processual Penal"
+   ],
+   "situacao": {
+    "descricao": "Pronta para Pauta",
+    "data": "2026-12-08",
+    "casa": "Câmara",
+    "norma": null
+   },
+   "url_camara": "https://www.camara.leg.br/propostas-legislativas/2515664",
+   "url_senado": null,
+   "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2916635",
+   "votacoes": []
+  },
+  "PL 2525/2023": {
+   "chave": "PL 2525/2023",
+   "slug": "pl-2525-2023",
+   "sigla": "PL",
+   "numero": 2525,
+   "ano": 2023,
+   "tipo": "Projeto de Lei",
+   "ementa": "Institui a Política de Convivência com a Seca Nordestina.",
+   "apelido": null,
+   "autores": [
+    "Iza Arruda"
+   ],
+   "data_apresentacao": "2023-05-11",
+   "casa_inicial": "Câmara",
+   "temas": [
+    "Meio Ambiente e Desenvolvimento Sustentável"
+   ],
+   "situacao": {
+    "descricao": "Pronta para Pauta",
+    "data": "2026-12-08",
+    "casa": "Câmara",
+    "norma": null
+   },
+   "url_camara": "https://www.camara.leg.br/propostas-legislativas/2361928",
+   "url_senado": null,
+   "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2271571",
+   "votacoes": []
   },
   "PL 2559/2022": {
    "chave": "PL 2559/2022",
@@ -12287,6 +12866,63 @@
      "votos": []
     }
    ]
+  },
+  "PL 2611/2021": {
+   "chave": "PL 2611/2021",
+   "slug": "pl-2611-2021",
+   "sigla": "PL",
+   "numero": 2611,
+   "ano": 2021,
+   "tipo": "Projeto de Lei",
+   "ementa": "Institui o Dia Nacional do Nascituro e de Conscientização sobre os Riscos do Aborto, a ser comemorado, anualmente, em 8 de outubro.",
+   "apelido": null,
+   "autores": [
+    "Poder Executivo"
+   ],
+   "data_apresentacao": "2021-08-02",
+   "casa_inicial": "Câmara",
+   "temas": [
+    "Homenagens e Datas Comemorativas"
+   ],
+   "situacao": {
+    "descricao": "Aguardando Designação de Relator(a)",
+    "data": "2026-12-08",
+    "casa": "Câmara",
+    "norma": null
+   },
+   "url_camara": "https://www.camara.leg.br/propostas-legislativas/2291805",
+   "url_senado": null,
+   "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2048888",
+   "votacoes": []
+  },
+  "PL 2616/2024": {
+   "chave": "PL 2616/2024",
+   "slug": "pl-2616-2024",
+   "sigla": "PL",
+   "numero": 2616,
+   "ano": 2024,
+   "tipo": "Projeto de Lei",
+   "ementa": "Altera o art. 127 da Lei nº 7.210, de 11 de julho de 1984 – Lei de Execução Penal, para dispor sobre a perda dos dias remidos.",
+   "apelido": null,
+   "autores": [
+    "Kim Kataguiri"
+   ],
+   "data_apresentacao": "2024-06-27",
+   "casa_inicial": "Câmara",
+   "temas": [
+    "Direito Penal e Processual Penal",
+    "Direitos Humanos e Minorias"
+   ],
+   "situacao": {
+    "descricao": "Pronta para Pauta",
+    "data": "2026-12-04",
+    "casa": "Câmara",
+    "norma": null
+   },
+   "url_camara": "https://www.camara.leg.br/propostas-legislativas/2443767",
+   "url_senado": null,
+   "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2443437",
+   "votacoes": []
   },
   "PL 2632/2026": {
    "chave": "PL 2632/2026",
@@ -12638,7 +13274,7 @@
    ],
    "situacao": {
     "descricao": "Transformado em Norma Jurídica",
-    "data": "2026-12-02",
+    "data": "2026-12-08",
     "casa": "Câmara",
     "norma": "Lei nº 15.558 de 27/11/2026"
    },
@@ -12659,6 +13295,34 @@
      "votos": []
     }
    ]
+  },
+  "PL 294/2015": {
+   "chave": "PL 294/2015",
+   "slug": "pl-294-2015",
+   "sigla": "PL",
+   "numero": 294,
+   "ano": 2015,
+   "tipo": "Projeto de Lei",
+   "ementa": "Altera as Leis nos 8.212 e 8.213, ambas de 24 de julho de 1991, que dispõem sobre os Planos de Custeio e de Benefícios da Previdência Social, para incluir o ministro de confissão religiosa de matriz africana como segurado individual.",
+   "apelido": null,
+   "autores": [
+    "Valmir Assunção"
+   ],
+   "data_apresentacao": "2015-02-10",
+   "casa_inicial": "Câmara",
+   "temas": [
+    "Previdência e Assistência Social"
+   ],
+   "situacao": {
+    "descricao": "Pronta para Pauta",
+    "data": "2026-12-04",
+    "casa": "Câmara",
+    "norma": null
+   },
+   "url_camara": "https://www.camara.leg.br/propostas-legislativas/946429",
+   "url_senado": null,
+   "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1299646",
+   "votacoes": []
   },
   "PL 3099/2019": {
    "chave": "PL 3099/2019",
@@ -12712,6 +13376,36 @@
      "votos": []
     }
    ]
+  },
+  "PL 3269/2025": {
+   "chave": "PL 3269/2025",
+   "slug": "pl-3269-2025",
+   "sigla": "PL",
+   "numero": 3269,
+   "ano": 2025,
+   "tipo": "Projeto de Lei",
+   "ementa": "Altera a Lei nº 9.503, de 23 de setembro de 1997, Código de Trânsito Brasileiro, e o Decreto-Lei nº 5.452, de 1º de maio de 1943, Consolidação das Leis do Trabalho, para dispor sobre o tempo de descanso dos motoristas profissionais e para estabelecer novo meio de aferição dos tempos de direção.",
+   "apelido": null,
+   "autores": [
+    "Cobalchini"
+   ],
+   "data_apresentacao": "2025-07-07",
+   "casa_inicial": "Câmara",
+   "temas": [
+    "Cidades e Desenvolvimento Urbano",
+    "Trabalho e Emprego",
+    "Viação, Transporte e Mobilidade"
+   ],
+   "situacao": {
+    "descricao": "Aguardando Parecer",
+    "data": "2026-04-14",
+    "casa": "Câmara",
+    "norma": null
+   },
+   "url_camara": "https://www.camara.leg.br/propostas-legislativas/2532444",
+   "url_senado": null,
+   "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2949974",
+   "votacoes": []
   },
   "PL 3402/2026": {
    "chave": "PL 3402/2026",
@@ -15716,6 +16410,99 @@
     }
    ]
   },
+  "PL 3485/2024": {
+   "chave": "PL 3485/2024",
+   "slug": "pl-3485-2024",
+   "sigla": "PL",
+   "numero": 3485,
+   "ano": 2024,
+   "tipo": "Projeto de Lei",
+   "ementa": "Cria e regulamenta a profissão de Brigadista Florestal.",
+   "apelido": null,
+   "autores": [
+    "Célia Xakriabá",
+    "Weliton Prado"
+   ],
+   "data_apresentacao": "2024-09-09",
+   "casa_inicial": "Câmara",
+   "temas": [
+    "Defesa e Segurança",
+    "Meio Ambiente e Desenvolvimento Sustentável",
+    "Trabalho e Emprego"
+   ],
+   "situacao": {
+    "descricao": "Pronta para Pauta",
+    "data": "2026-12-08",
+    "casa": "Câmara",
+    "norma": null
+   },
+   "url_camara": "https://www.camara.leg.br/propostas-legislativas/2457270",
+   "url_senado": null,
+   "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2474145",
+   "votacoes": []
+  },
+  "PL 3492/2019": {
+   "chave": "PL 3492/2019",
+   "slug": "pl-3492-2019",
+   "sigla": "PL",
+   "numero": 3492,
+   "ano": 2019,
+   "tipo": "Projeto de Lei",
+   "ementa": "Altera os arts. 75, 121 e 129 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para prever o homicídio e lesão corporal de criança e adolescente como circunstância qualificadora do crime de homicídio e da lesão corporal e o art. 1º da Lei nº 8.072, de 25 de julho de 1990, para incluir o homicídio contra criança e adolescente e para impor ideologia de gênero no rol dos crimes hediondos.",
+   "apelido": null,
+   "autores": [
+    "Bia Kicis",
+    "Carla Zambelli",
+    "Eduardo Bolsonaro",
+    "Ottaci Nascimento"
+   ],
+   "data_apresentacao": "2019-06-12",
+   "casa_inicial": "Câmara",
+   "temas": [
+    "Direito Penal e Processual Penal",
+    "Direitos Humanos e Minorias"
+   ],
+   "situacao": {
+    "descricao": "Pronta para Pauta",
+    "data": "2023-09-20",
+    "casa": "Câmara",
+    "norma": null
+   },
+   "url_camara": "https://www.camara.leg.br/propostas-legislativas/2207768",
+   "url_senado": null,
+   "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1763923",
+   "votacoes": []
+  },
+  "PL 3716/2026": {
+   "chave": "PL 3716/2026",
+   "slug": "pl-3716-2026",
+   "sigla": "PL",
+   "numero": 3716,
+   "ano": 2026,
+   "tipo": "Projeto de Lei",
+   "ementa": "Revoga dispositivo da Lei nº 10.848, de 15 de março de 2004.",
+   "apelido": null,
+   "autores": [
+    "Arnaldo Jardim"
+   ],
+   "data_apresentacao": "2026-07-15",
+   "casa_inicial": "Câmara",
+   "temas": [
+    "Energia, Recursos Hídricos e Minerais",
+    "Finanças Públicas e Orçamento",
+    "Administração Pública"
+   ],
+   "situacao": {
+    "descricao": "Pronta para Pauta",
+    "data": "2026-12-04",
+    "casa": "Câmara",
+    "norma": null
+   },
+   "url_camara": "https://www.camara.leg.br/propostas-legislativas/2639692",
+   "url_senado": null,
+   "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3162743",
+   "votacoes": []
+  },
   "PL 3965/2024": {
    "chave": "PL 3965/2024",
    "slug": "pl-3965-2024",
@@ -15736,8 +16523,8 @@
     "Trabalho e Emprego"
    ],
    "situacao": {
-    "descricao": "Aguardando Autógrafos na Mesa",
-    "data": "2026-12-03",
+    "descricao": "Aguardando Apreciação pelo Senado Federal",
+    "data": "2026-12-08",
     "casa": "Câmara",
     "norma": null
    },
@@ -15906,6 +16693,35 @@
     }
    ]
   },
+  "PL 4309/2021": {
+   "chave": "PL 4309/2021",
+   "slug": "pl-4309-2021",
+   "sigla": "PL",
+   "numero": 4309,
+   "ano": 2021,
+   "tipo": "Projeto de Lei",
+   "ementa": "Institui a Política Nacional de Arborização Urbana, cria o Sistema Nacional de Informações sobre Arborização Urbana, e dá outras providências.",
+   "apelido": null,
+   "autores": [
+    "Rodrigo Agostinho"
+   ],
+   "data_apresentacao": "2021-12-06",
+   "casa_inicial": "Câmara",
+   "temas": [
+    "Cidades e Desenvolvimento Urbano",
+    "Meio Ambiente e Desenvolvimento Sustentável"
+   ],
+   "situacao": {
+    "descricao": "Pronta para Pauta",
+    "data": "2026-12-03",
+    "casa": "Câmara",
+    "norma": null
+   },
+   "url_camara": "https://www.camara.leg.br/propostas-legislativas/2310535",
+   "url_senado": null,
+   "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2118405",
+   "votacoes": []
+  },
   "PL 4480/2025": {
    "chave": "PL 4480/2025",
    "slug": "pl-4480-2025",
@@ -15960,6 +16776,35 @@
      "votos": []
     }
    ]
+  },
+  "PL 4558/2019": {
+   "chave": "PL 4558/2019",
+   "slug": "pl-4558-2019",
+   "sigla": "PL",
+   "numero": 4558,
+   "ano": 2019,
+   "tipo": "Projeto de Lei",
+   "ementa": "Declara direitos das pessoas portadoras de sequelas graves advindas de queimaduras e dá outras providências.\r\n\r\nNOVA EMENTA: Dispõe sobre a atenção e os direitos das pessoas vitimadas por queimaduras.",
+   "apelido": null,
+   "autores": [
+    "Marreca Filho"
+   ],
+   "data_apresentacao": "2019-08-19",
+   "casa_inicial": "Câmara",
+   "temas": [
+    "Direitos Humanos e Minorias",
+    "Saúde"
+   ],
+   "situacao": {
+    "descricao": "Recebimento - Relator(a)",
+    "data": "2026-12-04",
+    "casa": "Câmara",
+    "norma": null
+   },
+   "url_camara": "https://www.camara.leg.br/propostas-legislativas/2215994",
+   "url_senado": "https://www25.senado.leg.br/web/atividade/materias/-/materia/159375",
+   "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1792898",
+   "votacoes": []
   },
   "PL 464/2026": {
    "chave": "PL 464/2026",
@@ -22793,6 +23638,63 @@
     }
    ]
   },
+  "PL 4734/2024": {
+   "chave": "PL 4734/2024",
+   "slug": "pl-4734-2024",
+   "sigla": "PL",
+   "numero": 4734,
+   "ano": 2024,
+   "tipo": "Projeto de Lei",
+   "ementa": "Altera a Lei nº 8.078, de 11 de setembro de 1990 (Código de Defesa do Consumidor), para dispor sobre opção de cancelamento imediato em contratos de adesão com renovação automática.",
+   "apelido": null,
+   "autores": [
+    "Adriana Ventura"
+   ],
+   "data_apresentacao": "2024-12-06",
+   "casa_inicial": "Câmara",
+   "temas": [
+    "Direito e Defesa do Consumidor"
+   ],
+   "situacao": {
+    "descricao": "Pronta para Pauta",
+    "data": "2026-12-04",
+    "casa": "Câmara",
+    "norma": null
+   },
+   "url_camara": "https://www.camara.leg.br/propostas-legislativas/2476625",
+   "url_senado": null,
+   "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2835637",
+   "votacoes": []
+  },
+  "PL 4754/2024": {
+   "chave": "PL 4754/2024",
+   "slug": "pl-4754-2024",
+   "sigla": "PL",
+   "numero": 4754,
+   "ano": 2024,
+   "tipo": "Projeto de Lei",
+   "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 – Código Penal, para prever a perda automática de cargo, função pública ou mandato eletivo em caso de condenação por estupro de vulnerável.",
+   "apelido": null,
+   "autores": [
+    "Cabo Gilberto Silva"
+   ],
+   "data_apresentacao": "2024-12-09",
+   "casa_inicial": "Câmara",
+   "temas": [
+    "Administração Pública",
+    "Direito Penal e Processual Penal"
+   ],
+   "situacao": {
+    "descricao": "Pronta para Pauta",
+    "data": "2026-12-04",
+    "casa": "Câmara",
+    "norma": null
+   },
+   "url_camara": "https://www.camara.leg.br/propostas-legislativas/2476909",
+   "url_senado": null,
+   "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2836245",
+   "votacoes": []
+  },
   "PL 479/2015": {
    "chave": "PL 479/2015",
    "slug": "pl-479-2015",
@@ -22846,6 +23748,35 @@
      "votos": []
     }
    ]
+  },
+  "PL 4794/2020": {
+   "chave": "PL 4794/2020",
+   "slug": "pl-4794-2020",
+   "sigla": "PL",
+   "numero": 4794,
+   "ano": 2020,
+   "tipo": "Projeto de Lei",
+   "ementa": "Dispõe, no âmbito federal, sobre a conversão de multa ambiental em serviços de preservação, de melhoria e de recuperação da qualidade do meio ambiente.",
+   "apelido": null,
+   "autores": [
+    "Senado Federal - Soraya Thronicke"
+   ],
+   "data_apresentacao": "2020-10-01",
+   "casa_inicial": "Senado",
+   "temas": [
+    "Meio Ambiente e Desenvolvimento Sustentável",
+    "Administração Pública"
+   ],
+   "situacao": {
+    "descricao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
+    "data": "2026-12-08",
+    "casa": "Câmara",
+    "norma": null
+   },
+   "url_camara": "https://www.camara.leg.br/propostas-legislativas/2646595",
+   "url_senado": "https://www25.senado.leg.br/web/atividade/materias/-/materia/145013",
+   "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3180869",
+   "votacoes": []
   },
   "PL 4887/2023": {
    "chave": "PL 4887/2023",
@@ -26057,6 +26988,35 @@
     }
    ]
   },
+  "PL 5049/2025": {
+   "chave": "PL 5049/2025",
+   "slug": "pl-5049-2025",
+   "sigla": "PL",
+   "numero": 5049,
+   "ano": 2025,
+   "tipo": "Projeto de Lei",
+   "ementa": "Institui o Dia Nacional das Mulheres no Setor Marítimo",
+   "apelido": null,
+   "autores": [
+    "Jandira Feghali"
+   ],
+   "data_apresentacao": "2025-10-08",
+   "casa_inicial": "Câmara",
+   "temas": [
+    "Direitos Humanos e Minorias",
+    "Homenagens e Datas Comemorativas"
+   ],
+   "situacao": {
+    "descricao": "Aguardando Designação de Relator(a)",
+    "data": "2026-12-03",
+    "casa": "Câmara",
+    "norma": null
+   },
+   "url_camara": "https://www.camara.leg.br/propostas-legislativas/2570117",
+   "url_senado": null,
+   "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3017982",
+   "votacoes": []
+  },
   "PL 5072/2026": {
    "chave": "PL 5072/2026",
    "slug": "pl-5072-2026",
@@ -26176,6 +27136,152 @@
     }
    ]
   },
+  "PL 5294/2025": {
+   "chave": "PL 5294/2025",
+   "slug": "pl-5294-2025",
+   "sigla": "PL",
+   "numero": 5294,
+   "ano": 2025,
+   "tipo": "Projeto de Lei",
+   "ementa": "Institui a Política Nacional de Tecnologia e Inovação Social, define suas diretrizes e objetivos, estabelece atribuições para instituições de ciência e tecnologia, cria o Comitê Técnico de Avaliação de Conformidade, disciplina mecanismos de compras públicas e o regime de propriedade intelectual, e dá outras providências.",
+   "apelido": null,
+   "autores": [
+    "Jandira Feghali"
+   ],
+   "data_apresentacao": "2025-10-21",
+   "casa_inicial": "Câmara",
+   "temas": [
+    "Agricultura, Pecuária, Pesca e Extrativismo",
+    "Ciência, Tecnologia e Inovação",
+    "Previdência e Assistência Social"
+   ],
+   "situacao": {
+    "descricao": "Aguardando Designação de Relator(a)",
+    "data": "2026-11-25",
+    "casa": "Câmara",
+    "norma": null
+   },
+   "url_camara": "https://www.camara.leg.br/propostas-legislativas/2573623",
+   "url_senado": null,
+   "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3025402",
+   "votacoes": []
+  },
+  "PL 5325/2026": {
+   "chave": "PL 5325/2026",
+   "slug": "pl-5325-2026",
+   "sigla": "PL",
+   "numero": 5325,
+   "ano": 2026,
+   "tipo": "Projeto de Lei",
+   "ementa": "Altera o art. 149-A do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 – Código Penal, para tornar crime o aliciamento ou recrutamento de pessoa com a finalidade de combate em conflito armado.",
+   "apelido": null,
+   "autores": [
+    "Augusto Coutinho"
+   ],
+   "data_apresentacao": "2026-09-09",
+   "casa_inicial": "Câmara",
+   "temas": [
+    "Direito Penal e Processual Penal",
+    "Defesa e Segurança",
+    "Direitos Humanos e Minorias"
+   ],
+   "situacao": {
+    "descricao": "Aguardando Designação de Relator(a)",
+    "data": "2026-12-08",
+    "casa": "Câmara",
+    "norma": null
+   },
+   "url_camara": "https://www.camara.leg.br/propostas-legislativas/2646260",
+   "url_senado": null,
+   "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3179262",
+   "votacoes": []
+  },
+  "PL 5430/2025": {
+   "chave": "PL 5430/2025",
+   "slug": "pl-5430-2025",
+   "sigla": "PL",
+   "numero": 5430,
+   "ano": 2025,
+   "tipo": "Projeto de Lei",
+   "ementa": "Institui a campanha “Setembro Dourado”, com o objetivo de conscientizar a população a respeito do câncer infantojuvenil.",
+   "apelido": null,
+   "autores": [
+    "Silvia Cristina"
+   ],
+   "data_apresentacao": "2025-10-27",
+   "casa_inicial": "Câmara",
+   "temas": [
+    "Direitos Humanos e Minorias",
+    "Saúde"
+   ],
+   "situacao": {
+    "descricao": "Pronta para Pauta",
+    "data": "2026-11-23",
+    "casa": "Câmara",
+    "norma": null
+   },
+   "url_camara": "https://www.camara.leg.br/propostas-legislativas/2577143",
+   "url_senado": null,
+   "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3031186",
+   "votacoes": []
+  },
+  "PL 5478/2025": {
+   "chave": "PL 5478/2025",
+   "slug": "pl-5478-2025",
+   "sigla": "PL",
+   "numero": 5478,
+   "ano": 2025,
+   "tipo": "Projeto de Lei",
+   "ementa": "Institui a Política Nacional de Diagnóstico Laboratorial (PNDL), estabelece diretrizes para sua implementação no Sistema Único de Saúde (SUS) e dá outras providências.",
+   "apelido": null,
+   "autores": [
+    "Pedro Westphalen"
+   ],
+   "data_apresentacao": "2025-10-29",
+   "casa_inicial": "Câmara",
+   "temas": [
+    "Saúde"
+   ],
+   "situacao": {
+    "descricao": "Pronta para Pauta",
+    "data": "2026-12-08",
+    "casa": "Câmara",
+    "norma": null
+   },
+   "url_camara": "https://www.camara.leg.br/propostas-legislativas/2578689",
+   "url_senado": null,
+   "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3033767",
+   "votacoes": []
+  },
+  "PL 5538/2026": {
+   "chave": "PL 5538/2026",
+   "slug": "pl-5538-2026",
+   "sigla": "PL",
+   "numero": 5538,
+   "ano": 2026,
+   "tipo": "Projeto de Lei",
+   "ementa": "Altera a Lei nº 12.764, de 27 de dezembro de 2012, para dispor sobre a inclusão no trabalho, a atenção à saúde mental e a prevenção do suicídio de pessoas com transtorno do espectro autista na adolescência e na vida adulta (Lei Fernanda Fialho).",
+   "apelido": null,
+   "autores": [
+    "Aureo Ribeiro"
+   ],
+   "data_apresentacao": "2026-10-09",
+   "casa_inicial": "Câmara",
+   "temas": [
+    "Direitos Humanos e Minorias",
+    "Trabalho e Emprego"
+   ],
+   "situacao": {
+    "descricao": "Aguardando Encaminhamento",
+    "data": "2026-12-03",
+    "casa": "Câmara",
+    "norma": null
+   },
+   "url_camara": "https://www.camara.leg.br/propostas-legislativas/2647400",
+   "url_senado": null,
+   "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3183407",
+   "votacoes": []
+  },
   "PL 5542/2026": {
    "chave": "PL 5542/2026",
    "slug": "pl-5542-2026",
@@ -26286,6 +27392,64 @@
     }
    ]
   },
+  "PL 573/2024": {
+   "chave": "PL 573/2024",
+   "slug": "pl-573-2024",
+   "sigla": "PL",
+   "numero": 573,
+   "ano": 2024,
+   "tipo": "Projeto de Lei",
+   "ementa": "Autoriza a destinação de recursos oriundos de sites, redes sociais e plataformas digitais de entes públicos aos Fundos de Cultura.",
+   "apelido": null,
+   "autores": [
+    "Aureo Ribeiro"
+   ],
+   "data_apresentacao": "2024-03-05",
+   "casa_inicial": "Câmara",
+   "temas": [
+    "Arte, Cultura e Religião",
+    "Finanças Públicas e Orçamento"
+   ],
+   "situacao": {
+    "descricao": "Pronta para Pauta",
+    "data": "2026-12-03",
+    "casa": "Câmara",
+    "norma": null
+   },
+   "url_camara": "https://www.camara.leg.br/propostas-legislativas/2419334",
+   "url_senado": null,
+   "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2391589",
+   "votacoes": []
+  },
+  "PL 5742/2026": {
+   "chave": "PL 5742/2026",
+   "slug": "pl-5742-2026",
+   "sigla": "PL",
+   "numero": 5742,
+   "ano": 2026,
+   "tipo": "Projeto de Lei",
+   "ementa": "Dispõe sobre medidas tributárias e aduaneiras referentes à realização da Copa do Mundo Feminina da Fédération Internationale de Football Association – FIFA 2027 na República Federativa do Brasil.",
+   "apelido": null,
+   "autores": [
+    "Poder Executivo"
+   ],
+   "data_apresentacao": "2026-11-03",
+   "casa_inicial": "Câmara",
+   "temas": [
+    "Finanças Públicas e Orçamento",
+    "Esporte e Lazer"
+   ],
+   "situacao": {
+    "descricao": "Encerramentos",
+    "data": "2026-12-04",
+    "casa": "Câmara",
+    "norma": null
+   },
+   "url_camara": "https://www.camara.leg.br/propostas-legislativas/2650051",
+   "url_senado": null,
+   "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3188506",
+   "votacoes": []
+  },
   "PL 5807/2025": {
    "chave": "PL 5807/2025",
    "slug": "pl-5807-2025",
@@ -26316,6 +27480,34 @@
    "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=518137",
    "votacoes": []
   },
+  "PL 5875/2013": {
+   "chave": "PL 5875/2013",
+   "slug": "pl-5875-2013",
+   "sigla": "PL",
+   "numero": 5875,
+   "ano": 2013,
+   "tipo": "Projeto de Lei",
+   "ementa": "Acrescenta art. 47-A à Lei nº 8.080, de 19 de setembro de 1990, para determinar a criação do cartão de identificação do usuário do Sistema Único de Saúde (SUS).",
+   "apelido": null,
+   "autores": [
+    "Senado Federal - Renan Calheiros"
+   ],
+   "data_apresentacao": "2013-07-02",
+   "casa_inicial": "Câmara",
+   "temas": [
+    "Saúde"
+   ],
+   "situacao": {
+    "descricao": "Pronta para Pauta",
+    "data": "2026-12-08",
+    "casa": "Câmara",
+    "norma": null
+   },
+   "url_camara": "https://www.camara.leg.br/propostas-legislativas/582806",
+   "url_senado": null,
+   "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1104986",
+   "votacoes": []
+  },
   "PL 6047/2026": {
    "chave": "PL 6047/2026",
    "slug": "pl-6047-2026",
@@ -26342,6 +27534,116 @@
    "url_camara": null,
    "url_senado": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176660",
    "url_inteiro_teor": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/35215a7c-98a9-459c-a30b-604d04911585",
+   "votacoes": []
+  },
+  "PL 6059/2026": {
+   "chave": "PL 6059/2026",
+   "slug": "pl-6059-2026",
+   "sigla": "PL",
+   "numero": 6059,
+   "ano": 2026,
+   "tipo": "Projeto de Lei",
+   "ementa": "Dispõe sobre medidas de prevenção e segurança para a prática de atividades físicas em academias de ginástica, centros de treinamento físico e estabelecimentos similares.",
+   "apelido": null,
+   "autores": [
+    "Átila Lira"
+   ],
+   "data_apresentacao": "2026-12-02",
+   "casa_inicial": "Câmara",
+   "temas": [
+    "Saúde",
+    "Esporte e Lazer"
+   ],
+   "situacao": {
+    "descricao": "Aguardando Autorização do Despacho",
+    "data": "2026-12-02",
+    "casa": "Câmara",
+    "norma": null
+   },
+   "url_camara": "https://www.camara.leg.br/propostas-legislativas/2661182",
+   "url_senado": null,
+   "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3208346",
+   "votacoes": []
+  },
+  "PL 6063/2026": {
+   "chave": "PL 6063/2026",
+   "slug": "pl-6063-2026",
+   "sigla": "PL",
+   "numero": 6063,
+   "ano": 2026,
+   "tipo": "Projeto de Lei",
+   "ementa": "Altera o art. 40 da Lei nº 9.096, de 19 de setembro de 1995, para determinar a consignação da previsão orçamentária do Fundo Partidário no Anexo do Poder Executivo.",
+   "apelido": null,
+   "autores": [
+    "Augusto Coutinho"
+   ],
+   "data_apresentacao": "2026-12-02",
+   "casa_inicial": "Câmara",
+   "temas": [
+    "Política, Partidos e Eleições",
+    "Finanças Públicas e Orçamento"
+   ],
+   "situacao": {
+    "descricao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
+    "data": "2026-12-02",
+    "casa": "Câmara",
+    "norma": null
+   },
+   "url_camara": "https://www.camara.leg.br/propostas-legislativas/2661298",
+   "url_senado": null,
+   "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3208619",
+   "votacoes": []
+  },
+  "PL 6147/2026": {
+   "chave": "PL 6147/2026",
+   "slug": "pl-6147-2026",
+   "sigla": "PL",
+   "numero": 6147,
+   "ano": 2026,
+   "tipo": "Projeto de Lei",
+   "ementa": "Altera o Decreto-Lei n.º 2.848, de 7 de dezembro de 1940 (Código Penal), para incluir o uso de capacete de motociclista que dificulte a identificação do agente como causa especial de aumento de pena no crime de roubo.",
+   "apelido": null,
+   "autores": [
+    "Marcos Pereira"
+   ],
+   "data_apresentacao": "2026-12-07",
+   "casa_inicial": "Câmara",
+   "temas": [],
+   "situacao": {
+    "descricao": "Aguardando Autorização do Despacho",
+    "data": "2026-12-08",
+    "casa": "Câmara",
+    "norma": null
+   },
+   "url_camara": "https://www.camara.leg.br/propostas-legislativas/2662557",
+   "url_senado": null,
+   "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3211125",
+   "votacoes": []
+  },
+  "PL 6155/2026": {
+   "chave": "PL 6155/2026",
+   "slug": "pl-6155-2026",
+   "sigla": "PL",
+   "numero": 6155,
+   "ano": 2026,
+   "tipo": "Projeto de Lei",
+   "ementa": "Institui a Contribuição de Intervenção no Domínio Econômico devida por agentes econômicos de grande porte da economia digital que realizam serviços digitais de exploração da atenção digital, intermediação digital de bens, serviços ou conteúdos ou exploração econômica de dados (CIDE-Digital), com fundamento no art. 149, caput e § 5º, da Constituição Federal, dispõe sobre o tratamento das diferenças temporárias oriundas de perdas relativas aos créditos inadimplidos, a que se refere o art. 6º da Lei nº 14.467, de 16 de novembro de 2022; e altera a legislação tributária.",
+   "apelido": null,
+   "autores": [
+    "Paulo Pimenta"
+   ],
+   "data_apresentacao": "2026-12-07",
+   "casa_inicial": "Câmara",
+   "temas": [],
+   "situacao": {
+    "descricao": "Aguardando Autorização do Despacho",
+    "data": "2026-12-08",
+    "casa": "Câmara",
+    "norma": null
+   },
+   "url_camara": "https://www.camara.leg.br/propostas-legislativas/2662639",
+   "url_senado": null,
+   "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3211371",
    "votacoes": []
   },
   "PL 6461/2019": {
@@ -26386,8 +27688,8 @@
     "Trabalho e Emprego"
    ],
    "situacao": {
-    "descricao": "Apresentação de Proposição",
-    "data": "2026-12-04",
+    "descricao": "Designação de Relator(a)",
+    "data": "2026-12-08",
     "casa": "Câmara",
     "norma": null
    },
@@ -27003,6 +28305,64 @@
     }
    ]
   },
+  "PL 6569/2025": {
+   "chave": "PL 6569/2025",
+   "slug": "pl-6569-2025",
+   "sigla": "PL",
+   "numero": 6569,
+   "ano": 2025,
+   "tipo": "Projeto de Lei",
+   "ementa": "Institui o Programa Nacional de Incentivo à Leitura na Primeira Infância – “Ler desde o Berço”",
+   "apelido": null,
+   "autores": [
+    "Duda Salabert"
+   ],
+   "data_apresentacao": "2025-12-18",
+   "casa_inicial": "Câmara",
+   "temas": [
+    "Educação"
+   ],
+   "situacao": {
+    "descricao": "Aguardando Designação de Relator(a)",
+    "data": "2026-12-02",
+    "casa": "Câmara",
+    "norma": null
+   },
+   "url_camara": "https://www.camara.leg.br/propostas-legislativas/2598581",
+   "url_senado": null,
+   "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3070725",
+   "votacoes": []
+  },
+  "PL 657/2025": {
+   "chave": "PL 657/2025",
+   "slug": "pl-657-2025",
+   "sigla": "PL",
+   "numero": 657,
+   "ano": 2025,
+   "tipo": "Projeto de Lei",
+   "ementa": "Altera a Lei nº 9.394, de 20 de dezembro de 1996, de diretrizes e bases da educação nacional (LDB), para dispensar a existência de diagnóstico clínico ou apresentação de laudo médico para educação especial.",
+   "apelido": null,
+   "autores": [
+    "Benes Leocádio"
+   ],
+   "data_apresentacao": "2025-02-25",
+   "casa_inicial": "Câmara",
+   "temas": [
+    "Direitos Humanos e Minorias",
+    "Educação",
+    "Saúde"
+   ],
+   "situacao": {
+    "descricao": "Aguardando Deliberação",
+    "data": "2026-12-07",
+    "casa": "Câmara",
+    "norma": null
+   },
+   "url_camara": "https://www.camara.leg.br/propostas-legislativas/2485273",
+   "url_senado": null,
+   "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2860488",
+   "votacoes": []
+  },
   "PL 7103/2014": {
    "chave": "PL 7103/2014",
    "slug": "pl-7103-2014",
@@ -27121,6 +28481,64 @@
     }
    ]
   },
+  "PL 8132/2014": {
+   "chave": "PL 8132/2014",
+   "slug": "pl-8132-2014",
+   "sigla": "PL",
+   "numero": 8132,
+   "ano": 2014,
+   "tipo": "Projeto de Lei",
+   "ementa": "Dispõe sobre a criação de 82 (oitenta e dois) cargos de Juiz de Tribunal Regional Federal; altera a composição quantitativa dos Tribunais Regionais Federais da 1ª, 2ª, 3ª, 4ª e 5ª Regiões; cria cargos de provimento efetivo e em comissão e funções comissionadas nos seus Quadros de Pessoal; e estabelece normas de funcionamento.",
+   "apelido": null,
+   "autores": [
+    "Superior Tribunal de Justiça"
+   ],
+   "data_apresentacao": "2014-11-20",
+   "casa_inicial": "Câmara",
+   "temas": [
+    "Administração Pública"
+   ],
+   "situacao": {
+    "descricao": "Pronta para Pauta",
+    "data": "2026-12-04",
+    "casa": "Câmara",
+    "norma": null
+   },
+   "url_camara": "https://www.camara.leg.br/propostas-legislativas/796251",
+   "url_senado": null,
+   "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1288100",
+   "votacoes": []
+  },
+  "PL 896/2023": {
+   "chave": "PL 896/2023",
+   "slug": "pl-896-2023",
+   "sigla": "PL",
+   "numero": 896,
+   "ano": 2023,
+   "tipo": "Projeto de Lei",
+   "ementa": "Altera a Lei nº 7.716, de 5 de janeiro de 1989, e o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para dispor sobre crimes praticados em razão de misoginia.",
+   "apelido": "PL da misoginia",
+   "autores": [
+    "Senado Federal - Ana Paula Lobato"
+   ],
+   "data_apresentacao": "2023-03-06",
+   "casa_inicial": "Senado",
+   "temas": [
+    "Direito e Justiça",
+    "Direito Penal e Processual Penal",
+    "Direitos Humanos e Minorias"
+   ],
+   "situacao": {
+    "descricao": "Pronta para Pauta",
+    "data": "2026-12-02",
+    "casa": "Câmara",
+    "norma": null
+   },
+   "url_camara": "https://www.camara.leg.br/propostas-legislativas/2612930",
+   "url_senado": "https://www25.senado.leg.br/web/atividade/materias/-/materia/156025",
+   "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3107208",
+   "votacoes": []
+  },
   "PLP 109/2025": {
    "chave": "PLP 109/2025",
    "slug": "plp-109-2025",
@@ -27144,10 +28562,10 @@
     "Energia, Recursos Hídricos e Minerais"
    ],
    "situacao": {
-    "descricao": "Remetida à sanção",
-    "data": "2026-11-16",
+    "descricao": "Transformada em norma jurídica",
+    "data": "2026-12-08",
     "casa": "Senado",
-    "norma": null
+    "norma": "Lei Complementar nº 241 de 07/12/2026"
    },
    "url_camara": "https://www.camara.leg.br/propostas-legislativas/2503998",
    "url_senado": "https://www25.senado.leg.br/web/atividade/materias/-/materia/173581",
@@ -27756,6 +29174,37 @@
      ]
     }
    ]
+  },
+  "PLP 131/2026": {
+   "chave": "PLP 131/2026",
+   "slug": "plp-131-2026",
+   "sigla": "PLP",
+   "numero": 131,
+   "ano": 2026,
+   "tipo": "Projeto de Lei Complementar",
+   "ementa": "Altera a Lei Complementar nº 214, de 16 de janeiro de 2025, para permitir a adesão ao regime de transição aplicável à alienação de imóvel decorrente de parcelamento do solo aos parcelamentos em relação aos quais haja contrato de parceria averbado na matrícula do imóvel.",
+   "apelido": null,
+   "autores": [
+    "Carlos Henrique Gaguim",
+    "Padovani"
+   ],
+   "data_apresentacao": "2026-05-12",
+   "casa_inicial": "Câmara",
+   "temas": [
+    "Cidades e Desenvolvimento Urbano",
+    "Direito Civil e Processual Civil",
+    "Finanças Públicas e Orçamento"
+   ],
+   "situacao": {
+    "descricao": "Pronta para Pauta",
+    "data": "2026-12-08",
+    "casa": "Câmara",
+    "norma": null
+   },
+   "url_camara": "https://www.camara.leg.br/propostas-legislativas/2623565",
+   "url_senado": null,
+   "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3127088",
+   "votacoes": []
   },
   "PLP 150/2022": {
    "chave": "PLP 150/2022",
@@ -33961,6 +35410,36 @@
      "votos": []
     }
    ]
+  },
+  "PLP 226/2025": {
+   "chave": "PLP 226/2025",
+   "slug": "plp-226-2025",
+   "sigla": "PLP",
+   "numero": 226,
+   "ano": 2025,
+   "tipo": "Projeto de Lei Complementar",
+   "ementa": "Altera a Lei Complementar n.º 210, de 25 de novembro de 2024, que dispõe sobre a proposição e a execução de emendas parlamentares na lei orçamentária anual; e dá outras providências.",
+   "apelido": null,
+   "autores": [
+    "Flávia Morais"
+   ],
+   "data_apresentacao": "2025-10-29",
+   "casa_inicial": "Câmara",
+   "temas": [
+    "Administração Pública",
+    "Finanças Públicas e Orçamento",
+    "Processo Legislativo e Atuação Parlamentar"
+   ],
+   "situacao": {
+    "descricao": "Pronta para Pauta",
+    "data": "2026-11-17",
+    "casa": "Câmara",
+    "norma": null
+   },
+   "url_camara": "https://www.camara.leg.br/propostas-legislativas/2579088",
+   "url_senado": null,
+   "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3034664",
+   "votacoes": []
   },
   "PLP 230/2025": {
    "chave": "PLP 230/2025",
@@ -68541,6 +70020,35 @@
      "votos": []
     }
    ]
+  },
+  "PRC 71/2025": {
+   "chave": "PRC 71/2025",
+   "slug": "prc-71-2025",
+   "sigla": "PRC",
+   "numero": 71,
+   "ano": 2025,
+   "tipo": "Projeto de Resolução de Alteração do Regimento e outros",
+   "ementa": "Cria a Bancada Cristã da Câmara dos Deputados e dá outras providências",
+   "apelido": null,
+   "autores": [
+    "Gilberto Nascimento",
+    "Luiz Gastão"
+   ],
+   "data_apresentacao": "2025-09-16",
+   "casa_inicial": "Câmara",
+   "temas": [
+    "Processo Legislativo e Atuação Parlamentar"
+   ],
+   "situacao": {
+    "descricao": "Pronta para Pauta",
+    "data": "2026-12-08",
+    "casa": "Câmara",
+    "norma": null
+   },
+   "url_camara": "https://www.camara.leg.br/propostas-legislativas/2561480",
+   "url_senado": null,
+   "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3001346",
+   "votacoes": []
   },
   "REC 1/2026": {
    "chave": "REC 1/2026",

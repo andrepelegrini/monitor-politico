@@ -123,6 +123,51 @@
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-11-18T17:56:57+00:00"
   },
+  "MSC 513/2026": {
+   "titulo": "Tratado internacional sobre patentes, recursos genéticos e conhecimentos tradicionais",
+   "o_que_muda": "O tratado obriga quem pede patente a informar a origem dos recursos genéticos ou dos conhecimentos tradicionais em que a invenção se baseia. Se não souber, deve indicar a fonte ou declarar que desconhece. A falta de informação pode ser corrigida antes de sanções, e a patente não é anulada só por isso. Entra em vigor três meses após 15 países o ratificarem.",
+   "quem_e_afetado": "Pedidos de patente baseados em recursos genéticos ou conhecimentos tradicionais, os escritórios de patentes e os países que aderirem. Também envolve povos indígenas e comunidades locais, citados como fonte de conhecimentos.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 12707,
+    "saida": 284
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "9d99b66afa1efc00",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-08T21:19:25+00:00"
+  },
+  "MSC 878/2026": {
+   "titulo": "Acordo para criar a Organização Mundial de Cooperação em Inteligência Artificial",
+   "o_que_muda": "Cria a Organização Mundial de Cooperação em Inteligência Artificial (WAICO), com sede em Xangai, e o Brasil passa a ser Estado-Membro se o acordo for aprovado. Ela atua só na área civil da IA. A contribuição anual será definida pelo Conselho; o custo estimado ao Brasil é de R$ 4.908.000,00 por ano de 2027 a 2029.",
+   "quem_e_afetado": "Governo brasileiro, em especial o Ministério da Ciência, Tecnologia e Inovação, que arcará com os custos de participação. Os demais Estados-Membros da organização também são afetados.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 9736,
+    "saida": 270
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "6377e6bb10b0f66b",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-08T21:19:29+00:00"
+  },
+  "PDC 863/2017": {
+   "titulo": "Aprovação da Convenção Interamericana sobre os Direitos Humanos dos Idosos",
+   "o_que_muda": "O Congresso aprova o texto da Convenção Interamericana sobre a Proteção dos Direitos Humanos dos Idosos, celebrada em Washington em 15 de junho de 2015. Os termos \"idoso\" e \"idosos\" do texto em português passam a ser entendidos como \"pessoa idosa\" e \"pessoas idosas\". Atos que revisem a Convenção e ajustes que gerem encargos gravosos ao patrimônio nacional também dependem de aprovação do Congresso.",
+   "quem_e_afetado": "Pessoas idosas, a quem a Convenção se refere, e o governo brasileiro, que passa a ter o texto aprovado pelo Congresso. Atos futuros de revisão da Convenção também dependem do Congresso.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 1816,
+    "saida": 316
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "a1f7adc544fce7ca",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-08T21:19:33+00:00"
+  },
   "PDL 235/2025": {
    "titulo": "Aprova tratado com a Guiana sobre cooperação jurídica em processos civis",
    "o_que_muda": "O Congresso aprova o texto do tratado entre Brasil e Guiana sobre cooperação jurídica internacional em matéria civil, assinado em Georgetown em 6 de maio de 2022. Qualquer ato que possa levar à denúncia (saída) ou à revisão do tratado também precisará de aprovação do Congresso. O mesmo vale para ajustes complementares que criem encargos ou compromissos gravosos ao patrimônio nacional. O decreto vale a partir da publicação.",
@@ -723,6 +768,21 @@
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-11-23T21:03:00+00:00"
   },
+  "PL 1242/2024": {
+   "titulo": "Aplicativo para informar violência doméstica contra a mulher, com acessibilidade",
+   "o_que_muda": "As Secretarias de Segurança Pública dos Estados e do Distrito Federal poderão disponibilizar um aplicativo para informar casos de violência doméstica e familiar contra a mulher. Ele deverá ter recursos de acessibilidade, como texto, voz e Libras (Língua Brasileira de Sinais). As informações serão enviadas automaticamente aos órgãos competentes. A lei entraria em vigor 180 dias após a publicação.",
+   "quem_e_afetado": "Mulheres em situação de violência doméstica e familiar, em especial mulheres com deficiência, e as Secretarias de Segurança Pública estaduais e do Distrito Federal, que poderão oferecer o aplicativo.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 4952,
+    "saida": 291
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "18920e1e8cc2aa8f",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-08T21:19:36+00:00"
+  },
   "PL 1257/2021": {
    "titulo": "Acesso de idosos a tecnologias para preservar a saúde mental e cognitiva",
    "o_que_muda": "Inclui no Estatuto do Idoso a previsão de que a preservação da saúde mental envolve o acesso e a capacitação no uso de tecnologias de informação e comunicação. Essas ações valem para promoção, prevenção e atenção a transtornos mentais e cognitivos, conforme normas regulamentadoras. A lei entraria em vigor 180 dias após a publicação.",
@@ -747,6 +807,21 @@
    "modelo": "claude-opus-5-5",
    "gerado_em": "2026-11-10T12:20:01+00:00"
   },
+  "PL 1922/2022": {
+   "titulo": "Água e esgoto como direitos humanos: tarifa social e limites a cortes",
+   "o_que_muda": "Altera a Lei de Saneamento Básico para tratar água potável e esgoto como direitos humanos e criar regras de tarifa social e de proteção contra cortes. A tarifa social não pode passar de 5% da renda familiar nem de 50% da tarifa residencial padrão, para consumo de até 35 m³ por mês. Cortes por inadimplência exigem aviso com 30 dias de antecedência, e a família sem condições financeiras mantém ao menos 10 m³ de água por mês. O esgoto residencial não pode ser cortado.",
+   "quem_e_afetado": "Famílias de baixa renda, inscritas no CadÚnico ou com beneficiário do BPC, e usuários residenciais inadimplentes. Também prestadores de serviço, órgãos reguladores, hospitais, escolas e municípios.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 14848,
+    "saida": 327
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "c40ea68341c0806b",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-08T21:19:41+00:00"
+  },
   "PL 1969/2022": {
    "titulo": "Reparação às famílias das 11 vítimas da Chacina de Acari",
    "o_que_muda": "Reconhece a responsabilidade do Estado pelo desaparecimento forçado de 11 vítimas da Chacina de Acari (RJ, 26/07/1990) e concede pensão mensal vitalícia de um salário mínimo a seus parentes de primeiro grau. A pensão vai prioritariamente à mãe; sem ela, ao pai; sem ambos, aos descendentes de primeiro grau, e em alguns casos aos irmãos. Também inscreve 12 mães no Livro dos Heróis e Heroínas da Pátria e cria divulgação anual em 26 de julho.",
@@ -761,6 +836,36 @@
    "fonte_hash": "8ccefc11ec7216ab",
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-11-19T18:06:58+00:00"
+  },
+  "PL 1993/2021": {
+   "titulo": "Esterilização de cães e gatos de vida livre pelo método captura-esterilização-devolução",
+   "o_que_muda": "Permite usar o método \"CED\" (captura, esterilização e devolução) para controlar a população de cães e gatos domésticos de vida livre. O método inclui captura, cirurgia veterinária minimamente invasiva, vacina contra raiva obrigatória e devolução ao mesmo local. Admite corte da ponta da orelha dos gatos para identificá-los e abrigo temporário até a recuperação.",
+   "quem_e_afetado": "Cães e gatos domésticos de vida livre, veterinários e entidades ou órgãos públicos que fazem programas de esterilização. Também atinge quem poderia ser acusado de maus-tratos por soltar os animais.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 7694,
+    "saida": 277
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "123e323122cb1e6f",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-08T21:19:45+00:00"
+  },
+  "PL 2374/2023": {
+   "titulo": "Escolas comunitárias e repasse direto de verbas da merenda e do Dinheiro Direto na Escola",
+   "o_que_muda": "Escolas comunitárias, confessionais ou filantrópicas sem fins lucrativos e conveniadas com o Poder Público passam a receber diretamente do FNDE os recursos da alimentação escolar (PNAE). Elas também entram entre as beneficiárias do Dinheiro Direto na Escola (PDDE). A lei entraria em vigor 180 dias após a publicação.",
+   "quem_e_afetado": "Escolas comunitárias, confessionais ou filantrópicas sem fins lucrativos conveniadas com o Poder Público, seus alunos e funcionários, além de Estados, Distrito Federal e Municípios, que hoje intermediam parte dos repasses.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 3568,
+    "saida": 290
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "70a19db75cf98a1e",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-08T21:19:48+00:00"
   },
   "PL 2427/2026": {
    "titulo": "Fundos regionais poderão dar garantia a empréstimos para projetos de infraestrutura",
@@ -792,6 +897,21 @@
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-11-12T17:32:28+00:00"
   },
+  "PL 2493/2026": {
+   "titulo": "Crime de induzir mulher ao suicídio em contexto de violência doméstica",
+   "o_que_muda": "Cria no Código Penal o crime de induzir ou instigar a mulher, cônjuge ou companheira, por violência psicológica, a se matar ou se automutilar, ou ajudá-la a isso: reclusão de 2 a 6 anos. A pena é de 5 a 10 anos se houver automutilação, tentativa de suicídio ou lesão grave, e de 12 a 30 anos se houver morte. Há aumento de até o dobro em casos como motivo fútil, medida protetiva em vigor ou vítima menor de 14 anos. Também fixa regras obrigatórias de investigação.",
+   "quem_e_afetado": "Pessoas acusadas de induzir ao suicídio ou à automutilação a mulher com quem têm relação conjugal, mulheres em situação de violência doméstica, seus familiares e a polícia, que deverá seguir as novas diligências.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 6955,
+    "saida": 343
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "a360a46ac06a2e64",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-08T21:19:53+00:00"
+  },
   "PL 2500/2025": {
    "titulo": "Regras mais rígidas para reincidentes em roubos e outros crimes patrimoniais violentos",
    "o_que_muda": "Reincidentes em crimes contra o patrimônio com violência ou grave ameaça passam a ter regras mais rígidas para sair do regime fechado e para o livramento condicional. A progressão de regime exige reparar o dano ou devolver o produto do crime e cumprir metade da pena em regime fechado. O livramento condicional só vem após cumprir 2/3 da pena. Na Lei de Execução Penal, exige-se cumprir no mínimo 50% da pena. A lei valeria desde a publicação.",
@@ -807,6 +927,21 @@
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-12-04T17:51:37+00:00"
   },
+  "PL 2525/2023": {
+   "titulo": "Política de Convivência com a Seca no Semiárido Nordestino",
+   "o_que_muda": "Cria a Política de Convivência com a Seca Nordestina, com ações de prevenção, preparação e resposta às secas no Semiárido. Institui três programas: Segurança Hídrica, Produtor de Energia (solar) e Preservação da Caatinga. Define meta de proteger ao menos 17% da Caatinga em unidades de conservação em cinco anos. Estados e Municípios do Semiárido devem elaborar Plano de Contingência para a seca.",
+   "quem_e_afetado": "População do Semiárido, Estados e Municípios da região, pequenos produtores, proprietários e posseiros rurais, comunidades extrativistas e distribuidoras de energia elétrica.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 8721,
+    "saida": 275
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "f8b51358348357f1",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-08T21:19:56+00:00"
+  },
   "PL 2559/2022": {
    "titulo": "Proíbe acordos que evitam pena em crimes de racismo e injúria racial",
    "o_que_muda": "Crimes de racismo e injúria racial não poderão mais ter acordo de não persecução penal, transação penal ou suspensão condicional do processo. A regra vale para os crimes da Lei nº 7.716/1989 e para a injúria racial (art. 140, §3º, do Código Penal). Esses instrumentos permitem encerrar ou suspender o caso sem condenação, em geral com o cumprimento de condições. A lei entraria em vigor na data de sua publicação.",
@@ -821,6 +956,36 @@
    "fonte_hash": "9401fc2f11105341",
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-11-19T18:07:02+00:00"
+  },
+  "PL 2611/2021": {
+   "titulo": "Cria o Dia Nacional do Nascituro e de Conscientização sobre os Riscos do Aborto",
+   "o_que_muda": "Institui o Dia Nacional do Nascituro e de Conscientização sobre os Riscos do Aborto, comemorado todo ano em 8 de outubro. Nascituro é o ser humano já concebido que ainda não nasceu. A lei entra em vigor na data de sua publicação.",
+   "quem_e_afetado": "A proposta cria uma data comemorativa nacional e não impõe obrigações a pessoas, empresas ou órgãos públicos. Ela se dirige à sociedade em geral.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 5241,
+    "saida": 226
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "e9c44a4ae03f3f24",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-08T21:20:02+00:00"
+  },
+  "PL 2616/2024": {
+   "titulo": "Perda de dias de pena já reduzidos por trabalho ou estudo após falta grave",
+   "o_que_muda": "Em caso de falta grave, o juiz poderá revogar parte ou todo o tempo de pena já reduzido por trabalho ou estudo (dias remidos). Hoje, a Lei de Execução Penal limita essa perda a até um terço desses dias. A contagem do tempo remido recomeça a partir da data da infração disciplinar. A lei entraria em vigor na data de sua publicação.",
+   "quem_e_afetado": "Presos nos regimes fechado e semiaberto que reduzem a pena por trabalho ou estudo e cometem falta grave, além dos juízes de execução penal que decidem sobre a perda dos dias.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 3381,
+    "saida": 264
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "5acd77a9a2e9125e",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-08T21:20:07+00:00"
   },
   "PL 2632/2026": {
    "titulo": "Política nacional de apoio econômico e empreendedorismo para mulheres",
@@ -990,6 +1155,21 @@
    "modelo": "claude-opus-5-5",
    "gerado_em": "2026-11-10T12:17:45+00:00"
   },
+  "PL 3269/2025": {
+   "titulo": "Descanso de 8 horas para motoristas profissionais e controle por aplicativo",
+   "o_que_muda": "Fixa em 8 horas ininterruptas, a cada 24 horas, o descanso mínimo dos motoristas profissionais, no Código de Trânsito e na CLT. Cria como opção de controle dos tempos de direção um sistema digital ligado a plataforma federal, com geolocalização do município de início e fim do descanso. O Contran regulamentará o controle, que também pode usar tacógrafo, outros meios eletrônicos ou diário de bordo. Nas viagens com mais de 7 dias, o repouso semanal soma 32 horas, com até 4 descansos acumulados.",
+   "quem_e_afetado": "Motoristas profissionais, em especial de transporte rodoviário de cargas, e as empresas que os empregam. Também a fiscalização de trânsito e o Contran, que regulamentará o controle.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 5827,
+    "saida": 326
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "65e1a36bb4400847",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-08T21:20:11+00:00"
+  },
   "PL 3402/2026": {
    "titulo": "Juros mais baixos (TR) em financiamentos do BNDES para inovação e digitalização",
    "o_que_muda": "Permite que recursos do FAT usados pelo BNDES em financiamentos à inovação e à digitalização sejam remunerados pela Taxa Referencial (TR). O Conselho Monetário Nacional define os critérios de elegibilidade. Até 2029, as aprovações com TR ficam limitadas a 1,5% do saldo dos recursos repassados ao BNDES pelo FAT a cada ano, percentual que o Conselho pode ampliar.",
@@ -1019,6 +1199,36 @@
    "fonte_hash": "bf7267f2998a4e07",
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-11-30T22:12:08+00:00"
+  },
+  "PL 3485/2024": {
+   "titulo": "Cria a profissão de Brigadista Florestal",
+   "o_que_muda": "Cria a profissão de Brigadista Florestal, de exercício livre em todo o país. É o profissional habilitado em curso de formação em combate a incêndio florestal. Cabe a ele prevenir e combater incêndios, fazer educação ambiental, reflorestamento e manutenção florestal, e atuar no combate à poluição. A lei vale a partir da publicação.",
+   "quem_e_afetado": "Pessoas que atuam ou querem atuar na prevenção e no combate a incêndios florestais e em atividades de preservação ambiental, e que tenham curso de formação em combate a incêndio florestal.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 4076,
+    "saida": 242
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "b07daeba37b39d3d",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-08T21:20:17+00:00"
+  },
+  "PL 3492/2019": {
+   "titulo": "Aumenta penas de homicídio contra crianças e adolescentes e cria nova qualificadora",
+   "o_que_muda": "Cria novas formas de homicídio qualificado no Código Penal: contra criança ou adolescente, com pena de 30 a 50 anos, e, se a vítima estiver sob cuidado, guarda ou autoridade do autor, de 40 a 50 anos. Cria também o homicídio \"para impor ideologia de gênero\", com pena de 30 a 50 anos, ou 40 a 50 anos se a vítima for criança, adolescente ou pessoa com doença mental. Eleva o limite de cumprimento de penas de prisão para 50 anos e inclui esses crimes entre os hediondos.",
+   "quem_e_afetado": "Pessoas condenadas por homicídio ou lesão corporal contra crianças e adolescentes, além de crianças, adolescentes e pessoas com doença mental que sejam vítimas desses crimes. Também afeta condenados em geral, pelo novo limite de 50 anos.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 4214,
+    "saida": 364
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "6b8b03e3e217b846",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-08T21:20:22+00:00"
   },
   "PL 3507/2026": {
    "titulo": "Artesanato tradicional do Maranhão reconhecido como cultura nacional",
@@ -1149,6 +1359,21 @@
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-11-16T19:28:59+00:00"
   },
+  "PL 4309/2021": {
+   "titulo": "Política Nacional de Arborização Urbana e crimes contra árvores nas cidades",
+   "o_que_muda": "Cria a Política Nacional de Arborização Urbana e o Sistema Nacional de Informações sobre Arborização Urbana. Municípios com mais de 20 mil habitantes e o Distrito Federal devem ter plano de arborização, com horizonte de 20 anos e atualização a cada 5. Retirar árvores exige autorização prévia e plantio compensatório. A Lei de Crimes Ambientais ganha penas de detenção de 1 mês a 1 ano, ou multa, para danos a árvores urbanas.",
+   "quem_e_afetado": "Prefeituras, Distrito Federal, Estados e União, além de proprietários, loteadores e construtoras que cortam ou podam árvores, e qualquer pessoa que danifique árvores urbanas.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 25701,
+    "saida": 309
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "0ed851f97b5849ef",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-08T21:20:30+00:00"
+  },
   "PL 4480/2025": {
    "titulo": "Habite Seguro: crédito para policiais ameaçados e com restrição de crédito",
    "o_que_muda": "Policiais, bombeiros e outros profissionais de segurança pública ameaçados por causa do cargo poderão usar o Habite Seguro mesmo já tendo imóvel ou financiamento. Restrição de crédito deixa de impedir o acesso se houver margem consignável suficiente para as parcelas. A ameaça deve ser comprovada por boletim de ocorrência, representação ou declaração do órgão. Se a alegação for falsa ou a denúncia rejeitada, o subsídio é devolvido com correção pela Selic.",
@@ -1163,6 +1388,21 @@
    "fonte_hash": "aa4025aa5c5ba8b3",
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-11-11T17:02:17+00:00"
+  },
+  "PL 4558/2019": {
+   "titulo": "Direitos de pessoas com sequelas graves de queimaduras",
+   "o_que_muda": "Garante a quem tem sequelas graves de queimaduras assistência integral pelo SUS, com tratamento cirúrgico e fornecimento gratuito de órteses e próteses. Considera sequela grave, entre outras, a perda de membro ou órgão ou a redução de sua função de 30% ou mais. Estende a essas pessoas isenções fiscais federais de doenças graves, transporte público gratuito e vaga especial de estacionamento.",
+   "quem_e_afetado": "Pessoas com sequelas graves de queimaduras, que passam a ter esses direitos. Também são afetados o SUS, que presta a assistência, e os poderes públicos, que devem promover a inserção profissional.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 3239,
+    "saida": 276
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "27b1a56d3f988794",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-08T21:20:35+00:00"
   },
   "PL 464/2026": {
    "titulo": "Interdição abusiva exclui da herança e pena maior para desvio de bens de idosos",
@@ -1218,6 +1458,21 @@
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-11-11T17:02:13+00:00"
   },
+  "PL 4734/2024": {
+   "titulo": "Cancelamento imediato de contratos com renovação automática",
+   "o_que_muda": "O projeto proíbe o fornecedor de oferecer, como única opção de cancelamento, um meio mais complexo ou mais caro do que o usado para contratar. O pedido de cancelamento passa a valer na hora, e as cobranças futuras ficam suspensas. O fornecedor deve avisar o consumidor com pelo menos sete dias de antecedência do vencimento sobre a renovação automática, oferecendo cancelar pelo mesmo canal. A lei valeria desde a publicação.",
+   "quem_e_afetado": "Consumidores com assinaturas e outros contratos de renovação automática, como serviços digitais e planos de telefonia, e as empresas fornecedoras desses contratos.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 3085,
+    "saida": 275
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "c3eb5f1caa73e617",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-08T21:20:39+00:00"
+  },
   "PL 4754/2024": {
    "titulo": "Perda automática de cargo público em condenação por estupro de vulnerável",
    "o_que_muda": "Quem for condenado por estupro de vulnerável perde automaticamente o cargo, a função pública ou o mandato eletivo. Hoje, a perda só ocorre se o juiz a determinar expressamente na sentença e se forem atendidas condições, como pena superior a 4 anos em geral. A mudança é feita com a inclusão de um parágrafo (§ 3º) no artigo 92 do Código Penal. A lei passa a valer na data de sua publicação.",
@@ -1247,6 +1502,21 @@
    "fonte_hash": "63297595875af33a",
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-11-18T17:57:32+00:00"
+  },
+  "PL 4794/2020": {
+   "titulo": "Conversão de multa ambiental federal em serviços de recuperação do meio ambiente",
+   "o_que_muda": "Permite que órgãos federais convertam multa ambiental simples em serviços de preservação e recuperação do meio ambiente, a pedido do autuado e com recursos dele. Pode haver desconto de até 50% sobre a multa consolidada, conforme a etapa do processo. O pedido vai até o recurso de segunda instância e leva a um termo de compromisso. Se o termo não for cumprido, a multa integral é cobrada.",
+   "quem_e_afetado": "Pessoas e empresas multadas por órgãos ambientais federais e esses órgãos, que analisam os pedidos e aprovam os projetos. Há casos em que a conversão não cabe, como infração que causou morte humana.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 5501,
+    "saida": 281
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "2d17e558f8ca9af1",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-08T21:20:43+00:00"
   },
   "PL 4887/2023": {
    "titulo": "Protocolo para atender vítimas de racismo em escolas públicas e privadas",
@@ -1308,6 +1578,21 @@
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-11-12T17:32:33+00:00"
   },
+  "PL 5049/2025": {
+   "titulo": "Cria o Dia Nacional das Mulheres no Setor Marítimo, em 18 de maio",
+   "o_que_muda": "Institui o Dia Nacional das Mulheres no Setor Marítimo, a ser celebrado todos os anos em 18 de maio. A data é a mesma em que a Organização Marítima Internacional comemora o Dia Internacional das Mulheres no Setor Marítimo. A lei entra em vigor na data de sua publicação.",
+   "quem_e_afetado": "Mulheres que atuam no setor marítimo, embarcadas ou em terra, em áreas como transporte marítimo e fluvial, portos, construção naval, pesca, pesquisa e ensino. A lei apenas institui a data comemorativa.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 2255,
+    "saida": 261
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "05018dd6e44bb06c",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-08T21:20:49+00:00"
+  },
   "PL 5072/2026": {
    "titulo": "Passe Enem: transporte público gratuito nos dias de prova, pago pela União",
    "o_que_muda": "Cria o Passe Enem, que garante transporte público coletivo gratuito aos inscritos no Enem nos dias de prova, inclusive de reaplicação. O benefício cobre uma viagem de ida e uma de volta por dia, em ônibus, metrô, trem e barcos municipais, metropolitanos e interestaduais urbanos, com uso mínimo de 4 horas antes e 4 horas depois das provas. A União paga os custos, sem contrapartida de estados e municípios. A lei vale 180 dias após publicada.",
@@ -1347,6 +1632,66 @@
    "modelo": "claude-opus-5-5",
    "gerado_em": "2026-11-10T12:19:11+00:00"
   },
+  "PL 5294/2025": {
+   "titulo": "Política Nacional de Tecnologia e Inovação Social, com certificação e compras públicas",
+   "o_que_muda": "Cria a Política Nacional de Tecnologia e Inovação Social, com certificação das soluções, financiamento e prioridade em compras federais. O FNDCT destinaria ao menos 5% de seus recursos anuais a essa finalidade. Um comitê técnico credenciaria certificadoras, e um sistema digital reuniria os dados.",
+   "quem_e_afetado": "Cooperativas, empreendimentos de economia solidária, agricultura familiar e comunidades tradicionais, além de órgãos federais que compram tecnologia, instituições de pesquisa, INPI, MCTI e ministérios no comitê gestor.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 10654,
+    "saida": 264
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "d6d18396112379cc",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-08T21:20:54+00:00"
+  },
+  "PL 5325/2026": {
+   "titulo": "Tráfico de pessoas passa a incluir recrutamento para combate em conflito armado",
+   "o_que_muda": "O projeto acrescenta ao crime de tráfico de pessoas (art. 149-A do Código Penal) uma nova finalidade: combate em conflito armado. Hoje esse artigo lista finalidades como remoção de órgãos, trabalho análogo ao de escravo, servidão, adoção ilegal e exploração sexual. A justificação explica que o crime abrange aliciar, recrutar, transportar, agenciar ou alojar pessoas, mediante grave ameaça, violência, coação, fraude ou abuso. A lei entraria em vigor na data de sua publicação.",
+   "quem_e_afetado": "Pessoas que aliciam, recrutam ou agenciam outras para combater em guerras e conflitos armados, e pessoas que poderiam ser recrutadas dessa forma, como brasileiros levados a combater no exterior.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 3327,
+    "saida": 335
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "ce2ed9b71d22c734",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-08T21:20:58+00:00"
+  },
+  "PL 5430/2025": {
+   "titulo": "Cria a campanha Setembro Dourado sobre o câncer em crianças e adolescentes",
+   "o_que_muda": "Institui a campanha \"Setembro Dourado\", realizada todo ano em setembro, para prevenção, detecção precoce e conscientização sobre o câncer infantojuvenil. Nesse mês, os gestores do SUS, com entidades civis, conselhos, associações profissionais e instituições de ensino, poderão fazer ações como divulgar sinais de alerta e direitos de crianças com câncer e oferecer capacitações. A lei diz que as ações não geram novas despesas obrigatórias permanentes e entra em vigor na data de sua publicação.",
+   "quem_e_afetado": "Gestores do SUS, estados, Distrito Federal e municípios que participarem das ações, além de entidades civis e instituições de ensino. Também a população, em especial crianças, adolescentes com câncer e seus responsáveis.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 2494,
+    "saida": 330
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "3a31678f0ecf2e71",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-08T21:21:02+00:00"
+  },
+  "PL 5478/2025": {
+   "titulo": "Política Nacional de Diagnóstico Laboratorial no SUS",
+   "o_que_muda": "Cria a Política Nacional de Diagnóstico Laboratorial (PNDL) para integrar laboratórios de análises clínicas e postos de coleta ao SUS, com coordenação do Ministério da Saúde. A Anvisa regulamenta licenciamento e normas técnicas, e os laboratórios devem manter controle de qualidade interno e externo. As tabelas de pagamento de exames no SUS são atualizadas todo ano, e amostras de emergências em saúde são guardadas por 30 dias a pedido do paciente. A lei vale 180 dias após a publicação.",
+   "quem_e_afetado": "Laboratórios de análises clínicas e postos de coleta, públicos e privados, gestores do SUS, Ministério da Saúde, Anvisa, profissionais da área e pacientes que fazem exames.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 7515,
+    "saida": 323
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "f3ad6357c49ea24c",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-08T21:21:06+00:00"
+  },
   "PL 5538/2019": {
    "titulo": "Cria programa nacional de atendimento a pessoas com epilepsia no SUS",
    "o_que_muda": "Cria no SUS um programa nacional de atendimento integral a pessoas com epilepsia, com remédios, exames, cirurgias e ações educativas. O SUS deverá fazer a primeira avaliação por especialista em até 24 horas e garantir retorno em até 4 semanas após alta hospitalar; se faltar remédio, o governo deve reembolsar o paciente. O empregador não poderá demitir por crises ou faltas justificadas. Quem descumprir pagará multa diária de R$ 5.000, e a lei vale 90 dias após publicada.",
@@ -1355,6 +1700,21 @@
    "fonte_hash": "5ef89bb587dd8d07",
    "modelo": "claude-opus-5-5",
    "gerado_em": "2026-11-10T12:21:18+00:00"
+  },
+  "PL 5538/2026": {
+   "titulo": "Saúde mental, trabalho e prevenção do suicídio de autistas adolescentes e adultos",
+   "o_que_muda": "Inclui na política de proteção dos direitos das pessoas autistas diretrizes de inclusão no trabalho, saúde mental e prevenção do suicídio na adolescência e na vida adulta. A União, com Estados, DF e Municípios, deverá promover, conforme regulamento, atendimento adaptado em canais de apoio emocional, como texto e chat. Também prevê capacitação de equipes, divulgação de orientações técnicas e campanhas, que poderão ser intensificadas de 10/9 a 10/10.",
+   "quem_e_afetado": "Pessoas com transtorno do espectro autista na adolescência e na vida adulta, equipes de saúde e de assistência social, atendentes de serviços de apoio emocional e órgãos públicos da União, Estados, DF e Municípios.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 6891,
+    "saida": 323
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "2f2cb217110ba363",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-08T21:21:12+00:00"
   },
   "PL 5542/2026": {
    "titulo": "Regras mínimas para a tornozeleira eletrônica na Lei Maria da Penha",
@@ -1413,6 +1773,21 @@
    "modelo": "claude-opus-5-5",
    "gerado_em": "2026-11-10T12:17:10+00:00"
   },
+  "PL 573/2024": {
+   "titulo": "Monetização de redes sociais de órgãos públicos para Fundos de Cultura",
+   "o_que_muda": "Autoriza órgãos públicos a monetizar (ganhar dinheiro com) seus canais, perfis, páginas e conteúdos digitais em redes sociais, destinando a receita aos fundos de cultura. O dinheiro vai para o fundo de cultura do mesmo ente do órgão: federal, estadual ou municipal. O Poder Executivo Federal definirá as regras de contabilidade, orçamento, balanços e questões de câmbio. A lei vale a partir da publicação.",
+   "quem_e_afetado": "Órgãos públicos federais, estaduais e municipais que mantêm canais e perfis digitais, e os fundos de cultura de cada nível de governo. Também podem ser afetados artistas e projetos culturais que recebem recursos desses fundos.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 2449,
+    "saida": 310
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "fb277876db94d0b1",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-08T21:21:16+00:00"
+  },
   "PL 5742/2026": {
    "titulo": "Isenções de tributos federais para a Copa do Mundo Feminina da FIFA 2027",
    "o_que_muda": "Concede isenção de tributos federais à FIFA, a entidades ligadas a ela e a prestadores de serviços na organização da Copa do Mundo Feminina de 2027. Isenta de impostos de importação bens como alimentos e materiais promocionais, e bens duráveis de até US$ 2.200 por unidade. Equipamentos mais caros entram com suspensão de tributos, que vira isenção se forem reexportados ou doados. Os benefícios valem até 2028 ou 2029, conforme o beneficiário.",
@@ -1467,6 +1842,21 @@
    "modelo": "claude-opus-5-5",
    "gerado_em": "2026-11-10T12:17:37+00:00"
   },
+  "PL 5875/2013": {
+   "titulo": "Cartão único de identificação para usuários do SUS em todo o país",
+   "o_que_muda": "Cria o cartão único de identificação do usuário do SUS, válido em todo o território nacional, sob coordenação do gestor federal do sistema e conforme regulamento. Quem não levar o cartão não pode ter o atendimento recusado, mesmo fora de urgência ou emergência. A lei entra em vigor 1 ano após a publicação.",
+   "quem_e_afetado": "Usuários de serviços de saúde do SUS, que passam a ter um cartão único, e o gestor federal do SUS, responsável por coordenar sua criação.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 1886,
+    "saida": 223
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "2fa3c7523cc84e42",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-08T21:21:19+00:00"
+  },
   "PL 5894/2025": {
    "titulo": "Novo Plano Nacional de Cultura para os anos de 2025 a 2035",
    "o_que_muda": "Institui o Plano Nacional de Cultura para 2025-2035, com princípios, diretrizes e oito eixos de ação, como fomento, patrimônio, formação e cultura digital. As metas serão definidas pelo Ministério da Cultura e publicadas por ato do Executivo em até 90 dias após a lei. Cria o Comitê de Governança do Plano e prevê monitoramento e avaliação periódicos.",
@@ -1515,6 +1905,21 @@
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-12-07T22:43:14+00:00"
   },
+  "PL 6059/2026": {
+   "titulo": "Questionário de saúde e desfibrilador obrigatórios em academias de ginástica",
+   "o_que_muda": "Academias passam a exigir o questionário de saúde PAR-Q para matrícula e início da frequência, com atualização anual. Quem responder \"sim\" a qualquer pergunta deve apresentar atestado médico de aptidão. Academias com mais de 1.000 clientes com matrícula ativa devem ter ao menos um desfibrilador externo automático (aparelho que aplica choque para restabelecer o ritmo do coração). Prazo de adaptação: 180 dias.",
+   "quem_e_afetado": "Academias, centros de treinamento e estabelecimentos similares, seus funcionários e seus clientes, incluindo menores de idade, cujo questionário é preenchido pelo representante legal.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 5298,
+    "saida": 286
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "42c39877509341d8",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-08T21:21:25+00:00"
+  },
   "PL 6063/2026": {
    "titulo": "Muda onde fica previsto no orçamento o dinheiro do Fundo Partidário",
    "o_que_muda": "O projeto determina que a previsão de recursos do Fundo Partidário no orçamento federal passe a ficar no Anexo do Poder Executivo. Hoje, a Lei dos Partidos Políticos (Lei 9.096/1995) prevê que ela fique no Anexo do Poder Judiciário, na parte do Tribunal Superior Eleitoral (TSE). O texto muda a redação do art. 40 dessa lei e entra em vigor na data da publicação. Segundo a justificação, os critérios de cálculo e de distribuição do fundo e o papel da Justiça Eleitoral no repasse aos partidos seguem iguais.",
@@ -1529,6 +1934,21 @@
    "fonte_hash": "cb0a94be72ee0916",
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-12-03T11:10:06+00:00"
+  },
+  "PL 6147/2026": {
+   "titulo": "Dobra a pena do roubo quando o autor esconde o rosto com capacete ou balaclava",
+   "o_que_muda": "A pena do crime de roubo passa a ser aplicada em dobro se o autor usar capacete, balaclava ou outro meio para ocultar o rosto ou dificultar sua identificação. A regra entra no artigo 157 do Código Penal, como novo § 2º-C. Pelos números da justificação, a pena passaria de 6 a 10 anos para 12 a 20 anos de prisão. A lei começaria a valer na data de sua publicação.",
+   "quem_e_afetado": "Pessoas que cometerem roubo com o rosto coberto por capacete, balaclava ou outro meio de ocultação, que passariam a receber pena maior.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 2604,
+    "saida": 269
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "2a27cbf22823732c",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-08T21:21:30+00:00"
   },
   "PL 6222/2025": {
    "titulo": "Cria os 21 Dias de Ativismo pelo Fim da Violência contra as Mulheres",
@@ -1553,6 +1973,21 @@
    "fonte_hash": "2e5aeb8d6879b35d",
    "modelo": "claude-opus-5-5",
    "gerado_em": "2026-11-10T12:22:02+00:00"
+  },
+  "PL 6569/2025": {
+   "titulo": "Programa de livros gratuitos para crianças de 0 a 6 anos: \"Ler desde o Berço\"",
+   "o_que_muda": "Cria o programa \"Ler desde o Berço\", que prevê distribuição gratuita de kits de livros infantis a crianças de 0 a 6 anos. A entrega deve ser articulada, de preferência, com postos de saúde, vacinação, CRAS e creches. Os kits podem trazer orientações às famílias e materiais acessíveis, como audiolivros e livros em braile. Profissionais serão capacitados e bebetecas, espaços de leitura para bebês, serão incentivadas.",
+   "quem_e_afetado": "Crianças de 0 a 6 anos, suas famílias e cuidadores, profissionais de saúde, assistência social e educação infantil, além de bibliotecas. Estados e municípios podem aderir; o Poder Executivo federal coordena.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 5280,
+    "saida": 322
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "4f629faad9a7d3b9",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-08T21:21:40+00:00"
   },
   "PL 6683/2025": {
    "titulo": "Regras de segurança para implantes cirúrgicos e aviso obrigatório de falhas",
