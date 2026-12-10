@@ -106,21 +106,6 @@
    "saiu_em": null
   },
   {
-   "id": 5976,
-   "nome": "Eduardo Girão",
-   "partido": "NOVO",
-   "uf": "",
-   "url_foto": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador5976.jpg",
-   "condicao": null,
-   "bloco": null,
-   "fim_mandato": null,
-   "email": null,
-   "telefones": [],
-   "uri_api": "https://legis.senado.leg.br/dadosabertos/senador/5976",
-   "url_site": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/5976",
-   "saiu_em": null
-  },
-  {
    "id": 6345,
    "nome": "Fernando Farias",
    "partido": "MDB",
@@ -359,6 +344,25 @@
    "uri_api": "https://legis.senado.leg.br/dadosabertos/senador/6363",
    "url_site": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/6363",
    "saiu_em": null
+  },
+  {
+   "id": 5974,
+   "nome": "Sargento Reginauro",
+   "partido": "PSDB",
+   "uf": "CE",
+   "url_foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5974.jpg",
+   "condicao": "1º Suplente",
+   "bloco": "Bloco Parlamentar Democracia",
+   "fim_mandato": "2027-01-31",
+   "email": null,
+   "telefones": [
+    "3303-6677",
+    "3303-6678",
+    "3303-6679"
+   ],
+   "uri_api": "https://legis.senado.leg.br/dadosabertos/senador/5974",
+   "url_site": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/5974",
+   "saiu_em": "2026-12-09"
   },
   {
    "id": 5016,

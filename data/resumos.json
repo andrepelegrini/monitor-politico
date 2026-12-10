@@ -1122,6 +1122,21 @@
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-11-19T18:07:09+00:00"
   },
+  "PL 2979/2023": {
+   "titulo": "Campanha de educação financeira nas escolas e Selo Escola Amiga da Educação Financeira",
+   "o_que_muda": "Cria a Campanha Nacional Pró Ensino de Educação Financeira, em que escolas de ensino fundamental e médio, públicas e privadas, aderem incluindo o tema em suas propostas pedagógicas. O ensino deve abordar poupança, consumo consciente, investimentos e proteção contra fraudes, de forma presencial e/ou a distância. O Ministério da Educação dará o Selo \"Escola Amiga da Educação Financeira\" ao fim do primeiro ano de implementação.",
+   "quem_e_afetado": "Escolas de ensino fundamental e médio das redes pública e privada, seus alunos (crianças, adolescentes e adultos) e professores. União, Estados, DF e Municípios devem incentivar a adesão e parcerias público-privadas.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 5011,
+    "saida": 321
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "645e75302a924727",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-10T00:05:33+00:00"
+  },
   "PL 3099/2019": {
    "titulo": "Cria o Dia Nacional do Autocuidado, em 24 de julho",
    "o_que_muda": "Institui o Dia Nacional do Autocuidado, comemorado todo ano em 24 de julho. A data busca chamar a atenção da sociedade para as ações de cada pessoa na manutenção da vida, da saúde e do bem-estar. O texto prevê campanhas de conscientização, programas públicos e privados na Semana Nacional do Autocuidado e procedimentos e investimentos voltados a cada indivíduo. A lei passa a valer na data de sua publicação.",
@@ -1662,6 +1677,21 @@
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-12-08T21:20:58+00:00"
   },
+  "PL 5389/2019": {
+   "titulo": "Estados e DF passam a executar fiscalização de pesos e medidas e qualidade",
+   "o_que_muda": "O projeto transfere aos Estados e ao Distrito Federal a execução da metrologia legal (fiscalização de pesos e medidas) e da avaliação da conformidade obrigatória de produtos. O Inmetro passa a regulamentar, coordenar e supervisionar essas atividades. A Taxa de Serviços Metrológicos será repartida mensalmente entre os Estados e o DF, conforme as fiscalizações dos 12 meses anteriores. A transferência de receitas deve ser concluída em até 3 anos.",
+   "quem_e_afetado": "Estados, Distrito Federal e Inmetro, que mudam de papel na fiscalização. Também atinge fabricantes, comerciantes e prestadores de serviços fiscalizados, e quem tem processos em curso no Inmetro.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 3936,
+    "saida": 320
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "6c14752919f24297",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-10T00:05:37+00:00"
+  },
   "PL 5430/2025": {
    "titulo": "Cria a campanha Setembro Dourado sobre o câncer em crianças e adolescentes",
    "o_que_muda": "Institui a campanha \"Setembro Dourado\", realizada todo ano em setembro, para prevenção, detecção precoce e conscientização sobre o câncer infantojuvenil. Nesse mês, os gestores do SUS, com entidades civis, conselhos, associações profissionais e instituições de ensino, poderão fazer ações como divulgar sinais de alerta e direitos de crianças com câncer e oferecer capacitações. A lei diz que as ações não geram novas despesas obrigatórias permanentes e entra em vigor na data de sua publicação.",
@@ -1804,19 +1834,19 @@
    "gerado_em": "2026-12-03T11:10:02+00:00"
   },
   "PL 5756/2026": {
-   "titulo": "Prorroga prazo para uso de recursos da internet nas escolas públicas",
-   "o_que_muda": "O prazo para Estados e Distrito Federal aplicarem os recursos federais de acesso à internet para fins educacionais passa para 31 de dezembro de 2028. O prazo para devolver à União o que não for aplicado passa para 31 de março de 2029. Hoje, esses prazos são 31 de dezembro de 2026 e 31 de março de 2027.",
-   "quem_e_afetado": "Estados e Distrito Federal, que receberam os recursos, e estabelecimentos de ensino, alunos e professores da rede pública, beneficiados pelas ações de acesso à internet.",
+   "titulo": "Amplia prazo para usar verba federal de internet nas escolas públicas",
+   "o_que_muda": "Estados e Distrito Federal terão até 31 de dezembro de 2028 para aplicar os recursos federais destinados ao acesso à internet para fins educacionais. O dinheiro não aplicado até essa data, ou aplicado fora do previsto na Lei 14.172/2021, deve ser devolvido aos cofres da União até 31 de março de 2029, na forma de regulamento. A lei vale a partir da publicação.",
+   "quem_e_afetado": "Governos estaduais e o do Distrito Federal, que receberam os recursos. Também podem ser afetados estabelecimentos de ensino, alunos e professores da rede pública de Estados, DF e Municípios.",
    "uso": {
     "modelo": "claude-sonnet-5-5",
-    "entrada": 4627,
-    "saida": 243
+    "entrada": 1685,
+    "saida": 272
    },
    "fonte": "texto integral",
    "entrada": "texto",
-   "fonte_hash": "06cfbdabd99c0882",
+   "fonte_hash": "fc20e4d4cdf70390",
    "modelo": "claude-sonnet-5-5",
-   "gerado_em": "2026-11-18T17:57:41+00:00"
+   "gerado_em": "2026-12-10T00:05:40+00:00"
   },
   "PL 5807/2025": {
    "titulo": "Adulteração de alimentos passa a ser crime hediondo",
@@ -1950,6 +1980,21 @@
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-12-08T21:21:30+00:00"
   },
+  "PL 6155/2026": {
+   "titulo": "Contribuição de 5% sobre receita de grandes empresas de serviços digitais",
+   "o_que_muda": "Cria a CIDE-Digital, contribuição de 5% sobre a receita bruta de grandes empresas de publicidade digital, plataformas e uso de dados no Brasil. Vale para grupos com receita global de € 750 milhões e R$ 100 milhões com serviços digitais no país. Também eleva a CSLL dos bancos de 20% para 25% e permite aos bancos converter perdas com calotes em crédito compensável.",
+   "quem_e_afetado": "Grandes empresas de serviços digitais, no Brasil ou no exterior, e bancos de qualquer espécie. Também atinge instituições financeiras com perdas de crédito e quem tem renda agrícola isenta no imposto mínimo.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 13106,
+    "saida": 289
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "252892bccfd2f253",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-10T00:05:44+00:00"
+  },
   "PL 6222/2025": {
    "titulo": "Cria os 21 Dias de Ativismo pelo Fim da Violência contra as Mulheres",
    "o_que_muda": "Institui, todo ano, de 20 de novembro a 10 de dezembro, a Mobilização Nacional dos 21 Dias de Ativismo pelo Fim da Violência contra as Mulheres. O órgão federal da política para as mulheres coordena a mobilização e define um tema a cada ano. Estados, Distrito Federal e Municípios podem aderir. Inclui no calendário nacional o 25 de novembro e o 10 de dezembro.",
@@ -1988,6 +2033,21 @@
    "fonte_hash": "4f629faad9a7d3b9",
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-12-08T21:21:40+00:00"
+  },
+  "PL 657/2025": {
+   "titulo": "Educação especial sem exigência de laudo médico",
+   "o_que_muda": "O projeto altera a LDB para que as escolas ofereçam o atendimento da educação especial sem exigir diagnóstico clínico ou laudo médico. O art. 59 passa a prever currículos, métodos, técnicas, recursos educativos e organização específicos para as necessidades do aluno, independentemente de diagnóstico ou laudo. A lei entraria em vigor na data de sua publicação.",
+   "quem_e_afetado": "Estudantes com deficiência, transtornos globais do desenvolvimento ou altas habilidades/superdotação, suas famílias, e as escolas e professores que adaptam o ensino a esses alunos.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 2915,
+    "saida": 251
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "e7a9ddbc083e0b86",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-10T00:05:48+00:00"
   },
   "PL 6683/2025": {
    "titulo": "Regras de segurança para implantes cirúrgicos e aviso obrigatório de falhas",
@@ -2042,6 +2102,36 @@
    "fonte_hash": "c0521b02f3cae773",
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-12-03T11:10:10+00:00"
+  },
+  "PL 8132/2014": {
+   "titulo": "Criação de 82 cargos de juiz nos Tribunais Regionais Federais e de cargos de apoio",
+   "o_que_muda": "Cria 82 cargos de Juiz de Tribunal Regional Federal: 33 na 1ª Região, 12 na 2ª, 17 na 3ª, 12 na 4ª e 8 na 5ª. Até 2019, os tribunais devem ter 60, 39, 60, 39 e 23 juízes, respectivamente, com nomeações conforme a disponibilidade de orçamento. Cria cargos efetivos, cargos em comissão e funções comissionadas para novos gabinetes, turmas, seções e áreas administrativas. Cada turma terá no mínimo 4 juízes, e o TRF da 3ª Região deverá criar ao menos duas turmas e uma seção só criminais.",
+   "quem_e_afetado": "Os cinco Tribunais Regionais Federais e seus servidores, além de pessoas com processos nesses tribunais, que serão redistribuídos aos novos juízes.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 5240,
+    "saida": 366
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "403c2459e9eb73f4",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-10T00:05:52+00:00"
+  },
+  "PL 896/2023": {
+   "titulo": "Crimes de misoginia passam a ser punidos pela Lei do Racismo",
+   "o_que_muda": "Inclui a misoginia, definida como conduta que exteriorize ódio ou aversão às mulheres, entre os crimes de discriminação e preconceito da Lei nº 7.716/1989. A injúria e a prática, indução ou incitação de discriminação em razão de misoginia passam a ser crimes previstos nessa lei. No Código Penal, a pena de crime contra a honra cometido contra a mulher em contexto de violência doméstica e familiar é aplicada em dobro. A lei vale a partir da publicação.",
+   "quem_e_afetado": "Mulheres, em especial as que sofrem violência doméstica e familiar, e quem pratica, induz ou incita discriminação ou ofensas por misoginia. Também afeta juízes, que devem aplicar os novos critérios.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 2102,
+    "saida": 312
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "189ac7f0eb7ede9d",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-10T00:05:56+00:00"
   },
   "PLN 1/2026": {
    "titulo": "Altera autorizações de despesa com pessoal no Orçamento de 2026",
@@ -2178,6 +2268,21 @@
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-11-12T17:36:06+00:00"
   },
+  "PLN 2/2026": {
+   "titulo": "Diretrizes para elaborar e executar o orçamento da União de 2027",
+   "o_que_muda": "Define as regras para elaborar e executar a Lei Orçamentária de 2027, que prevê as receitas e os gastos do governo federal. O projeto também trata de outras providências ligadas ao tema.",
+   "quem_e_afetado": "O governo federal, que deve seguir essas diretrizes ao preparar e executar o orçamento de 2027, e o Congresso Nacional, que analisa e vota o projeto.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 967,
+    "saida": 183
+   },
+   "fonte": "ementa",
+   "entrada": "ementa",
+   "fonte_hash": "c1a2e2ff50ba2ab1",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-10T00:06:02+00:00"
+  },
   "PLN 20/2026": {
    "titulo": "Crédito de R$ 520,5 milhões para ministérios e fundos regionais no orçamento de 2026",
    "o_que_muda": "Abre crédito suplementar de R$ 520.535.876,00 no Orçamento Fiscal de 2026 para quatro ministérios e para Operações Oficiais de Crédito. Os recursos vêm de superávit financeiro de 2025 (R$ 507.255.616,00) e do cancelamento de outras dotações (R$ 13.280.260,00). Quase todo o valor vai para financiar projetos do setor produtivo pelos fundos do Nordeste (R$ 109,3 milhões) e do Centro-Oeste (R$ 397,9 milhões). A lei vale desde a publicação.",
@@ -2192,6 +2297,21 @@
    "fonte_hash": "9f80368f154cef3c",
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-11-12T17:36:11+00:00"
+  },
+  "PLN 21/2026": {
+   "titulo": "Crédito de R$ 2,28 milhões para Justiça Eleitoral e Justiça do DF e Territórios",
+   "o_que_muda": "Abre crédito especial de R$ 2.284.945,00 no Orçamento da Seguridade Social de 2026, em favor da Justiça Eleitoral e da Justiça do Distrito Federal e dos Territórios. O dinheiro vem do cancelamento de outras dotações do orçamento, sem aumento do total. Do valor, R$ 2.224.926,00 vão ao Tribunal de Justiça do DF para pagar aposentadorias compulsórias de magistrados. Os R$ 60.019,00 restantes são divididos entre o TSE e os 27 TREs para a compensação financeira entre regimes de previdência.",
+   "quem_e_afetado": "Tribunal Superior Eleitoral, Tribunais Regionais Eleitorais e Tribunal de Justiça do Distrito Federal e dos Territórios, que passam a ter essas despesas em ações próprias no orçamento.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 19989,
+    "saida": 366
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "e09a9ef9914e1268",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-10T00:06:07+00:00"
   },
   "PLN 22/2026": {
    "titulo": "Crédito de R$ 34,9 milhões para o Serpro manter e adequar imóveis",
@@ -2268,6 +2388,51 @@
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-11-12T17:36:42+00:00"
   },
+  "PLN 32/2026": {
+   "titulo": "Crédito de R$ 223 mil para o Conselho Nacional do Ministério Público",
+   "o_que_muda": "Abre crédito suplementar de R$ 223.198,00 no Orçamento de 2026 para o Conselho Nacional do Ministério Público (CNMP). O valor reforça a ação \"Ativos Civis da União\", em Brasília. O dinheiro vem do cancelamento de verba da ação de ajuda de custo para moradia ou auxílio-moradia a agentes públicos. A lei vale desde a publicação.",
+   "quem_e_afetado": "O Conselho Nacional do Ministério Público, que recebe o reforço de verba. Também envolve a dotação de auxílio-moradia a agentes públicos do órgão, que tem parte do valor reduzida.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 12026,
+    "saida": 277
+   },
+   "fonte": "texto integral",
+   "entrada": "pdf",
+   "fonte_hash": "398eace0f28c0a56",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-10T00:06:13+00:00"
+  },
+  "PLN 34/2026": {
+   "titulo": "Crédito de R$ 15,2 milhões para três estatais no Orçamento de Investimento de 2026",
+   "o_que_muda": "Abre crédito suplementar de R$ 15.262.700,00 no Orçamento de Investimento de 2026 para BB Ativos, TBG e Companhia Docas do Ceará. A BB Ativos recebe R$ 5,3 milhões (recursos próprios), a TBG R$ 9.362.700,00 e a Docas do Ceará R$ 600 mil. Os valores de TBG e Docas vêm do cancelamento parcial de outras dotações de cada empresa, num total de R$ 9.962.700,00. A lei vale a partir da publicação.",
+   "quem_e_afetado": "A BB Ativos S.A., a Transportadora Brasileira Gasoduto Bolívia-Brasil (TBG) e a Companhia Docas do Ceará, estatais federais cujos orçamentos de investimento são reforçados.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 14754,
+    "saida": 340
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "d5e72b98ebf94493",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-10T00:06:18+00:00"
+  },
+  "PLN 9/2026": {
+   "titulo": "Crédito de R$ 4,2 milhões para imóveis da Justiça Eleitoral e do Trabalho",
+   "o_que_muda": "Abre crédito especial de R$ 4.208.728,00 no Orçamento da União para a Justiça Eleitoral e a Justiça do Trabalho. Desse valor, R$ 283.728 vão ao TRE de Alagoas para comprar imóvel anexo à sede, em Maceió. Outros R$ 3.925.000 vão ao TRT da 9ª Região (Paraná) para ampliar o edifício-sede, em Curitiba. Os recursos vêm do cancelamento de outras dotações dos mesmos órgãos.",
+   "quem_e_afetado": "O Tribunal Regional Eleitoral de Alagoas e o Tribunal Regional do Trabalho da 9ª Região (Paraná), que recebem os recursos. Também são afetadas as ações de custeio desses tribunais que tiveram verba cancelada.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 6763,
+    "saida": 346
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "98ef637a8ffd2244",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-10T00:06:22+00:00"
+  },
   "PLP 109/2025": {
    "titulo": "ANP poderá acessar notas fiscais eletrônicas de empresas de combustíveis",
    "o_que_muda": "Autoriza a ANP a obter dos órgãos fazendários dados de notas fiscais eletrônicas das empresas que ela regula. Os dados tratam de produção, venda, transporte, estoques e preços de derivados de petróleo, gás natural, combustíveis fósseis, biocombustíveis e combustíveis sintéticos. O acesso vale para a concessão e a autorização de operação dessas atividades, e a ANP deve manter o sigilo fiscal das informações. A lei entra em vigor na data de publicação.",
@@ -2276,6 +2441,21 @@
    "fonte_hash": "76df738d2f0b14bf",
    "modelo": "claude-opus-5-5",
    "gerado_em": "2026-11-10T12:22:17+00:00"
+  },
+  "PLP 131/2026": {
+   "titulo": "Regime de transição tributária para loteamentos com contrato de parceria averbado",
+   "o_que_muda": "Amplia o regime de transição da reforma tributária para quem vender imóveis de loteamentos com contrato de parceria averbado na matrícula até 31/12/2028. A opção deve ser formalizada até essa data e não pode ser desfeita para aquele imóvel. Quem optar não pode usar créditos de IBS e CBS. O pedido de registro do loteamento deve ser feito até 31/12/2032; do contrário, vale o regime regular de tributação.",
+   "quem_e_afetado": "Titulares de imóveis e empreendedores de parcelamento do solo (loteamentos) com contrato de parceria averbado na matrícula, que vendem lotes ou unidades.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 3716,
+    "saida": 274
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "efdeda9a432874df",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-10T00:06:25+00:00"
   },
   "PLP 150/2022": {
    "titulo": "Cria a Política Nacional de Bioeconomia e reduz juros de financiamentos ambientais",
@@ -2300,6 +2480,21 @@
    "fonte_hash": "a1bb210753c69907",
    "modelo": "claude-opus-5-5",
    "gerado_em": "2026-11-10T12:20:32+00:00"
+  },
+  "PLP 226/2025": {
+   "titulo": "Emendas parlamentares: exceção para fundos municipais de assistência social",
+   "o_que_muda": "Muda a regra das emendas parlamentares ao orçamento: continua proibida a emenda que possa gerar repasses a mais de um ente federativo ou entidade privada, mas a exceção passa a incluir os fundos municipais de assistência social. Hoje a exceção vale apenas para os fundos municipais de saúde. A lei entraria em vigor na data de sua publicação.",
+   "quem_e_afetado": "Parlamentares que apresentam emendas ao orçamento, municípios e seus fundos de saúde e de assistência social, e órgãos que executam essas emendas.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 2137,
+    "saida": 238
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "9302db5e62a470f6",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-10T00:06:29+00:00"
   },
   "PLP 230/2025": {
    "titulo": "Proíbe bloqueio de verbas do Fust, fundo de telecomunicações, e prorroga desconto",
@@ -2409,6 +2604,111 @@
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-11-18T17:56:49+00:00"
   },
+  "PRC 71/2025": {
+   "titulo": "Criação da Bancada Cristã na Câmara dos Deputados",
+   "o_que_muda": "Cria formalmente a Bancada Cristã no Regimento Interno da Câmara, formada por deputados que se declaram cristãos. Ela terá 1 Coordenação-Geral e 3 Vices-Coordenadorias, que substituem o titular em ordem. A bancada poderá participar com voz e voto das reuniões de líderes convocadas pelo Presidente da Câmara e falar 5 minutos por semana nas Comunicações de Liderança.",
+   "quem_e_afetado": "Deputados federais que declararem fé cristã no formulário de adesão no início da Legislatura. Também afeta a organização das reuniões de líderes e do tempo de fala da Câmara. O texto prevê que não haverá aumento de gastos.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 3217,
+    "saida": 291
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "7cf1d39080298964",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-10T00:06:34+00:00"
+  },
+  "PRN 1/2024": {
+   "titulo": "Cria comissão permanente do Congresso para dados, inteligência artificial e cibersegurança",
+   "o_que_muda": "Cria a Comissão Mista Permanente para Proteção de Dados, Inteligência Artificial e Segurança Cibernética (CMCIBER), formada por 11 senadores e 11 deputados federais, com igual número de suplentes. A comissão elabora e analisa projetos sobre o tema e escolhe os mais relevantes para tramitarem com prioridade. Também acompanha políticas do Governo Federal, faz audiências públicas e propõe políticas ao Poder Executivo. A resolução vale a partir da publicação.",
+   "quem_e_afetado": "Senadores e deputados federais que integrarão a comissão. Também envolve órgãos reguladores e dos Poderes Executivo e Judiciário e o Ministério Público, com os quais a comissão deve interagir.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 3758,
+    "saida": 316
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "d7863563c8f65937",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-10T00:06:38+00:00"
+  },
+  "PRS 63/2026": {
+   "titulo": "Empréstimo de até 200 milhões de euros para mobilidade urbana sustentável",
+   "o_que_muda": "Autoriza o Brasil a contratar empréstimo externo de até 200 milhões de euros com o banco alemão KfW para financiar parte do programa de mobilidade urbana sustentável (P-MUS). O dinheiro vem em parcela única, prevista para 2026, com juros fixos de 3,65% a 3,93%, carência de 24 meses e pagamento em 120 meses. A autorização vale por 540 dias após a publicação.",
+   "quem_e_afetado": "O Ministério das Cidades, que tem interesse na operação, e a União, autorizada a contratá-la. O programa de mobilidade urbana sustentável é financiado em parte com esses recursos.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 2334,
+    "saida": 276
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "c0a21e39d89aea64",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-10T00:06:46+00:00"
+  },
+  "PRS 64/2026": {
+   "titulo": "Renegociação de dívida de Gana com o Brasil por créditos à exportação",
+   "o_que_muda": "Autoriza o Brasil a renegociar com Gana dívidas de até US$ 74,8 milhões, referentes a financiamentos e seguros de exportações brasileiras vencidos entre 20/12/2022 e 31/12/2026. A dívida de 2022 será paga em 2039; as de 2023 a 2026, em duas parcelas, no 16º e no 17º ano após o vencimento. Os juros variam de 0,5% a 3% ao ano, mais 1% de mora. A autorização vale por 540 dias.",
+   "quem_e_afetado": "O governo brasileiro, como credor, e o governo de Gana, como devedor. Também envolve operações do Proex, do Seguro de Crédito à Exportação e do Fundo de Garantia à Exportação.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 3089,
+    "saida": 307
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "296d0a50bcd1f67c",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-10T00:06:49+00:00"
+  },
+  "PRS 66/2026": {
+   "titulo": "Empréstimo de US$ 90 milhões do BID a Goiás para modernizar a gestão fiscal",
+   "o_que_muda": "Autoriza Goiás a contratar empréstimo externo de US$ 90.366.254,00 com o BID, com garantia da União. O dinheiro financia parte do programa PROFISCO III – GO, de modernização da gestão fiscal. O prazo total é de até 294 meses, com 72 de carência, e o estado entra com contrapartida de US$ 10.112.711,00. A autorização vale por 540 dias.",
+   "quem_e_afetado": "O Estado de Goiás, que assume a dívida, e a União, que dá a garantia e pode exigir como contragarantia a vinculação de receitas do estado.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 3621,
+    "saida": 263
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "a6303580b65afea5",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-10T00:06:52+00:00"
+  },
+  "PRS 71/2026": {
+   "titulo": "Empréstimo do BID ao Maranhão para modernizar a gestão fiscal do estado",
+   "o_que_muda": "Autoriza o Maranhão a contratar empréstimo externo de US$ 52.875.000,00 com o BID, com garantia da União, para o projeto PROFISCO III MA. O prazo total é de até 294 meses, com 72 de carência e pagamentos semestrais. O estado entra com contrapartida de US$ 5.875.000,00. A autorização vale por 540 dias.",
+   "quem_e_afetado": "O Estado do Maranhão, que assume a dívida, e a União, que garante a operação e exige contragarantias do estado. Também envolve o BID, como credor.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 3592,
+    "saida": 247
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "02f478288a946340",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-10T00:06:55+00:00"
+  },
+  "PRS 76/2026": {
+   "titulo": "Alíquota da CBS e redutor para compras do governo em 2027",
+   "o_que_muda": "Fixa em 10,5% a alíquota de referência da CBS, tributo sobre bens e serviços, para 2027. Também define em 39,7% o redutor aplicado à CBS nas compras e contratações da administração pública direta, de autarquias e de fundações públicas, inclusive importações. O redutor segue as exceções do parágrafo único do art. 472 da Lei Complementar 214/2025. A resolução vale a partir da publicação.",
+   "quem_e_afetado": "Empresas e pessoas que vendem bens e serviços, e órgãos da administração pública direta, autarquias e fundações públicas que os contratam ou importam, no exercício de 2027.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 1470,
+    "saida": 266
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "d38bffde83d7e9f7",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-10T00:06:57+00:00"
+  },
   "REC 1/2026": {
    "titulo": "Recurso para que o projeto que revoga a Lei de Alienação Parental vá ao Plenário",
    "o_que_muda": "O recurso pede que o projeto que revoga a Lei de Alienação Parental seja votado no Plenário da Câmara, e não apenas em comissão. Hoje o projeto está sujeito à apreciação conclusiva, em que a comissão decide sem passar pelo Plenário. O recurso não altera a lei: só pede que o Plenário debata o projeto. Os autores defendem aperfeiçoar a lei, e citam os PLs 6351/2025 e 5899/2025.",
@@ -2456,6 +2756,111 @@
    "fonte_hash": "4ad7a05eff8fee98",
    "modelo": "claude-opus-5-5",
    "gerado_em": "2026-11-10T12:18:30+00:00"
+  },
+  "VET 10/2026": {
+   "titulo": "Veto parcial a mudanças no Auxílio Gás do Povo e no Cozimento Limpo",
+   "o_que_muda": "O veto retira quatro trechos do projeto que renomeia o Auxílio Gás e cria a gratuidade do botijão. O restante virou a Lei nº 15.348, de 13/02/2026. Foram vetadas a destinação das multas a revendas ao custeio da gratuidade e o uso de multas ambientais para biodigestores. Também foram vetadas a entrada de agentes com débitos na CCEE em mecanismo concorrencial e a revogação do prazo do adicional complementar.",
+   "quem_e_afetado": "Famílias do CadÚnico que recebem o auxílio, revendas de gás credenciadas, agentes devedores do setor elétrico ligados à CCEE e órgãos federais que operam o programa.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 30291,
+    "saida": 301
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "725f52854ed52642",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-10T00:07:02+00:00"
+  },
+  "VET 12/2026": {
+   "titulo": "Veto a trechos da lei do plano de carreira dos servidores do Senado",
+   "o_que_muda": "O Presidente da República vetou partes do projeto que muda o plano de carreira dos servidores do Senado. Foram vetados os reajustes de vencimentos previstos a partir de 1º/07/2027, 2028 e 2029, além da licença compensatória (1 dia de folga a cada 10 a 3 dias trabalhados) e as regras de cálculo da gratificação nas aposentadorias. Os vetos ainda dependem de análise do Congresso Nacional.",
+   "quem_e_afetado": "Servidores do Senado Federal em cargos efetivos, comissionados e funções comissionadas, além de aposentados e pensionistas que recebem a gratificação de desempenho.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 28131,
+    "saida": 275
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "db561252452dae43",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-10T00:07:06+00:00"
+  },
+  "VET 13/2025": {
+   "titulo": "Veto a celas separadas em lei sobre doenças inflamatórias intestinais",
+   "o_que_muda": "A Presidência vetou o trecho que previa celas separadas para presos com doença inflamatória intestinal durante as crises. O restante da lei, sancionada em 21 de maio de 2025, foi mantido. Ela cria a política nacional sobre Doença de Crohn e Retocolite Ulcerativa, com exames prioritários em até 30 dias após a consulta e a campanha Maio Roxo. O veto será analisado pelo Congresso Nacional.",
+   "quem_e_afetado": "Pessoas privadas de liberdade com doença inflamatória intestinal, que não terão celas separadas na crise, e o sistema prisional. A política atinge pacientes e o SUS.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 5606,
+    "saida": 277
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "64c04b20b6595172",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-10T00:07:09+00:00"
+  },
+  "VET 13/2026": {
+   "titulo": "Veto a reajustes e licença compensatória na carreira do Tribunal de Contas da União",
+   "o_que_muda": "O Presidente da República vetou partes do projeto que reorganiza a carreira dos servidores do TCU, entre elas as tabelas de reajuste de salários de 2027 a 2029 e a licença compensatória para quem ocupa função de confiança. Também vetou as regras de cálculo da gratificação de desempenho nas aposentadorias e pensões. Os motivos citados são o aumento de despesa com pessoal além do mandato, efeitos financeiros retroativos e conflito com a Constituição. O restante do projeto virou a Lei nº 15.351, de 17/2/2026.",
+   "quem_e_afetado": "Servidores do TCU da Carreira de Especialista, ocupantes de funções de confiança e cargos em comissão, aposentados e pensionistas com direito à gratificação de desempenho.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 36827,
+    "saida": 324
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "ba71611633be14f6",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-10T00:07:15+00:00"
+  },
+  "VET 14/2023": {
+   "titulo": "Veto parcial à Lei Geral do Esporte",
+   "o_que_muda": "O Presidente da República vetou partes da Lei Geral do Esporte, que virou a Lei nº 14.597, de 14/06/2023. Foram vetados, entre outros, o Conselho Nacional do Esporte, os fundos de esporte, os incentivos e isenções fiscais, a justiça desportiva própria e a arbitragem. A Lei Pelé não foi revogada. O restante da lei, como a Bolsa-Atleta e as regras de contratos de atletas, segue em vigor.",
+   "quem_e_afetado": "Atletas, clubes e entidades esportivas, torcedores, estados e municípios, além de empresas que poderiam usar incentivos fiscais ao esporte.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 208349,
+    "saida": 273
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "c5f64ac5ae79cd09",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-10T00:07:25+00:00"
+  },
+  "VET 16/2025": {
+   "titulo": "Veto à isenção de impostos de fundo para infraestrutura contra eventos climáticos",
+   "o_que_muda": "O veto retira da Lei nº 15.143/2025 o art. 14, que isentava de IRPJ, CSLL, PIS/Pasep e Cofins o fundo gerido nos termos do Decreto nº 12.412/2025. O restante da lei foi sancionado em 5 de junho de 2025. O texto vetado incluía também ganhos líquidos mensais e retenção na fonte sobre aplicações financeiras do fundo e de seus cotistas. A mensagem de veto aponta falta de estimativa de impacto orçamentário, de compensação e de limite de cinco anos de vigência.",
+   "quem_e_afetado": "O fundo de apoio à infraestrutura para recuperação e adaptação a eventos climáticos extremos e seus cotistas, que não terão a isenção prevista no artigo vetado. O veto ainda será apreciado pelo Congresso Nacional.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 19678,
+    "saida": 351
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "bfb5f34b80c827a7",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-10T00:07:31+00:00"
+  },
+  "VET 17/2026": {
+   "titulo": "Veto aos reajustes de 2027 e 2028 dos servidores do Ministério Público da União",
+   "o_que_muda": "O Presidente vetou os reajustes de 8% previstos para 1º/7/2027 e 1º/7/2028 aos servidores do Ministério Público da União e do CNMP. Fica mantido o reajuste de 8% a partir de 1º/7/2026. O veto se baseia na Lei de Responsabilidade Fiscal: parte do aumento de despesa com pessoal ocorreria após o fim do mandato presidencial. Também seguem valendo a Polícia Institucional como unidade de segurança e a denominação Inspetor e Agente de Polícia Institucional.",
+   "quem_e_afetado": "Servidores efetivos, ocupantes de cargos em comissão e de funções comissionadas do Ministério Público da União e do Conselho Nacional do Ministério Público, inclusive os que atuam na segurança institucional.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 9202,
+    "saida": 334
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "e549c5ed4defff08",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-10T00:07:38+00:00"
   }
  }
 }

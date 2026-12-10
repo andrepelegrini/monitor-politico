@@ -1,5 +1,5 @@
 {
-  "coletado_em": "2026-12-08T21:15:59+00:00",
+  "coletado_em": "2026-12-09T23:59:04+00:00",
   "fonte": "https://legis.senado.leg.br/dadosabertos",
   "resumo": {
     "sexo": {
@@ -408,6 +408,20 @@
       ],
       "uri_api": "https://legis.senado.leg.br/dadosabertos/senador/4994",
       "url_site": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/4994"
+    },
+    {
+      "id": 5976,
+      "nome": "Eduardo Girão",
+      "partido": "NOVO",
+      "uf": "CE",
+      "url_foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5976.jpg",
+      "condicao": "Titular",
+      "bloco": "Bloco Parlamentar Vanguarda",
+      "fim_mandato": "2027-01-31",
+      "email": "sen.eduardogirao@senado.leg.br",
+      "telefones": [],
+      "uri_api": "https://legis.senado.leg.br/dadosabertos/senador/5976",
+      "url_site": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/5976"
     },
     {
       "id": 3777,
@@ -1188,24 +1202,6 @@
       ],
       "uri_api": "https://legis.senado.leg.br/dadosabertos/senador/5322",
       "url_site": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/5322"
-    },
-    {
-      "id": 5974,
-      "nome": "Sargento Reginauro",
-      "partido": "PSDB",
-      "uf": "CE",
-      "url_foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5974.jpg",
-      "condicao": "1º Suplente",
-      "bloco": "Bloco Parlamentar Democracia",
-      "fim_mandato": "2027-01-31",
-      "email": null,
-      "telefones": [
-        "3303-6677",
-        "3303-6678",
-        "3303-6679"
-      ],
-      "uri_api": "https://legis.senado.leg.br/dadosabertos/senador/5974",
-      "url_site": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/5974"
     },
     {
       "id": 6331,

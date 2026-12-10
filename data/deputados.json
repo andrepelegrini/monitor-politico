@@ -1,5 +1,5 @@
 {
-  "coletado_em": "2026-12-08T21:15:58+00:00",
+  "coletado_em": "2026-12-09T23:59:03+00:00",
   "fonte": "https://dadosabertos.camara.leg.br/api/v2",
   "resumo": {
     "sexo": {
@@ -5786,10 +5786,10 @@
       "situacao": "Exercício",
       "condicao_eleitoral": "Titular",
       "gabinete": {
-        "predio": null,
-        "sala": null,
-        "andar": null,
-        "telefone": null,
+        "predio": "4",
+        "sala": "609",
+        "andar": "6",
+        "telefone": "3215-5609",
         "email": "dep.marangoni@camara.leg.br"
       },
       "uri_api": "https://dadosabertos.camara.leg.br/api/v2/deputados/220648",
@@ -6597,9 +6597,9 @@
       "condicao_eleitoral": "Titular",
       "gabinete": {
         "predio": "4",
-        "sala": "809",
-        "andar": "8",
-        "telefone": "3215-5809",
+        "sala": "746",
+        "andar": "7",
+        "telefone": "3215-5746",
         "email": "dep.mosesrodrigues@camara.leg.br"
       },
       "uri_api": "https://dadosabertos.camara.leg.br/api/v2/deputados/178997",
@@ -6741,9 +6741,9 @@
       "condicao_eleitoral": "Titular",
       "gabinete": {
         "predio": "4",
-        "sala": "746",
-        "andar": "7",
-        "telefone": "3215-5746",
+        "sala": "809",
+        "andar": "8",
+        "telefone": "3215-5809",
         "email": "dep.nicoletti@camara.leg.br"
       },
       "uri_api": "https://dadosabertos.camara.leg.br/api/v2/deputados/204479",
@@ -9260,10 +9260,10 @@
       "situacao": "Exercício",
       "condicao_eleitoral": "Titular",
       "gabinete": {
-        "predio": "4",
-        "sala": "962",
-        "andar": "9",
-        "telefone": "3215-5962",
+        "predio": null,
+        "sala": null,
+        "andar": null,
+        "telefone": null,
         "email": "dep.zucco@camara.leg.br"
       },
       "uri_api": "https://dadosabertos.camara.leg.br/api/v2/deputados/220552",

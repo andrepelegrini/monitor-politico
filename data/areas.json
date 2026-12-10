@@ -3638,6 +3638,16 @@
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-11-18T17:46:40+00:00"
   },
+  "PL 2525/2023": {
+   "assuntos": [
+    "Desastres e calamidades",
+    "Meio ambiente e clima",
+    "Agricultura e pesca"
+   ],
+   "fonte_hash": "ab572668a2d7c8da",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-10T00:07:43+00:00"
+  },
   "PL 2525/2024": {
    "assuntos": [
     "Crimes e penas",
@@ -5621,6 +5631,15 @@
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-11-18T17:47:30+00:00"
   },
+  "PL 4309/2021": {
+   "assuntos": [
+    "Meio ambiente e clima",
+    "Moradia e saneamento"
+   ],
+   "fonte_hash": "61ba9ac038dd1709",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-10T00:07:43+00:00"
+  },
   "PL 4319/2020": {
    "assuntos": [
     "Crimes e penas",
@@ -6090,6 +6109,14 @@
    "fonte_hash": "00a58df95a9c1f24",
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-11-18T17:47:37+00:00"
+  },
+  "PL 4734/2024": {
+   "assuntos": [
+    "Consumidor"
+   ],
+   "fonte_hash": "1ef8cae47052b006",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-10T00:07:43+00:00"
   },
   "PL 4740/2025": {
    "assuntos": [
@@ -6944,6 +6971,14 @@
    "fonte_hash": "6d41efc8f9033eb0",
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-11-18T17:47:55+00:00"
+  },
+  "PL 5875/2013": {
+   "assuntos": [
+    "SUS e atendimento"
+   ],
+   "fonte_hash": "dbae694710bf44c0",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-10T00:07:43+00:00"
   },
   "PL 5878/2025": {
    "assuntos": [
