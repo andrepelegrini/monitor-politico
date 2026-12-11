@@ -414,6 +414,21 @@
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-11-11T17:04:12+00:00"
   },
+  "PEC 287/2016": {
+   "titulo": "Reforma da Previdência: idade mínima, pensões e benefício assistencial",
+   "o_que_muda": "Fixa aposentadoria voluntária aos 65 anos de idade e 25 de contribuição para homens e mulheres, no INSS e nos regimes de servidores. O valor inicial é 51% da média das contribuições, mais 1 ponto por ano de contribuição, até 100%. A pensão por morte passa a ser 50% mais 10 pontos por dependente, e o benefício assistencial a idosos sobe de 65 para 70 anos, gradualmente. Há regras de transição para homens com 50 anos ou mais e mulheres com 45 anos ou mais.",
+   "quem_e_afetado": "Trabalhadores do INSS, servidores públicos efetivos, trabalhadores rurais, professores, dependentes que recebem pensão por morte e idosos ou pessoas com deficiência que pedem o benefício assistencial.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 33086,
+    "saida": 329
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "ec9ff39968a39764",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-11T02:36:03+00:00"
+  },
   "PEC 293/2004": {
    "titulo": "Reforma tributária: controle da carga, ICMS, partilha e política industrial",
    "o_que_muda": "Muda o Sistema Tributário e cria um controle da carga tributária nacional, com limites ligados a receita, PIB e dívida pública. Isenta de imposto de importação obras de arte de artistas brasileiros e de estrangeiros sobre temas brasileiros. Prevê programa de renda mínima da União e eleva de 22 para 25% a cota-parte dos Municípios no ICMS. O Poder Executivo deve propor política de desenvolvimento industrial em 120 dias e o Senado, revisão do sistema para 2007.",
@@ -1268,6 +1283,21 @@
    "fonte_hash": "0df1e02eb54fcc14",
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-11-23T21:03:08+00:00"
+  },
+  "PL 3630/2025": {
+   "titulo": "Divulgação de imagens de crimes flagrados em estabelecimentos comerciais",
+   "o_que_muda": "O projeto permite divulgar imagens e áudios de pessoas flagradas cometendo crime dentro de estabelecimento comercial, sem a restrição da Lei Geral de Proteção de Dados. A divulgação deve ter o fim de identificar o infrator, alertar a população ou colaborar com autoridades. Não pode expor terceiros sem ligação com o crime e deve respeitar, quando possível, a necessidade e a proporcionalidade. A lei entraria em vigor na data de sua publicação.",
+   "quem_e_afetado": "Donos e responsáveis por estabelecimentos comerciais com câmeras de vigilância, pessoas flagradas cometendo crimes nesses locais e quem aparece nas imagens.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 2811,
+    "saida": 296
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "2d02f29344e4c9f8",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-11T02:36:07+00:00"
   },
   "PL 3716/2026": {
    "titulo": "Revoga regra que põe só nos geradores o custo de baterias no sistema elétrico",
@@ -2634,6 +2664,21 @@
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-12-10T00:06:38+00:00"
   },
+  "PRN 1/2026": {
+   "titulo": "Continuidade da comissão sobre violência contra a mulher e regras comuns a três comissões",
+   "o_que_muda": "Torna contínuo o funcionamento da Comissão Mista de Combate à Violência contra a Mulher e unifica as regras de organização dela e de outras duas comissões mistas permanentes. As comissões de Mudanças Climáticas e de Migrações Internacionais e Refugiados passam a ter mandato anual de presidente e vice. Cada comissão terá 11 deputados e 11 senadores, com suplentes. A resolução vale a partir da sessão legislativa seguinte à publicação.",
+   "quem_e_afetado": "Deputados e senadores que integram ou venham a integrar as três comissões mistas, além dos líderes partidários que indicam seus membros.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 8691,
+    "saida": 276
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "99ff7946e5af67e8",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-11T02:36:14+00:00"
+  },
   "PRS 63/2026": {
    "titulo": "Empréstimo de até 200 milhões de euros para mobilidade urbana sustentável",
    "o_que_muda": "Autoriza o Brasil a contratar empréstimo externo de até 200 milhões de euros com o banco alemão KfW para financiar parte do programa de mobilidade urbana sustentável (P-MUS). O dinheiro vem em parcela única, prevista para 2026, com juros fixos de 3,65% a 3,93%, carência de 24 meses e pagamento em 120 meses. A autorização vale por 540 dias após a publicação.",
@@ -2757,6 +2802,21 @@
    "modelo": "claude-opus-5-5",
    "gerado_em": "2026-11-10T12:18:30+00:00"
   },
+  "VET 1/2026": {
+   "titulo": "Veto total à idade máxima nacional para entrar na PM e nos bombeiros militares",
+   "o_que_muda": "O Presidente da República vetou por inteiro o projeto que fixava idade máxima nacional para ingresso nas polícias militares e nos corpos de bombeiros militares. O projeto previa no máximo 35 anos na data do edital do concurso, e 40 anos para oficiais médicos, de saúde ou de outras especializações. O veto alega inconstitucionalidade e contrariedade ao interesse público. O Congresso Nacional ainda aprecia o veto.",
+   "quem_e_afetado": "Candidatos a concursos de polícias militares e bombeiros militares dos Estados e do Distrito Federal, e os governos estaduais e distrital, que organizam esses concursos.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 3154,
+    "saida": 279
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "57889ea624df64a7",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-11T02:36:18+00:00"
+  },
   "VET 10/2026": {
    "titulo": "Veto parcial a mudanças no Auxílio Gás do Povo e no Cozimento Limpo",
    "o_que_muda": "O veto retira quatro trechos do projeto que renomeia o Auxílio Gás e cria a gratuidade do botijão. O restante virou a Lei nº 15.348, de 13/02/2026. Foram vetadas a destinação das multas a revendas ao custeio da gratuidade e o uso de multas ambientais para biodigestores. Também foram vetadas a entrada de agentes com débitos na CCEE em mecanismo concorrencial e a revogação do prazo do adicional complementar.",
@@ -2861,6 +2921,381 @@
    "fonte_hash": "e549c5ed4defff08",
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-12-10T00:07:38+00:00"
+  },
+  "VET 18/2024": {
+   "titulo": "Veto parcial à lei do novo ensino médio sobre vestibular e Enem",
+   "o_que_muda": "O veto retira da lei do ensino médio a regra que faria os processos seletivos do ensino superior considerarem também a parte flexível do currículo (os itinerários). Essa regra permitiria ao estudante escolher uma área do conhecimento para a prova, a partir de 2027. Com o veto, esse dispositivo e o prazo de 2027 deixam de valer. O restante da Lei nº 14.945/2024 foi sancionado, como as 2.400 horas de formação geral básica e as 600 horas de itinerários.",
+   "quem_e_afetado": "Estudantes do ensino médio e candidatos a vagas no ensino superior, além das instituições que realizam processos seletivos para ingresso na graduação.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 17362,
+    "saida": 287
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "919dc38d3dc4fd2c",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-11T02:36:22+00:00"
+  },
+  "VET 21/2025": {
+   "titulo": "Veto a testes sorológicos na política contra o HPV",
+   "o_que_muda": "O veto retira da Política Nacional de Enfrentamento da Infecção por HPV os \"testes sorológicos\" da lista de ações de diagnóstico. A lei já sancionada (Lei nº 15.174, de 22/07/2025) mantém as demais: exame físico, testes locais, colposcopia, citologia, biópsia e testes moleculares. O veto diz que a Organização Mundial da Saúde não indica esse exame para diagnosticar o HPV. A lei entra em vigor 90 dias após a publicação.",
+   "quem_e_afetado": "Pessoas com suspeita ou diagnóstico de infecção por HPV atendidas no SUS e os serviços de saúde, que deixam de ter o teste sorológico previsto na lista de ações diagnósticas da lei.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 4361,
+    "saida": 306
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "48321229a065f089",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-11T02:36:25+00:00"
+  },
+  "VET 24/2024": {
+   "titulo": "Veto à inclusão de eventos esportivos no vale-cultura",
+   "o_que_muda": "O Presidente vetou por completo o projeto que incluía eventos esportivos entre as áreas culturais do vale-cultura. Com o veto, a lista de áreas do benefício não é alterada. O Congresso Nacional ainda vai analisar o veto e pode mantê-lo ou derrubá-lo.",
+   "quem_e_afetado": "Trabalhadores que recebem ou poderiam usar o vale-cultura e os organizadores de eventos esportivos, que poderiam ser incluídos no benefício pelo projeto.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 3043,
+    "saida": 221
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "13466293b572316a",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-11T02:36:28+00:00"
+  },
+  "VET 24/2025": {
+   "titulo": "Veto à destinação de 5% da compensação ambiental a fundo de visitação a parques",
+   "o_que_muda": "O veto retira da lei o trecho que destinava 5% dos valores de compensação ambiental fixados pelos órgãos licenciadores ao fundo privado de incentivo à visitação a unidades de conservação. Compensação ambiental é o pagamento exigido de empreendimentos que causam impacto ao meio ambiente. O restante da Lei nº 15.180, de 25 de julho de 2025, foi sancionado, inclusive o fundo, que mantém outras fontes de recursos, como doações e rendimentos. A justificativa do veto é que a vinculação obrigatória dos recursos de estados e municípios contraria o pacto federativo.",
+   "quem_e_afetado": "Órgãos ambientais estaduais e municipais que fixam compensação ambiental, o ICMBio e os demais órgãos que poderão criar o fundo, além de empreendimentos sujeitos a essa compensação.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 13611,
+    "saida": 353
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "9d6de74d1bfabd9c",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-11T02:36:32+00:00"
+  },
+  "VET 24/2026": {
+   "titulo": "Veto total a projeto que destinava 5% das multas de trânsito ao Fundo de Segurança Pública",
+   "o_que_muda": "O Presidente da República vetou por inteiro o projeto que destinava 5% da arrecadação das multas de trânsito ao Fundo Nacional de Segurança Pública (FNSP). O projeto também incluía a segurança viária e os agentes de trânsito entre as áreas apoiadas pelo fundo. O veto alega inconstitucionalidade e contrariedade ao interesse público, e o Congresso ainda deve apreciá-lo.",
+   "quem_e_afetado": "Estados, Distrito Federal e Municípios, que arrecadam as multas de trânsito, além de agentes de trânsito e órgãos de segurança pública e de trânsito que poderiam receber recursos do FNSP.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 4410,
+    "saida": 294
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "1758254a138d5eb7",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-11T02:36:36+00:00"
+  },
+  "VET 26/2024": {
+   "titulo": "Veto parcial ao Estatuto da Segurança Privada",
+   "o_que_muda": "O veto retira da lei do Estatuto da Segurança Privada cinco trechos: monitoramento de presos por empresas, comprovante de contribuição sindical, limites a capital estrangeiro e de bancos, e prazo de 90 dias para regulamentar. O restante do Estatuto foi sancionado como Lei nº 14.967, de 9/9/2024. Foram vetados o § 2º do art. 7º, o inciso VI do art. 19, os §§ 2º a 5º do art. 20 e o art. 71.",
+   "quem_e_afetado": "Empresas de segurança privada, instituições financeiras, investidores estrangeiros e o Poder Executivo, além de sindicatos e do sistema prisional, que tinham trechos específicos do projeto.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 57062,
+    "saida": 298
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "34ca3d119e58861a",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-11T02:36:42+00:00"
+  },
+  "VET 26/2025": {
+   "titulo": "Veto parcial à lei que atualiza regras de rádio e TV e renovação de outorgas",
+   "o_que_muda": "O Presidente vetou partes do projeto que atualiza as leis de radiodifusão; o restante virou a Lei nº 15.182, de 30/7/2025. Foram vetadas as definições de classe e preço mínimo de emissoras, a regra para analisar mudança de cobertura e a nova redação sobre o direito à renovação de outorga. Também foram vetados trechos sobre pedidos de renovação indeferidos e revogações de regras que mantêm emissoras funcionando durante a renovação.",
+   "quem_e_afetado": "Emissoras de rádio e TV, incluindo rádios comunitárias, que pedem renovação de outorga (autorização para funcionar) ou querem ampliar a área de cobertura, e o órgão do governo que cuida dessas outorgas.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 14110,
+    "saida": 315
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "8a6a839a1cdb374f",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-11T02:36:46+00:00"
+  },
+  "VET 27/2024": {
+   "titulo": "Veto à prorrogação automática de incentivos para tecnologia e semicondutores",
+   "o_que_muda": "O veto retira da lei o trecho que prorrogaria automaticamente, até 31/12/2073, os incentivos ao setor de tecnologia e semicondutores. A prorrogação valeria se a lei de diretrizes orçamentárias dispensasse o limite de 5 anos. Sem esse trecho, os incentivos vigoram até 31/12/2029. O restante da Lei nº 14.968/2024 foi sancionado.",
+   "quem_e_afetado": "Empresas de tecnologia da informação e comunicação e de semicondutores que usam os incentivos fiscais dessas leis, que ficam com o prazo de 31/12/2029. O Congresso Nacional decide se mantém ou derruba o veto.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 28811,
+    "saida": 290
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "f58523bb505bca34",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-11T02:36:51+00:00"
+  },
+  "VET 27/2026": {
+   "titulo": "Veto parcial a regras de deveres dos conselheiros dos direitos da criança",
+   "o_que_muda": "O veto retira da Lei nº 15.426/2026 o dever de respeitar decisões legítimas dos Poderes e o trecho que previa perda da função por descumprimento de deveres. O restante da lei foi sancionado: lista oito deveres dos conselheiros e exige relatório de atividades ao menos semestral. O Congresso Nacional ainda aprecia o veto.",
+   "quem_e_afetado": "Membros dos Conselhos dos Direitos da Criança e do Adolescente nacional, estaduais, distrital e municipais, e a sociedade que acompanha o trabalho desses conselhos.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 6004,
+    "saida": 253
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "108bc513cfa6ce1a",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-11T02:36:55+00:00"
+  },
+  "VET 29/2024": {
+   "titulo": "Veto parcial à lei de modernização do turismo",
+   "o_que_muda": "O Presidente vetou partes do projeto que moderniza o turismo, e o restante virou a Lei nº 14.978, de 18/9/2024. Foram vetados: a exclusão de condomínios-hotel da Lei Geral do Turismo, os limites à responsabilidade de hotéis e agências por danos, a regra sobre hospedagem de menores, trechos sobre licitações do fundo de aviação civil e a transferência de empregados da Infraero. O Congresso Nacional ainda aprecia os vetos.",
+   "quem_e_afetado": "Hotéis, condomínios com serviços de hotelaria, agências de turismo e consumidores, além de menores hospedados, empregados da Infraero e órgãos do setor aeroportuário.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 38908,
+    "saida": 288
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "83e0bc54540acc83",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-11T02:37:00+00:00"
+  },
+  "VET 30/2025": {
+   "titulo": "Veto parcial a regras para compra de equipamentos de diagnóstico e terapia no SUS",
+   "o_que_muda": "O Presidente vetou os §§ 2º a 5º do novo art. 44-A da Lei de Licitações, que detalhavam exigências para comprar equipamentos de diagnóstico ou terapia no SUS. Permanecem o caput e o § 1º: a licitação deve considerar o aproveitamento do equipamento ao longo da vida útil, e o edital deve trazer a capacidade instalada ou um plano de atendimento aos requisitos de operação. Os trechos vetados previam plano com orçamento, treinamento e obras, comprovações em 6 meses, manutenção por 5 anos e sanções a agentes públicos. A lei entra em vigor 180 dias após a publicação.",
+   "quem_e_afetado": "Órgãos públicos que compram equipamentos de diagnóstico ou terapia para o SUS por licitação, e os agentes que conduzem esses processos. Os vetos serão apreciados pelo Congresso Nacional.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 5130,
+    "saida": 374
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "9c4f129e28f8c4d5",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-11T02:37:04+00:00"
+  },
+  "VET 30/2026": {
+   "titulo": "Veto parcial ao marco legal do transporte público coletivo urbano",
+   "o_que_muda": "O Presidente vetou partes do projeto que cria o marco legal do transporte público coletivo urbano; o restante virou a Lei nº 15.432, de 13 de junho de 2026. Foram vetados, entre outros, a regra de que gratuidades e descontos não podem ser custeados pelos passageiros, a isenção de pedágio para ônibus urbanos, o subsídio federal às tarifas e o uso de 60% da Cide em áreas urbanas. O Congresso Nacional ainda analisará os vetos. A lei entra em vigor 1 ano após a publicação.",
+   "quem_e_afetado": "Municípios, Estados, Distrito Federal e União, que organizam e financiam o transporte coletivo, além das empresas operadoras e dos passageiros.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 63660,
+    "saida": 304
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "8583cab7dfed8e3d",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-11T02:37:09+00:00"
+  },
+  "VET 32/2025": {
+   "titulo": "Veto parcial ao Estatuto Digital da Criança e do Adolescente",
+   "o_que_muda": "O Presidente vetou três trechos do projeto que protege crianças e adolescentes em ambientes digitais. Foram vetados: o papel da Anatel de encaminhar ordens de bloqueio de serviços (§ 7º do art. 35), o destino das multas ao Fundo Nacional para a Criança e o Adolescente (art. 36) e o prazo de 1 ano para a lei entrar em vigor (art. 41). O restante virou a Lei nº 15.211, de 17 de setembro de 2025. O Congresso Nacional ainda aprecia os vetos.",
+   "quem_e_afetado": "Empresas de produtos e serviços digitais acessíveis a crianças e adolescentes, a Anatel, o Fundo Nacional para a Criança e o Adolescente, além de crianças, adolescentes e suas famílias.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 41994,
+    "saida": 329
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "501c950515404fd2",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-11T02:37:15+00:00"
+  },
+  "VET 33/2025": {
+   "titulo": "Veto a prazo para uso de verbas da covid-19 nos fundos de saúde",
+   "o_que_muda": "O veto retira da lei o trecho que permitia a estados, DF e municípios executar até 31/12/2025 os repasses federais da covid-19. O restante da lei foi sancionado: a transferência de saldos dos fundos de saúde vale até o fim de 2025. Saldos de repasses feitos até 31/12/2023 ficam dispensados de uma exigência da Lei Complementar 172/2020.",
+   "quem_e_afetado": "Estados, Distrito Federal e municípios que receberam repasses do Fundo Nacional de Saúde para enfrentar a covid-19 e têm saldos em seus fundos de saúde.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 3953,
+    "saida": 261
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "1855247e0206a5fb",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-11T02:37:20+00:00"
+  },
+  "VET 38/2025": {
+   "titulo": "Veto parcial à lei sobre a profissão de condutor de ambulância",
+   "o_que_muda": "O Presidente vetou quatro trechos da lei que regula a atividade de condutor de ambulância (Lei nº 15.250/2025), que foi sancionada com o restante do texto. Foram vetadas a exigência de ensino médio completo, o prazo de 60 meses para cumprir os requisitos e duas previsões que deixavam ao Poder Executivo definir outras atribuições e requisitos. Vetos ainda serão apreciados pelo Congresso Nacional.",
+   "quem_e_afetado": "Condutores de ambulância, seus empregadores e os serviços de atendimento de urgência. Também o Congresso Nacional, que analisará os vetos.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 6445,
+    "saida": 268
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "45cbaaa5a929fccb",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-11T02:37:24+00:00"
+  },
+  "VET 39/2024": {
+   "titulo": "Veto parcial à lei sobre subsistemas esportivos privados",
+   "o_que_muda": "O Presidente vetou o artigo que revogava os arts. 13, 14, 18 e 18-A da Lei Pelé, que fixam critérios para entidades esportivas receberem isenções fiscais. O restante virou a Lei nº 15.041/2024, que define COB, CPB, CBC, CBCP, CBDE e CBDU como subsistemas esportivos próprios dentro do Sinesp. Segundo o veto, a revogação poderia causar renúncia de receita sem estimativa de impacto orçamentário e financeiro, exigida pelo art. 113 do ADCT.",
+   "quem_e_afetado": "Entidades esportivas que podem receber isenções fiscais pela Lei Pelé e as organizações que integram o Sinesp, como comitês, confederações e organizações sociais sem fins lucrativos do esporte.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 4444,
+    "saida": 326
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "5ac755cf271b6bb3",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-11T02:37:28+00:00"
+  },
+  "VET 4/2026": {
+   "titulo": "Veto parcial à lei que amplia a política de incentivo ao cacau de qualidade",
+   "o_que_muda": "O Presidente vetou dois trechos do projeto que altera a Política Nacional de Incentivo à Produção de Cacau de Qualidade. Um previa a criação de um fundo nacional de apoio à pesquisa, extensão agrícola e promoção do cacau. O outro dava à Ceplac a responsabilidade pelo planejamento estratégico quinquenal do cacau e previa recursos humanos e financeiros. O restante virou a Lei nº 15.337, de 8 de janeiro de 2026.",
+   "quem_e_afetado": "Produtores de cacau, a cadeia produtiva do cacau e a Ceplac, órgão ligado ao Ministério da Agricultura e Pecuária. O Congresso Nacional decide se mantém ou derruba os vetos.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 8244,
+    "saida": 314
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "72b8b3771aa60912",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-11T02:37:31+00:00"
+  },
+  "VET 40/2025": {
+   "titulo": "Veto parcial à Política Nacional de Linguagem Simples",
+   "o_que_muda": "O Presidente vetou o art. 7º da lei que institui a Política Nacional de Linguagem Simples. Esse artigo previa um servidor responsável pela linguagem simples em cada órgão público. Ele deveria treinar quem escreve os textos e fiscalizar o cumprimento da lei. O restante da lei (Lei nº 15.263, de 14/11/2025) foi sancionado e vale desde a publicação.",
+   "quem_e_afetado": "Órgãos e entidades públicos da União, dos Estados, do Distrito Federal e dos Municípios, que deixam de ter essa obrigação, e os cidadãos que recebem comunicações oficiais.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 6722,
+    "saida": 267
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "ab4d2cf3781e23cb",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-11T02:37:35+00:00"
+  },
+  "VET 43/2025": {
+   "titulo": "Veto a punição de escolas sem água potável",
+   "o_que_muda": "O veto retira da lei a possibilidade de suspender o repasse do Programa Dinheiro Direto na Escola a escolas que não garantam água potável. Foram vetados o inciso IV e o § 5º do art. 26 da Lei 11.947/2009. O restante vira a Lei 15.276/2025, de 28/11/2025: água potável vira garantia na educação e recursos escolares podem ser usados em saneamento, inclusive em emergências.",
+   "quem_e_afetado": "Escolas e redes de ensino, seus mantenedores, estudantes e comunidades escolares, além de governos responsáveis por repassar e fiscalizar recursos da alimentação e do saneamento escolar.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 5939,
+    "saida": 269
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "19cf36bffe7dd21f",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-11T02:37:38+00:00"
+  },
+  "VET 44/2025": {
+   "titulo": "Veto total à distribuição pelo SUS do cordão de girassol para deficiências ocultas",
+   "o_que_muda": "O Presidente da República vetou integralmente o projeto que obrigava o SUS a distribuir o cordão de fita com girassóis, usado para identificar pessoas com deficiências ocultas. O projeto incluía o cordão entre os itens do Estatuto da Pessoa com Deficiência, ao lado de órteses e próteses. O veto alega contrariedade ao interesse público por criar despesa contínua sem estimativa de impacto, fonte de custeio ou compensação. O Congresso Nacional ainda aprecia o veto.",
+   "quem_e_afetado": "Pessoas com deficiências ocultas que poderiam receber o cordão pelo SUS e o próprio SUS, que passaria a distribuí-lo. O veto mantém a regra atual, sem essa obrigação.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 3388,
+    "saida": 318
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "9dee364964a0d9bd",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-11T02:37:42+00:00"
+  },
+  "VET 45/2025": {
+   "titulo": "Veto a reajustes de 2027 e 2028 de servidores do Judiciário da União",
+   "o_que_muda": "O Presidente vetou os reajustes de 8% previstos para julho de 2027 e julho de 2028 aos servidores do Judiciário da União. Foi mantido o reajuste de 8% a partir de 1º de julho de 2026. A justificativa do veto é que as parcelas seriam aplicadas após o fim do mandato presidencial, o que a Lei de Responsabilidade Fiscal proíbe. Os vetos serão analisados pelo Congresso Nacional.",
+   "quem_e_afetado": "Servidores do Poder Judiciário da União: analistas, técnicos e auxiliares judiciários, além de quem ocupa cargos em comissão (CJ) e funções comissionadas (FC).",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 8452,
+    "saida": 290
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "453655aecc6374f5",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-11T02:37:46+00:00"
+  },
+  "VET 46/2023": {
+   "titulo": "Veto parcial a mudanças na Lei de Licitações e nos convênios com a União",
+   "o_que_muda": "O Presidente vetou partes do projeto que alterava a Lei de Licitações (Lei 14.133/2021). Foram vetados: a regra do modo de disputa fechado em licitações acima de R$ 1,5 milhão, o reaproveitamento de saldos de contrato rescindido, o prazo máximo de 30 dias para liquidar e pagar, e a liberação de recursos de convênios em parcela única. O restante virou a Lei nº 14.770/2023, de 22/12/2023.",
+   "quem_e_afetado": "Órgãos públicos de todos os níveis que fazem licitações e contratos, empresas contratadas, entidades filantrópicas e sem fins lucrativos, e quem celebra convênios com a União.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 13896,
+    "saida": 296
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "9145ec940c09a547",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-11T02:37:49+00:00"
+  },
+  "VET 47/2025": {
+   "titulo": "Veto total ao símbolo nacional de acessibilidade da visão monocular",
+   "o_que_muda": "O Presidente da República vetou por completo o projeto que criaria o Símbolo Nacional de Acessibilidade da Pessoa com Visão Monocular. O projeto previa o uso obrigatório e visível do símbolo em locais e serviços acessíveis a pessoas com deficiência, e proibia outros usos. O veto se baseia na contrariedade ao interesse público, segundo o Ministério da Saúde, por criar tratamento diferenciado entre pessoas com deficiência. O Congresso Nacional vai apreciar o veto.",
+   "quem_e_afetado": "Pessoas com visão monocular e demais pessoas com deficiência. Também seriam afetados os responsáveis por locais e serviços que teriam de exibir o símbolo, caso o projeto virasse lei.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 2867,
+    "saida": 312
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "36cde4fb353ba79e",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-11T02:37:53+00:00"
+  },
+  "VET 48/2025": {
+   "titulo": "Veto parcial ao porte de arma para policiais legislativos estaduais e distritais",
+   "o_que_muda": "O veto retira da Lei nº 15.306/2025 dois trechos que dispensavam policiais legislativos de comprovar capacidade técnica e aptidão psicológica para ter porte de arma. A lei sancionada inclui os policiais legislativos entre os que têm porte de arma (art. 6º, inciso VI, do Estatuto do Desarmamento) e vale desde a publicação, em 22/12/2025. O Congresso Nacional ainda vai apreciar o veto.",
+   "quem_e_afetado": "Policiais legislativos das Assembleias Legislativas dos Estados e da Câmara Legislativa do Distrito Federal. O veto também alcança as regras de dispensa de requisitos para integrantes de forças armadas e polícias.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 4226,
+    "saida": 303
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "6b7972104f83957c",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-11T02:37:56+00:00"
+  },
+  "VET 50/2026": {
+   "titulo": "Veto à dispensa de exigências para municípios de até 65 mil habitantes",
+   "o_que_muda": "O veto retira da lei o artigo que dispensaria municípios com até 65.000 habitantes de comprovar que estão em dia com tributos, empréstimos e prestação de contas para receber transferências voluntárias. Essas exigências seguem valendo para esses municípios. O restante da lei, sancionada como Lei Complementar nº 237, de 15/09/2026, continua em vigor. Ele inclui datacenter, apoio a pessoas com câncer e com deficiência e resseguradoras locais entre as exceções às regras de benefícios tributários.",
+   "quem_e_afetado": "Municípios com até 65.000 habitantes que recebem transferências voluntárias da União. Também são afetados os setores incluídos nas exceções da lei sancionada, como datacenters e resseguradoras locais.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 7042,
+    "saida": 315
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "79b021cdc15ffb29",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-11T02:38:00+00:00"
   }
  }
 }

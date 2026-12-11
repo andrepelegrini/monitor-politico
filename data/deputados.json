@@ -1,10 +1,10 @@
 {
-  "coletado_em": "2026-12-09T23:59:03+00:00",
+  "coletado_em": "2026-12-11T02:28:06+00:00",
   "fonte": "https://dadosabertos.camara.leg.br/api/v2",
   "resumo": {
     "sexo": {
       "mulheres": 89,
-      "homens": 423,
+      "homens": 424,
       "mulheres_por_partido": {
         "PL": 18,
         "PT": 16,
@@ -2007,9 +2007,9 @@
       "condicao_eleitoral": "Titular",
       "gabinete": {
         "predio": "4",
-        "sala": "901",
+        "sala": "962",
         "andar": "9",
-        "telefone": "3215-5901",
+        "telefone": "3215-5962",
         "email": "dep.daianasantos@camara.leg.br"
       },
       "uri_api": "https://dadosabertos.camara.leg.br/api/v2/deputados/220555",
@@ -6588,6 +6588,24 @@
       "url_site": "https://www.camara.leg.br/deputados/160561"
     },
     {
+      "id": 238160,
+      "nome": "Moaceny Félix",
+      "partido": "MDB",
+      "uf": "CE",
+      "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/238160.jpg",
+      "situacao": "Exercício",
+      "condicao_eleitoral": "Suplente",
+      "gabinete": {
+        "predio": null,
+        "sala": null,
+        "andar": null,
+        "telefone": null,
+        "email": "dep.moacenyfelix@camara.leg.br"
+      },
+      "uri_api": "https://dadosabertos.camara.leg.br/api/v2/deputados/238160",
+      "url_site": "https://www.camara.leg.br/deputados/238160"
+    },
+    {
       "id": 178997,
       "nome": "Moses Rodrigues",
       "partido": "UNIÃO",
@@ -9260,10 +9278,10 @@
       "situacao": "Exercício",
       "condicao_eleitoral": "Titular",
       "gabinete": {
-        "predio": null,
-        "sala": null,
-        "andar": null,
-        "telefone": null,
+        "predio": "4",
+        "sala": "901",
+        "andar": "9",
+        "telefone": "3215-5901",
         "email": "dep.zucco@camara.leg.br"
       },
       "uri_api": "https://dadosabertos.camara.leg.br/api/v2/deputados/220552",

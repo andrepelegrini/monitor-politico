@@ -757,6 +757,15 @@
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-11-19T18:07:36+00:00"
   },
+  "PDC 863/2017": {
+   "assuntos": [
+    "Acordos internacionais",
+    "Pessoas idosas"
+   ],
+   "fonte_hash": "50d4d99bbbc4e8b0",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-11T02:38:08+00:00"
+  },
   "PDL 1020/2025": {
    "assuntos": [
     "Acordos internacionais",
@@ -2009,6 +2018,16 @@
    "fonte_hash": "d4351f231e6bdc13",
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-11-18T17:46:06+00:00"
+  },
+  "PEC 26/2026": {
+   "assuntos": [
+    "Orçamento e regras fiscais",
+    "Impostos e contribuições",
+    "Justiça e tribunais"
+   ],
+   "fonte_hash": "b48d5f9c66ab034f",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-11T02:38:08+00:00"
   },
   "PEC 293/2004": {
    "assuntos": [
@@ -4245,6 +4264,14 @@
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-11-18T17:46:56+00:00"
   },
+  "PL 2979/2023": {
+   "assuntos": [
+    "Escolas e educação básica"
+   ],
+   "fonte_hash": "98a59073ad717611",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-11T02:38:08+00:00"
+  },
   "PL 2996/2024": {
    "assuntos": [
     "Empresas, crédito e dívidas"
@@ -6144,6 +6171,16 @@
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-11-18T17:47:37+00:00"
   },
+  "PL 4754/2024": {
+   "assuntos": [
+    "Crimes e penas",
+    "Crianças e adolescentes",
+    "Servidores e órgãos públicos"
+   ],
+   "fonte_hash": "9057d7a856841694",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-11T02:38:08+00:00"
+  },
   "PL 4768/2016": {
    "assuntos": [
     "Trabalho e emprego",
@@ -6595,6 +6632,14 @@
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-11-18T17:47:46+00:00"
   },
+  "PL 5478/2025": {
+   "assuntos": [
+    "SUS e atendimento"
+   ],
+   "fonte_hash": "bc9325dc66d60649",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-11T02:38:08+00:00"
+  },
   "PL 5486/2020": {
    "assuntos": [
     "Pessoas com deficiência"
@@ -6834,6 +6879,15 @@
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-11-18T17:47:55+00:00"
   },
+  "PL 5742/2026": {
+   "assuntos": [
+    "Impostos e contribuições",
+    "Esporte"
+   ],
+   "fonte_hash": "7bbdb09af18d7b1f",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-11T02:38:08+00:00"
+  },
   "PL 5744/2023": {
    "assuntos": [
     "Crimes e penas",
@@ -6842,6 +6896,15 @@
    "fonte_hash": "62aa9c4babc4926c",
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-11-18T17:47:55+00:00"
+  },
+  "PL 5756/2026": {
+   "assuntos": [
+    "Escolas e educação básica",
+    "Internet e telecomunicações"
+   ],
+   "fonte_hash": "e4c84b708152e3c9",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-11T02:38:08+00:00"
   },
   "PL 5760/2023": {
    "assuntos": [
@@ -7166,6 +7229,16 @@
    "fonte_hash": "8815f9caeb7b384c",
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-11-18T17:48:04+00:00"
+  },
+  "PL 6155/2026": {
+   "assuntos": [
+    "Impostos e contribuições",
+    "Internet e telecomunicações",
+    "Empresas, crédito e dívidas"
+   ],
+   "fonte_hash": "e63e1d9679cb1155",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-11T02:38:08+00:00"
   },
   "PL 6158/2023": {
    "assuntos": [
