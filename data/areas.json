@@ -2029,6 +2029,16 @@
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-12-11T02:38:08+00:00"
   },
+  "PEC 287/2016": {
+   "assuntos": [
+    "Previdência e aposentadoria",
+    "Servidores e órgãos públicos",
+    "Programas sociais"
+   ],
+   "fonte_hash": "c3022510af54a2e9",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-12T02:23:03+00:00"
+  },
   "PEC 293/2004": {
    "assuntos": [
     "Reforma tributária",
@@ -7158,6 +7168,22 @@
    "fonte_hash": "931fa9b917642601",
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-11-18T17:48:04+00:00"
+  },
+  "PL 6051/2026": {
+   "assuntos": [
+    "Escolas e educação básica"
+   ],
+   "fonte_hash": "2a891f7ed39b8668",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-12T02:23:03+00:00"
+  },
+  "PL 6052/2026": {
+   "assuntos": [
+    "SUS e atendimento"
+   ],
+   "fonte_hash": "ee597d9bad8b0152",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-12T02:23:03+00:00"
   },
   "PL 6056/2025": {
    "assuntos": [

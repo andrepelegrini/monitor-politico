@@ -1,5 +1,5 @@
 {
-  "coletado_em": "2026-12-11T02:28:06+00:00",
+  "coletado_em": "2026-12-12T02:18:56+00:00",
   "fonte": "https://dadosabertos.camara.leg.br/api/v2",
   "resumo": {
     "sexo": {
@@ -7550,10 +7550,10 @@
       "situacao": "Exercício",
       "condicao_eleitoral": "Titular",
       "gabinete": {
-        "predio": "4",
-        "sala": "462",
-        "andar": "4",
-        "telefone": "3215-5462",
+        "predio": "3",
+        "sala": "291",
+        "andar": null,
+        "telefone": "3215-5291",
         "email": "dep.rafaelbrito@camara.leg.br"
       },
       "uri_api": "https://dadosabertos.camara.leg.br/api/v2/deputados/220586",
@@ -8738,10 +8738,10 @@
       "situacao": "Exercício",
       "condicao_eleitoral": "Titular",
       "gabinete": {
-        "predio": "3",
-        "sala": "291",
-        "andar": null,
-        "telefone": "3215-5291",
+        "predio": "4",
+        "sala": "462",
+        "andar": "4",
+        "telefone": "3215-5462",
         "email": "dep.thiagodejoaldo@camara.leg.br"
       },
       "uri_api": "https://dadosabertos.camara.leg.br/api/v2/deputados/220560",

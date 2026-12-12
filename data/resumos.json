@@ -168,6 +168,21 @@
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-12-08T21:19:33+00:00"
   },
+  "PDL 1293/2026": {
+   "titulo": "Suspende portaria do Ibama sobre criação de animais silvestres de estimação",
+   "o_que_muda": "Suspende os efeitos da Portaria Ibama nº 214/2026, que abriu consulta pública sobre a lista de espécies silvestres nativas que podem ser criadas como animais de estimação. A consulta tem prazo de 30 dias corridos e trata de padrões mínimos de manutenção. A minuta em consulta prevê, como regra, 180 dias para alienação (venda ou transferência) de animais de espécies excluídas da lista e 90 dias para cessar a reprodução em criadouros comerciais. O decreto entra em vigor na data de sua publicação.",
+   "quem_e_afetado": "Ibama, órgãos ambientais de Estados e do Distrito Federal, criadouros comerciais, revendedores e pessoas que mantêm animais silvestres nativos em casa de forma legalizada.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 5564,
+    "saida": 323
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "fa95e54fa5ed403f",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-12T02:22:48+00:00"
+  },
   "PDL 235/2025": {
    "titulo": "Aprova tratado com a Guiana sobre cooperação jurídica em processos civis",
    "o_que_muda": "O Congresso aprova o texto do tratado entre Brasil e Guiana sobre cooperação jurídica internacional em matéria civil, assinado em Georgetown em 6 de maio de 2022. Qualquer ato que possa levar à denúncia (saída) ou à revisão do tratado também precisará de aprovação do Congresso. O mesmo vale para ajustes complementares que criem encargos ou compromissos gravosos ao patrimônio nacional. O decreto vale a partir da publicação.",
@@ -413,6 +428,21 @@
    "fonte_hash": "36f38030b0268c6f",
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-11-11T17:04:12+00:00"
+  },
+  "PEC 26/2026": {
+   "titulo": "Mudanças na Constituição sobre gastos, precatórios, benefícios e dívida pública",
+   "o_que_muda": "Altera a Constituição em várias áreas fiscais: cria limites de gastos quando a dívida pública cresce, regras para precatórios e para benefícios sociais. Se a dívida bruta crescer em relação ao PIB, o orçamento terá cortes, como 70% do valor de 2026 para custeio administrativo e 80% dos gastos tributários. Cria um fundo de investimentos, um Conselho Federal de Governança Fiscal e uma contribuição sobre serviços digitais de grande porte. Precatórios de elevado valor passam por câmara de conciliação, com conclusão até 30 de junho.",
+   "quem_e_afetado": "Governo federal, Estados e Municípios, Poder Judiciário, credores de precatórios, pessoas que pedem benefícios assistenciais e previdenciários, agentes públicos, empresas de serviços digitais de grande porte e doadores de campanhas.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 13770,
+    "saida": 359
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "d430040c7fcd3d03",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-12T02:22:38+00:00"
   },
   "PEC 287/2016": {
    "titulo": "Reforma da Previdência: idade mínima, pensões e benefício assistencial",
@@ -1965,6 +1995,36 @@
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-12-07T22:43:14+00:00"
   },
+  "PL 6051/2026": {
+   "titulo": "Educação em tempo integral na educação infantil, no fundamental e no médio",
+   "o_que_muda": "Altera a Lei de Diretrizes e Bases da Educação para que o ensino fundamental e o médio sejam oferecidos progressivamente em tempo integral. A educação infantil será oferecida preferencialmente em tempo integral, com incentivos do Poder Público para que pais optem por essa jornada. No ensino médio, a jornada terá ao menos quatro horas de aula por dia, com ressalva ao ensino noturno. A União complementará recursos de estados e municípios, com verbas dos royalties do petróleo e gás destinadas à educação.",
+   "quem_e_afetado": "Estudantes da educação infantil, do ensino fundamental e do médio, suas famílias, escolas e professores, além de estados e municípios que mantêm as redes de ensino.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 4279,
+    "saida": 302
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "63297595875af33a",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-12T02:22:42+00:00"
+  },
+  "PL 6052/2026": {
+   "titulo": "Cor ou raça nos registros de saúde do SUS",
+   "o_que_muda": "Torna obrigatório incluir o quesito cor ou raça nos prontuários, registros e cadastros individuais do Sistema de Informação em Saúde do SUS. Para isso, acrescenta um parágrafo único ao artigo 7º do Estatuto da Igualdade Racial (Lei nº 12.288/2010), que trata da Política Nacional de Saúde Integral da População Negra. A lei passaria a valer na data de sua publicação.",
+   "quem_e_afetado": "Usuários do SUS, que passam a ter cor ou raça registrada em seus cadastros e prontuários, e os serviços e profissionais de saúde que fazem esses registros.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 2558,
+    "saida": 262
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "25ffd6e40e7dae59",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-12T02:22:45+00:00"
+  },
   "PL 6059/2026": {
    "titulo": "Questionário de saúde e desfibrilador obrigatórios em academias de ginástica",
    "o_que_muda": "Academias passam a exigir o questionário de saúde PAR-Q para matrícula e início da frequência, com atualização anual. Quem responder \"sim\" a qualquer pergunta deve apresentar atestado médico de aptidão. Academias com mais de 1.000 clientes com matrícula ativa devem ter ao menos um desfibrilador externo automático (aparelho que aplica choque para restabelecer o ritmo do coração). Prazo de adaptação: 180 dias.",
@@ -2147,6 +2207,21 @@
    "fonte_hash": "403c2459e9eb73f4",
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-12-10T00:05:52+00:00"
+  },
+  "PL 8754/2017": {
+   "titulo": "Proteção e uso dos emblemas da cruz vermelha, crescente vermelho e cristal vermelho",
+   "o_que_muda": "Define quem pode usar os emblemas da cruz vermelha, do crescente vermelho e do cristal vermelho e cria crimes para o uso indevido. Reproduzir ou imitar os emblemas em marca ou propaganda, ou usá-los com fins econômicos, tem pena de detenção de 1 a 3 meses, ou multa. Simular proteção para obter vantagem do inimigo em conflito armado (perfídia) tem pena de reclusão de 5 a 10 anos. Será negado registro de associações, empresas e marcas que usem os emblemas ou os nomes indevidamente.",
+   "quem_e_afetado": "Forças Armadas, pessoal de saúde civil e militar, a Cruz Vermelha Brasileira, empresas e quem usa os emblemas em marcas ou vendas, e combatentes em conflitos armados.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 7038,
+    "saida": 345
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "7127e755a38691bd",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-12T02:22:53+00:00"
   },
   "PL 896/2023": {
    "titulo": "Crimes de misoginia passam a ser punidos pela Lei do Racismo",
@@ -3296,6 +3371,21 @@
    "fonte_hash": "79b021cdc15ffb29",
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-12-11T02:38:00+00:00"
+  },
+  "VET 7/2026": {
+   "titulo": "Veto parcial à lei que regulamenta a profissão de acupuntura",
+   "o_que_muda": "O Presidente vetou dois trechos do projeto que regulamenta a profissão de acupuntura, hoje a Lei nº 15.345, de 12/01/2026. Um deles garantia o exercício a quem tem diploma de curso técnico em acupuntura. O outro garantia a quem fazia curso técnico ou de especialista o direito de concluí-lo em prazo regulamentar. O restante da lei foi sancionado, incluindo o direito de quem exerce a atividade há pelo menos 5 anos.",
+   "quem_e_afetado": "Pessoas com diploma de curso técnico em acupuntura ou que estavam cursando formação técnica ou de especialista, além dos profissionais de acupuntura em geral e seus pacientes.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 4968,
+    "saida": 295
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "d78233eef155cdb7",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-12T02:22:58+00:00"
   }
  }
 }
