@@ -1,5 +1,5 @@
 {
-  "coletado_em": "2026-12-12T02:18:56+00:00",
+  "coletado_em": "2026-12-15T06:20:34+00:00",
   "fonte": "https://dadosabertos.camara.leg.br/api/v2",
   "resumo": {
     "sexo": {
@@ -6596,10 +6596,10 @@
       "situacao": "Exercício",
       "condicao_eleitoral": "Suplente",
       "gabinete": {
-        "predio": null,
-        "sala": null,
-        "andar": null,
-        "telefone": null,
+        "predio": "4",
+        "sala": "917",
+        "andar": "9",
+        "telefone": "3215-5917",
         "email": "dep.moacenyfelix@camara.leg.br"
       },
       "uri_api": "https://dadosabertos.camara.leg.br/api/v2/deputados/238160",

@@ -168,6 +168,21 @@
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-12-08T21:19:33+00:00"
   },
+  "PDL 1029/2025": {
+   "titulo": "Aprova acordo Brasil-França sobre troca de informações sigilosas",
+   "o_que_muda": "Aprova o texto do acordo de segurança entre Brasil e França sobre a troca de informações classificadas (sigilosas) e protegidas, assinado em Brasília em 28 de março de 2024. Qualquer ato que possa levar à denúncia (saída) ou à revisão do acordo precisará de aprovação do Congresso. O mesmo vale para ajustes complementares que gerem encargos ou compromissos gravosos ao patrimônio nacional. O decreto entra em vigor na data de sua publicação.",
+   "quem_e_afetado": "Os governos do Brasil e da França, que passam a ter regras para trocar informações sigilosas, e o Congresso Nacional, que deve aprovar mudanças ou a saída do acordo.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 1707,
+    "saida": 296
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "ad115b9573dfd091",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-15T06:26:10+00:00"
+  },
   "PDL 1293/2026": {
    "titulo": "Suspende portaria do Ibama sobre criação de animais silvestres de estimação",
    "o_que_muda": "Suspende os efeitos da Portaria Ibama nº 214/2026, que abriu consulta pública sobre a lista de espécies silvestres nativas que podem ser criadas como animais de estimação. A consulta tem prazo de 30 dias corridos e trata de padrões mínimos de manutenção. A minuta em consulta prevê, como regra, 180 dias para alienação (venda ou transferência) de animais de espécies excluídas da lista e 90 dias para cessar a reprodução em criadouros comerciais. O decreto entra em vigor na data de sua publicação.",
@@ -183,6 +198,21 @@
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-12-12T02:22:48+00:00"
   },
+  "PDL 157/2026": {
+   "titulo": "Acordo Brasil–Finlândia sobre troca e proteção de informações sigilosas",
+   "o_que_muda": "O Congresso aprova o acordo entre Brasil e Finlândia sobre troca e proteção mútua de informações classificadas (sigilosas). O acordo foi assinado em Brasília em 24 de julho de 2024 e alterado por troca de notas entre novembro de 2024 e abril de 2025. Atos que possam levar ao fim ou à revisão do acordo, e ajustes que criem encargos gravosos ao patrimônio nacional, também dependerão de aprovação do Congresso. O decreto vale a partir da publicação.",
+   "quem_e_afetado": "Os governos do Brasil e da Finlândia e os órgãos que trocam informações classificadas entre os dois países. O Congresso Nacional também, pois passa a analisar mudanças ou o fim do acordo.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 1846,
+    "saida": 316
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "0542e342099749c8",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-15T06:26:06+00:00"
+  },
   "PDL 235/2025": {
    "titulo": "Aprova tratado com a Guiana sobre cooperação jurídica em processos civis",
    "o_que_muda": "O Congresso aprova o texto do tratado entre Brasil e Guiana sobre cooperação jurídica internacional em matéria civil, assinado em Georgetown em 6 de maio de 2022. Qualquer ato que possa levar à denúncia (saída) ou à revisão do tratado também precisará de aprovação do Congresso. O mesmo vale para ajustes complementares que criem encargos ou compromissos gravosos ao patrimônio nacional. O decreto vale a partir da publicação.",
@@ -197,6 +227,21 @@
    "fonte_hash": "87f64574bc353edd",
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-11-19T18:06:50+00:00"
+  },
+  "PDL 244/2026": {
+   "titulo": "Acordo com a Mauritânia para proteger informações sigilosas trocadas entre os países",
+   "o_que_muda": "O Congresso aprova o acordo entre Brasil e Mauritânia sobre troca e proteção mútua de informações classificadas (sigilosas), assinado no Rio de Janeiro em 1º de abril de 2025. Qualquer ato que possa levar à denúncia (saída) ou à revisão do acordo, e ajustes que criem encargos gravosos ao patrimônio nacional, precisarão de nova aprovação do Congresso. O decreto vale a partir da publicação.",
+   "quem_e_afetado": "Os governos do Brasil e da Mauritânia e os órgãos que trocam informações classificadas. Também o Congresso Nacional, que deverá aprovar eventuais mudanças ou a saída do acordo.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 1741,
+    "saida": 298
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "916d5972ed354f26",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-15T06:26:02+00:00"
   },
   "PDL 274/2026": {
    "titulo": "Acordo do Mercosul para reconhecer medidas de proteção a mulheres",
@@ -714,6 +759,21 @@
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-11-12T17:35:01+00:00"
   },
+  "PEC 7/2026": {
+   "titulo": "Garante verba mínima da União para o Sistema Único de Assistência Social",
+   "o_que_muda": "A proposta inclui o SUAS na Constituição e obriga a União a aplicar, por ano, no mínimo 1% da receita corrente líquida (a receita do governo após certos descontos) no financiamento do sistema. O SUAS é descrito como um sistema descentralizado e participativo de gestão da assistência social. A diferença entre a receita estimada e a efetivamente arrecadada será ajustada no primeiro quadrimestre do ano seguinte. A emenda vale a partir da publicação.",
+   "quem_e_afetado": "A União, que passa a ter piso de gastos com o SUAS, e os serviços de assistência social mantidos com esses recursos, como CRAS e CREAS, e as pessoas que os utilizam.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 2784,
+    "saida": 291
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "16328c513e4af2d3",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-15T06:26:13+00:00"
+  },
   "PEC 72/2023": {
    "titulo": "Isenção de IPVA para veículos com 20 anos ou mais de fabricação",
    "o_que_muda": "A proposta cria imunidade do IPVA, imposto estadual sobre veículos, para veículos com 20 anos ou mais de fabricação. Vale para veículos terrestres de passageiros, caminhonetes e veículos mistos. Ficam de fora micro-ônibus, ônibus, reboques e semirreboques. Mudaria o art. 155 da Constituição e valeria na data da publicação.",
@@ -789,6 +849,21 @@
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-11-11T17:04:17+00:00"
   },
+  "PL 1024/2020": {
+   "titulo": "Registro de engenheiros e empresas no Crea e mudanças na composição do Confea",
+   "o_que_muda": "Fixa prazo de 90 dias para o Crea registrar profissionais e de 45 dias para registrar empresas. Sem resposta no prazo, o profissional pode exercer a profissão até a manifestação do Crea, e a empresa recebe registro provisório. Estrangeiros com visto temporário de trabalho poderão ter registro provisório. O Confea passa a ter um representante por Estado e um do DF, eleitos por voto direto e secreto.",
+   "quem_e_afetado": "Engenheiros, arquitetos, agrônomos e outros profissionais registrados no sistema Confea/Crea, empresas da área (inclusive estrangeiras), profissionais estrangeiros contratados e os próprios conselhos.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 5455,
+    "saida": 293
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "747030e5c6f189d8",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-15T06:26:17+00:00"
+  },
   "PL 1123/2025": {
    "titulo": "SUS obrigado a aceitar exames feitos em serviços privados de saúde",
    "o_que_muda": "As unidades do SUS passam a ser obrigadas a aceitar exames feitos em serviços privados de saúde. O prazo de validade, os requisitos técnicos e os padrões de qualidade desses exames serão definidos em regulamento do órgão federal que gerencia o SUS. A regra é incluída na Lei 8.080/1990, que organiza o SUS, e passa a valer na data de publicação da lei.",
@@ -843,6 +918,36 @@
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-11-23T21:03:04+00:00"
   },
+  "PL 1290/2022": {
+   "titulo": "Atualiza valores de custas e taxas cobradas na Justiça do Trabalho",
+   "o_que_muda": "Atualiza os valores fixos de custas e emolumentos (taxas) da Justiça do Trabalho na CLT. O recurso de revista passa a custar R$ 186,08 e o agravo de instrumento, R$ 148,80. A fotocópia passa a custar R$ 0,94 por folha e a certidão, R$ 18,59. Os valores serão revistos todo ano pelo INPC, índice oficial de inflação.",
+   "quem_e_afetado": "Quem move ou responde a processos na Justiça do Trabalho e na Justiça Estadual em matéria trabalhista, além de quem pede cópias, certidões e cartas de sentença. O Presidente do TST fará a revisão anual.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 7310,
+    "saida": 286
+   },
+   "fonte": "texto integral",
+   "entrada": "pdf",
+   "fonte_hash": "21fb12fe509e0766",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-15T06:26:22+00:00"
+  },
+  "PL 1361/2025": {
+   "titulo": "Torna permanentes os incentivos fiscais à indústria da reciclagem",
+   "o_que_muda": "O projeto altera a Lei 14.260/2021 para tornar permanentes os incentivos fiscais à reciclagem, hoje válidos por cinco anos. Mantém a opção de abater parte do imposto de renda de quem apoia diretamente projetos de reciclagem aprovados antes pelo Ministério do Meio Ambiente. A mudança passa a valer na data da publicação da lei.",
+   "quem_e_afetado": "Pessoas físicas e empresas tributadas pelo lucro real que apoiam projetos de reciclagem, além de indústrias e entidades que reutilizam, tratam e reciclam resíduos sólidos, como cooperativas.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 2673,
+    "saida": 270
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "3bada45455f09bd8",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-15T06:26:25+00:00"
+  },
   "PL 1435/2023": {
    "titulo": "Campanha Recrutando Anjos e cartazes sobre como socorrer pessoas engasgadas",
    "o_que_muda": "Cria a campanha nacional permanente Recrutando Anjos e obriga estabelecimentos a afixar cartazes sobre manobras para desobstruir as vias respiratórias de pessoas engasgadas. Os cartazes devem ficar em local visível e mostrar, com ilustrações, o passo a passo da Manobra de Heimlich (compressões no abdômen para expulsar o objeto que causa o engasgo) em adultos e bebês, além dos telefones 192 (Samu) e 193. A proposta também altera o Estatuto da Criança e do Adolescente.",
@@ -851,6 +956,21 @@
    "fonte_hash": "2a43e0ea09a19f78",
    "modelo": "claude-opus-5-5",
    "gerado_em": "2026-11-10T12:20:01+00:00"
+  },
+  "PL 1893/2026": {
+   "titulo": "Negociação de condições de trabalho e representação sindical no setor público",
+   "o_que_muda": "Cria regras para a negociação das relações de trabalho entre a administração pública e as entidades sindicais de servidores e empregados públicos. Assegura negociação ao menos uma vez por ano, que pode ser dispensada se houver acordo plurianual. Prevê mediador sem remuneração em caso de impasse e termo de acordo por escrito. Altera a Lei 8.112 sobre licença para mandato sindical. A lei valeria 90 dias após a publicação.",
+   "quem_e_afetado": "Servidores públicos e empregados públicos concursados da administração direta, autárquica e fundacional da União, dos Estados, do DF e dos Municípios, seus sindicatos e os órgãos empregadores. Não vale para empregados de empresas estatais.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 6908,
+    "saida": 297
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "b63a3af72cc99301",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-15T06:26:29+00:00"
   },
   "PL 1922/2022": {
    "titulo": "Água e esgoto como direitos humanos: tarifa social e limites a cortes",
@@ -897,6 +1017,36 @@
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-12-08T21:19:45+00:00"
   },
+  "PL 2231/2022": {
+   "titulo": "Garante ao advogado o direito de sustentação oral em julgamentos colegiados",
+   "o_que_muda": "Garante ao advogado falar oralmente em sessões de julgamento de tribunais e outros órgãos colegiados, judiciais ou administrativos, antes do voto do relator. O tempo é de 15 minutos, ou mais se o regimento permitir. A pauta ou intimação deve ser publicada com pelo menos 5 dias de antecedência. Se o processo for retirado de pauta por motivo alheio à parte, deve ser incluído de novo em pauta ou a parte deve ser intimada, no caso de processo eletrônico.",
+   "quem_e_afetado": "Advogados e as partes que representam em processos judiciais e administrativos. Também os tribunais e órgãos colegiados, que passam a seguir esses prazos e regras nas sessões.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 5242,
+    "saida": 302
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "9bf6c5d9ff836a88",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-15T06:26:33+00:00"
+  },
+  "PL 2338/2023": {
+   "titulo": "Regras para o desenvolvimento e o uso de inteligência artificial no Brasil",
+   "o_que_muda": "Cria normas gerais para sistemas de inteligência artificial (IA), com regras mais rígidas conforme o risco, e proíbe usos considerados de risco excessivo. Prevê direitos como informação, explicação e revisão humana de decisões em sistemas de alto risco. Multas chegam a R$ 50 milhões por infração ou 2% do faturamento. A lei vale 730 dias após a publicação; as proibições do art. 13 valem após 180 dias.",
+   "quem_e_afetado": "Empresas e órgãos públicos que desenvolvem, distribuem ou usam IA, titulares de direitos autorais e pessoas afetadas por decisões de sistemas de IA. A ANPD passa a coordenar a regulação.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 42405,
+    "saida": 298
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "eab135ba17482ac5",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-15T06:26:39+00:00"
+  },
   "PL 2374/2023": {
    "titulo": "Escolas comunitárias e repasse direto de verbas da merenda e do Dinheiro Direto na Escola",
    "o_que_muda": "Escolas comunitárias, confessionais ou filantrópicas sem fins lucrativos e conveniadas com o Poder Público passam a receber diretamente do FNDE os recursos da alimentação escolar (PNAE). Elas também entram entre as beneficiárias do Dinheiro Direto na Escola (PDDE). A lei entraria em vigor 180 dias após a publicação.",
@@ -911,6 +1061,21 @@
    "fonte_hash": "70a19db75cf98a1e",
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-12-08T21:19:48+00:00"
+  },
+  "PL 2413/2026": {
+   "titulo": "Triagem obrigatória do desenvolvimento infantil no SUS para identificar autismo",
+   "o_que_muda": "Torna obrigatória, no SUS, a triagem do desenvolvimento de crianças de até 5 anos para identificar sinais de autismo e de outros transtornos do neurodesenvolvimento. A triagem será feita nas consultas de puericultura (acompanhamento de saúde da criança) e em outros atendimentos da atenção básica, com instrumentos definidos pelo Ministério da Saúde. Crianças com sinais de risco serão encaminhadas com prioridade a equipe multiprofissional especializada. A lei vale desde a publicação, com implementação progressiva.",
+   "quem_e_afetado": "Crianças de até 5 anos atendidas no SUS, seus responsáveis legais (que devem ser informados antes) e os serviços de saúde, educação e assistência social de União, Estados, DF e Municípios.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 3685,
+    "saida": 330
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "b9889ac33445eff9",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-15T06:26:46+00:00"
   },
   "PL 2427/2026": {
    "titulo": "Fundos regionais poderão dar garantia a empréstimos para projetos de infraestrutura",
@@ -1152,6 +1317,21 @@
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-11-30T22:12:05+00:00"
   },
+  "PL 2926/2023": {
+   "titulo": "Regras para as instituições que operam a infraestrutura do mercado financeiro",
+   "o_que_muda": "Cria regras em lei para as instituições que operam a infraestrutura do mercado financeiro, como as que liquidam pagamentos, guardam e registram ativos. Elas devem ser sociedades anônimas, ter plano de recuperação aprovado pelo Banco Central e manter recursos para cobrir perdas. Banco Central e CVM dividem a regulação e a autorização. Na Susep, multas por irregularidades no registro de seguros vão de R$ 10 mil a R$ 1 milhão.",
+   "quem_e_afetado": "Empresas que operam infraestruturas do mercado financeiro e seus participantes, como bancos e instituições de pagamento. Também afeta o Banco Central, a CVM, a Susep e as entidades de registro de operações de seguros.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 34162,
+    "saida": 307
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "e5fcb27272ed760c",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-15T06:26:54+00:00"
+  },
   "PL 294/2015": {
    "titulo": "Inclui ministros de religiões de matriz africana como segurados da Previdência",
    "o_que_muda": "O projeto inclui expressamente o ministro de confissão religiosa de matriz africana entre os segurados individuais da Previdência Social. Para isso, altera a Lei 8.212/1991 (art. 12, inciso V, alínea c) e a Lei 8.213/1991 (art. 11, inciso V, alínea c). Os textos passam a citar \"o ministro de confissão religiosa, inclusive o de matriz africana\". A lei entraria em vigor na data de sua publicação.",
@@ -1374,6 +1554,21 @@
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-11-18T17:57:28+00:00"
   },
+  "PL 3967/2025": {
+   "titulo": "Identificação obrigatória de conteúdo feito por inteligência artificial na internet",
+   "o_que_muda": "Conteúdo gerado total ou parcialmente por inteligência artificial e veiculado em provedores de aplicações de internet deverá trazer identificação de que é sintético. A identificação deverá ser feita por meio idôneo que permita ao usuário perceber a natureza do conteúdo. A regra é incluída no Marco Civil da Internet (art. 21-A) e vale a partir da publicação da lei.",
+   "quem_e_afetado": "Provedores de aplicações de internet que veiculam conteúdo e usuários que o publicam ou consomem. A obrigação alcança conteúdo gerado total ou parcialmente por inteligência artificial.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 2683,
+    "saida": 266
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "efb7095daf032ccd",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-15T06:26:58+00:00"
+  },
   "PL 3984/2025": {
    "titulo": "Lei da Dignidade Sexual: penas maiores para estupro e apoio às vítimas",
    "o_que_muda": "Aumenta as penas do estupro, que passam a ser de 10 a 20 anos de reclusão, e cria um novo crime de estupro agravado, com pena de 20 a 40 anos. Endurece a progressão de regime: exige 60% da pena em crimes contra menores de 14 anos ou em reincidência, e laudo que ateste ausência de periculosidade. Garante atendimento psicológico e jurídico gratuito às vítimas por no mínimo 24 meses. Inclui o tema nas escolas e cria a Semana Nacional de Enfrentamento aos Crimes Sexuais.",
@@ -1403,6 +1598,21 @@
    "fonte_hash": "4d984209db6eb10e",
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-11-16T19:28:56+00:00"
+  },
+  "PL 4133/2023": {
+   "titulo": "Diretrizes para a política industrial, tecnológica e de comércio exterior",
+   "o_que_muda": "O Poder Executivo federal deve apresentar ao Congresso, ao final do primeiro ano de cada mandato presidencial, uma política industrial com objetivos e metas. Ela vale até o fim do primeiro ano do mandato seguinte. A política deve indicar os instrumentos usados, como compras públicas, subvenções, desonerações e financiamentos de bancos públicos. O Executivo prestará contas ao Congresso todo ano, em relatório sobre metas e resultados.",
+   "quem_e_afetado": "O Poder Executivo federal, que passa a elaborar a política e a prestar contas, e o Congresso Nacional, que a recebe e acompanha. Também envolve empresas e setores da indústria e dos serviços.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 6599,
+    "saida": 294
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "dccf45e1c9e80821",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-15T06:27:02+00:00"
   },
   "PL 4159/2025": {
    "titulo": "Padre Inácio de Sousa Rolim no Livro dos Heróis e Heroínas da Pátria",
@@ -1638,6 +1848,21 @@
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-11-23T21:03:13+00:00"
   },
+  "PL 5017/2019": {
+   "titulo": "Desconto na conta de luz rural para irrigação, aquicultura e poços de água potável",
+   "o_que_muda": "O desconto especial na tarifa de energia para consumidores rurais poderá valer em qualquer hora do dia, respeitado o limite de 8h30 diárias, contínuas ou não. O desconto passa a incluir poços semi-artesianos usados para consumo humano de água. As distribuidoras poderão acordar ampliação de até 40 horas semanais, sem repassar o custo às tarifas, e restringir o desconto em até dois períodos de ponta de no máximo 3 horas cada.",
+   "quem_e_afetado": "Consumidores da Classe Rural e cooperativas de eletrificação rural que usam energia em irrigação, aquicultura e poços semi-artesianos, e as distribuidoras de energia elétrica.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 3967,
+    "saida": 296
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "098d2c22c1f48420",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-15T06:27:07+00:00"
+  },
   "PL 504/2021": {
    "titulo": "Política Nacional de Residência em Área Profissional da Saúde",
    "o_que_muda": "Cria regras nacionais para a residência em saúde de profissões não médicas, com duração de 2 a 3 anos e dedicação exclusiva, de 40 a 44 horas semanais. Muda o nome da comissão nacional para CNRAPS, ligada ao Ministério da Educação. Prevê bolsa ao residente, equivalente à da residência médica, e bolsas a tutores, preceptores e coordenadores. A lei entraria em vigor 90 dias após a publicação.",
@@ -1697,6 +1922,21 @@
    "fonte_hash": "5dc818cea413944e",
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-11-18T17:56:53+00:00"
+  },
+  "PL 5229/2025": {
+   "titulo": "Regras para produção, venda e publicidade de suplementos alimentares",
+   "o_que_muda": "Cria regras para fabricar, rotular, anunciar e vender suplementos alimentares, com registro na Anvisa, laudo de laboratório e rastreamento de lotes. Plataformas de venda online devem retirar anúncios irregulares em até 24 horas após notificação. A multa por descumprimento vai de R$ 500 mil a R$ 10 milhões. O Código Penal passa a punir fraude em suplementos, com pena de 10 a 15 anos se houver morte.",
+   "quem_e_afetado": "Fabricantes, importadores, distribuidores, farmácias de manipulação, plataformas de comércio eletrônico, anunciantes e influenciadores digitais, além dos consumidores de suplementos.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 9456,
+    "saida": 286
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "113b086367970635",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-15T06:27:12+00:00"
   },
   "PL 5239/2025": {
    "titulo": "Primeira consulta ginecológica no SUS para meninas a partir dos 10 anos",
@@ -1980,6 +2220,36 @@
    "modelo": "claude-opus-5-5",
    "gerado_em": "2026-11-10T12:16:59+00:00"
   },
+  "PL 5987/2026": {
+   "titulo": "Criação de cargos de juiz e servidores no TRT da 7ª Região (Ceará)",
+   "o_que_muda": "Cria 5 cargos de Juiz do Trabalho Substituto e 46 cargos efetivos no Tribunal Regional do Trabalho da 7ª Região, com sede em Fortaleza (CE). Os cargos efetivos são 31 de Analista Judiciário e 15 de Técnico Judiciário. As despesas saem do orçamento já destinado ao tribunal no Orçamento Geral da União. A lei vale a partir da publicação.",
+   "quem_e_afetado": "O Tribunal Regional do Trabalho da 7ª Região, seus quadros de juízes e de pessoal e futuros ocupantes dos cargos. Também as pessoas atendidas pela Justiça do Trabalho no Ceará.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 4265,
+    "saida": 299
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "a20c3cf9a3551cfe",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-15T06:27:17+00:00"
+  },
+  "PL 5989/2026": {
+   "titulo": "Criação de 7 Varas do Trabalho no Rio Grande do Sul (TRT da 4ª Região)",
+   "o_que_muda": "Cria 7 Varas do Trabalho no Rio Grande do Sul: uma em cada uma de Capão da Canoa, Marau, Nova Prata, São Sebastião do Caí e Tramandaí, e duas em Porto Alegre, especializadas em acidente do trabalho. Cria 23 cargos de juiz, 250 cargos efetivos, 7 cargos em comissão e 165 funções comissionadas. Transforma 48 cargos de Chefe de Gabinete em cargos de Assessor. A instalação depende das necessidades do serviço e de recursos orçamentários.",
+   "quem_e_afetado": "Pessoas e empresas com ações trabalhistas nas cidades das novas varas e em Porto Alegre, além de juízes e servidores do Tribunal Regional do Trabalho da 4ª Região.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 7087,
+    "saida": 342
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "65244cdae129846b",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-15T06:27:22+00:00"
+  },
   "PL 6047/2026": {
    "titulo": "Dá o nome de Eunício Oliveira ao Lago de Fronteiras, em Crateús (CE)",
    "o_que_muda": "O reservatório do Açude Público Fronteiras, conhecido como Lago de Fronteiras, passa a se chamar \"Lago Senador Eunício Oliveira\". Ele fica no rio Poti, em Crateús, no Ceará. A lei entra em vigor na data de sua publicação.",
@@ -2054,6 +2324,36 @@
    "fonte_hash": "cb0a94be72ee0916",
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-12-03T11:10:06+00:00"
+  },
+  "PL 6088/2023": {
+   "titulo": "Fixa em 5 mil m² a menor área para dividir um imóvel rural",
+   "o_que_muda": "O projeto fixa em cinco mil metros quadrados (0,5 hectare) a fração mínima de parcelamento do imóvel rural, ou seja, o menor tamanho permitido para cada parte quando um imóvel rural é dividido. Para isso, muda o art. 8º, §1º, da Lei 5.868/1972 e revoga o §2º do mesmo artigo. A lei entraria em vigor na data de sua publicação.",
+   "quem_e_afetado": "Proprietários de imóveis rurais que queiram dividir suas terras, como agricultores familiares e pequenos produtores, e os órgãos que aplicam as regras de parcelamento rural.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 3598,
+    "saida": 270
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "296ee6c7834b6961",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-15T06:27:29+00:00"
+  },
+  "PL 6124/2026": {
+   "titulo": "Autorização para tratores e máquinas agrícolas circularem em vias públicas",
+   "o_que_muda": "Permite que tratores e máquinas agrícolas fora dos limites de peso ou tamanho do Contran circulem em vias públicas com autorização especial de trânsito (AET). A AET teria validade de seis meses, para viagens de até dez quilômetros. A autoridade responsável pela via poderia exigir medidas de segurança. Hoje, a AET é prevista para veículos que transportam carga indivisível.",
+   "quem_e_afetado": "Produtores rurais e operadores de tratores e máquinas agrícolas que precisam se deslocar entre propriedades próximas, e as autoridades de trânsito que emitem as autorizações.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 2846,
+    "saida": 261
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "9d07ea5a4303ed76",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-15T06:27:32+00:00"
   },
   "PL 6147/2026": {
    "titulo": "Dobra a pena do roubo quando o autor esconde o rosto com capacete ou balaclava",
@@ -2138,6 +2438,21 @@
    "fonte_hash": "e7a9ddbc083e0b86",
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-12-10T00:05:48+00:00"
+  },
+  "PL 6601/2025": {
+   "titulo": "Regulamenta a profissão de Trabalhador em Refeições Coletivas",
+   "o_que_muda": "Regulamenta a profissão de Trabalhador em Refeições Coletivas, que atua em cozinhas de produção de refeições em larga escala. O piso salarial é definido por convenção ou acordo coletivo. A jornada reduzida não pode ser inferior a 6 horas diárias. Prevê adicionais de insalubridade ou periculosidade (sem acumular) e aposentadoria especial.",
+   "quem_e_afetado": "Trabalhadores de cozinhas industriais, escolares, hospitalares, comunitárias, de fast food e de serviços de bordo, inclusive terceirizados, e os empregadores dessas cozinhas.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 6042,
+    "saida": 266
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "3489802fa917fa2d",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-15T06:27:35+00:00"
   },
   "PL 6683/2025": {
    "titulo": "Regras de segurança para implantes cirúrgicos e aviso obrigatório de falhas",
@@ -2523,6 +2838,21 @@
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-12-10T00:06:18+00:00"
   },
+  "PLN 5/2026": {
+   "titulo": "Crédito de R$ 3,15 milhões para repasses da cobrança pelo uso da água",
+   "o_que_muda": "Abre crédito suplementar de R$ 3.154.928,00 no Orçamento de 2026 para o Ministério da Integração e do Desenvolvimento Regional, na Agência Nacional de Águas e Saneamento Básico (ANA). O dinheiro reforça a ação de transferência dos recursos da cobrança pelo uso da água às agências de águas de sete bacias hidrográficas. Ele vem do cancelamento de verba do Fundo Nacional de Desenvolvimento da Educação, de uma ação de poupança para estudantes do ensino médio. A versão original previa R$ 33.629.314,00, mas o valor foi reduzido.",
+   "quem_e_afetado": "A ANA e as agências das bacias dos rios Paraíba do Sul, Doce, São Francisco, Verde Grande, Paranaíba, Piracicaba-Capivari-Jundiaí e Grande, além do Fundo Nacional de Desenvolvimento da Educação, que perde a dotação.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 7510,
+    "saida": 391
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "911639d84d3223db",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-15T06:30:19+00:00"
+  },
   "PLN 9/2026": {
    "titulo": "Crédito de R$ 4,2 milhões para imóveis da Justiça Eleitoral e do Trabalho",
    "o_que_muda": "Abre crédito especial de R$ 4.208.728,00 no Orçamento da União para a Justiça Eleitoral e a Justiça do Trabalho. Desse valor, R$ 283.728 vão ao TRE de Alagoas para comprar imóvel anexo à sede, em Maceió. Outros R$ 3.925.000 vão ao TRT da 9ª Região (Paraná) para ampliar o edifício-sede, em Curitiba. Os recursos vêm do cancelamento de outras dotações dos mesmos órgãos.",
@@ -2754,6 +3084,21 @@
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-12-11T02:36:14+00:00"
   },
+  "PRS 56/2026": {
+   "titulo": "Cria o Observatório do Desenvolvimento Nacional no Senado Federal",
+   "o_que_muda": "Cria, no Senado, o Observatório do Desenvolvimento Nacional, que acompanha de forma permanente indicadores como PIB e IDH e as metas do planejamento nacional. Publica um relatório anual até 31 de agosto, discutido em sessão do Senado em até 60 dias. Faz dois debates públicos por ano e mantém painel público de dados. O primeiro relatório sai até 15 de junho de 2027.",
+   "quem_e_afetado": "O Senado Federal, que passa a ter o órgão, e órgãos públicos que devem prestar informações. Também envolve 21 membros externos, sem remuneração, com mandato de dois anos, e a população, que terá acesso aos dados.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 8117,
+    "saida": 286
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "c48a09b52e412a98",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-15T06:30:23+00:00"
+  },
   "PRS 63/2026": {
    "titulo": "Empréstimo de até 200 milhões de euros para mobilidade urbana sustentável",
    "o_que_muda": "Autoriza o Brasil a contratar empréstimo externo de até 200 milhões de euros com o banco alemão KfW para financiar parte do programa de mobilidade urbana sustentável (P-MUS). O dinheiro vem em parcela única, prevista para 2026, com juros fixos de 3,65% a 3,93%, carência de 24 meses e pagamento em 120 meses. A autorização vale por 540 dias após a publicação.",
@@ -2798,6 +3143,21 @@
    "fonte_hash": "a6303580b65afea5",
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-12-10T00:06:52+00:00"
+  },
+  "PRS 67/2024": {
+   "titulo": "Pesquisas periódicas obrigatórias do DataSenado sobre violência, política e fome",
+   "o_que_muda": "Torna obrigatória a realização periódica de três pesquisas do Instituto DataSenado, do Senado Federal. A pesquisa sobre violência doméstica contra a mulher e a sobre insegurança alimentar e miséria ocorrem a cada 2 anos; o Panorama Político Nacional, todo ano. Os dados devem ser públicos, em formato aberto, painéis e séries históricas. A Comissão Diretora garante os recursos.",
+   "quem_e_afetado": "O Instituto DataSenado e a Comissão Diretora do Senado, responsáveis por fazer e custear as pesquisas. Também podem usar os dados o público, pesquisadores, órgãos parceiros e senadores.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 5221,
+    "saida": 292
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "d5066a1c5ba85fb1",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-15T06:30:26+00:00"
   },
   "PRS 71/2026": {
    "titulo": "Empréstimo do BID ao Maranhão para modernizar a gestão fiscal do estado",
@@ -3147,6 +3507,21 @@
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-12-11T02:37:00+00:00"
   },
+  "VET 29/2026": {
+   "titulo": "Veto total a projeto sobre renda de safristas e benefícios sociais",
+   "o_que_muda": "O Presidente da República vetou por inteiro o projeto que excluía a remuneração do contrato de safra do cálculo da renda familiar para manter benefícios sociais. O projeto também previa registrar os contratos de safra em campo específico do eSocial, acessível à gestão do Bolsa Família. O veto alega inconstitucionalidade e contrariedade ao interesse público, por criar despesa obrigatória continuada sem estimativa de impacto orçamentário nem indicação de fonte de recursos. O veto será apreciado pelo Congresso Nacional.",
+   "quem_e_afetado": "Trabalhadores com contrato de safra que recebem benefícios sociais, como o Bolsa Família, e os empregadores rurais que registram esses contratos no eSocial.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 4323,
+    "saida": 305
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "c1487449e63a2397",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-15T06:30:29+00:00"
+  },
   "VET 30/2025": {
    "titulo": "Veto parcial a regras para compra de equipamentos de diagnóstico e terapia no SUS",
    "o_que_muda": "O Presidente vetou os §§ 2º a 5º do novo art. 44-A da Lei de Licitações, que detalhavam exigências para comprar equipamentos de diagnóstico ou terapia no SUS. Permanecem o caput e o § 1º: a licitação deve considerar o aproveitamento do equipamento ao longo da vida útil, e o edital deve trazer a capacidade instalada ou um plano de atendimento aos requisitos de operação. Os trechos vetados previam plano com orçamento, treinamento e obras, comprovações em 6 meses, manutenção por 5 anos e sanções a agentes públicos. A lei entra em vigor 180 dias após a publicação.",
@@ -3356,6 +3731,21 @@
    "fonte_hash": "6b7972104f83957c",
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-12-11T02:37:56+00:00"
+  },
+  "VET 49/2026": {
+   "titulo": "Veto parcial à criação do Fundo de Crédito à Exportação e subsidiárias do BNDES",
+   "o_que_muda": "O veto retira da lei os artigos que criavam o Fundo de Crédito à Exportação (FCE) e o artigo que mudava regras do seguro de crédito à exportação. Permanece a autorização para o BNDES constituir subsidiárias integrais ou controladas. O FCE previa apoio a exportadores, com BNDES como agente financeiro e até 2% dos recursos por ano para despesas. O veto cita a lei de diretrizes orçamentárias de 2026 e repetição de texto de outra lei.",
+   "quem_e_afetado": "Exportadores de bens e serviços que seriam apoiados pelo FCE, o BNDES, que mantém a autorização para criar subsidiárias, e os órgãos federais envolvidos na gestão do fundo.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 7947,
+    "saida": 314
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "6147890cfa3d5e1d",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-15T06:30:33+00:00"
   },
   "VET 50/2026": {
    "titulo": "Veto à dispensa de exigências para municípios de até 65 mil habitantes",
