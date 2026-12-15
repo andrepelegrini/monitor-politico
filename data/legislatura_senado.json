@@ -1,5 +1,5 @@
 {
- "coletado_em": "2026-12-07T21:41:25+00:00",
+ "coletado_em": "2026-12-15T04:53:46+00:00",
  "legislatura_atual": 57,
  "ano_da_eleicao": 2026,
  "posse": "2027-02-01",
@@ -46,16 +46,12 @@
    "rotulo": "Não se reelegeu"
   },
   "470": {
-   "chave": "nao_reeleito",
-   "rotulo": "Não se reelegeu"
+   "chave": "sem_resultado",
+   "rotulo": "Candidatura sem resultado"
   },
   "5973": {
    "chave": "reeleicao",
    "rotulo": "Reeleição"
-  },
-  "739": {
-   "chave": "nao_reeleito",
-   "rotulo": "Não se reelegeu"
   },
   "6337": {
    "chave": "outro_eleito",
@@ -89,6 +85,11 @@
   "4994": {
    "chave": "reeleicao",
    "rotulo": "Reeleição"
+  },
+  "5976": {
+   "chave": "outro_disputou",
+   "rotulo": "Disputou outro cargo",
+   "detalhe": "Disputou a Presidência da República, como vice em 2026."
   },
   "3777": {
    "chave": "reeleicao",
@@ -263,11 +264,6 @@
   "5322": {
    "chave": "continua",
    "rotulo": "Mandato até 2031"
-  },
-  "5974": {
-   "chave": "outro_disputou",
-   "rotulo": "Disputou outro cargo",
-   "detalhe": "Disputou a assembleia estadual em 2026."
   },
   "6331": {
    "chave": "outro_eleito",
@@ -2507,64 +2503,6 @@
    }
   },
   {
-   "sq": "230002534804",
-   "nome": "NICOLETTI",
-   "partido": "PL",
-   "uf": "RR",
-   "chave": "camara",
-   "rotulo": "Chega da Câmara",
-   "id_deputado": 204479,
-   "votos": 138269,
-   "total_municipios": 15,
-   "municipios": [
-    [
-     "BOA VISTA",
-     88061
-    ],
-    [
-     "RORAINÓPOLIS",
-     8139
-    ],
-    [
-     "MUCAJAÍ",
-     5526
-    ],
-    [
-     "CANTÁ",
-     5415
-    ],
-    [
-     "CARACARAÍ",
-     4879
-    ],
-    [
-     "ALTO ALEGRE",
-     4310
-    ],
-    [
-     "BONFIM",
-     3861
-    ],
-    [
-     "PACARAIMA",
-     3136
-    ]
-   ],
-   "bens": {
-    "total": 2100000.0,
-    "categorias": [
-     [
-      "Casa",
-      2000000.0
-     ],
-     [
-      "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
-      100000.0
-     ]
-    ]
-   }
-  },
-  {
    "sq": "30002530071",
    "nome": "RAYSSA FURLAN",
    "partido": "PODE",
@@ -2968,80 +2906,6 @@
      [
       "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
       145000.0
-     ]
-    ]
-   }
-  },
-  {
-   "sq": "230002553006",
-   "nome": "TERESA SURITA",
-   "partido": "MDB",
-   "uf": "RR",
-   "chave": "primeiro",
-   "rotulo": "Primeiro mandato no Senado",
-   "id_deputado": null,
-   "votos": 117270,
-   "total_municipios": 15,
-   "municipios": [
-    [
-     "BOA VISTA",
-     76237
-    ],
-    [
-     "RORAINÓPOLIS",
-     7356
-    ],
-    [
-     "CANTÁ",
-     5615
-    ],
-    [
-     "CARACARAÍ",
-     4185
-    ],
-    [
-     "BONFIM",
-     4092
-    ],
-    [
-     "MUCAJAÍ",
-     3304
-    ],
-    [
-     "ALTO ALEGRE",
-     3017
-    ],
-    [
-     "PACARAIMA",
-     1988
-    ]
-   ],
-   "bens": {
-    "total": 8481615.57,
-    "categorias": [
-     [
-      "Aplicação de renda fixa (CDB, RDB e outros)",
-      5896314.97
-     ],
-     [
-      "Ações (inclusive as provenientes de linha telefônica)",
-      1218652.67
-     ],
-     [
-      "OUTROS BENS E DIREITOS",
-      1184941.22
-     ],
-     [
-      "Dinheiro em espécie - moeda nacional",
-      100000.0
-     ],
-     [
-      "Depósito bancário em conta corrente no País",
-      81206.71
-     ],
-     [
-      "Outras participações societárias",
-      500.0
      ]
     ]
    }
