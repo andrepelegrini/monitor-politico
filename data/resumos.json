@@ -93,6 +93,21 @@
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-11-18T17:57:05+00:00"
   },
+  "MPV 1393/2026": {
+   "titulo": "Desenrola Brasil 3.0: União compra dívidas de pessoas físicas para renegociação",
+   "o_que_muda": "Cria o Desenrola Brasil 3.0, que autoriza a União a comprar carteiras de dívidas atrasadas de pessoas físicas, com limite de R$ 15 bilhões e duração até 30 de junho de 2028. Podem entrar dívidas de até R$ 10 mil, vencidas há mais de 720 e menos de 1.645 dias, com desconto mínimo de 90% na compra. Fixa em 120 dias o prazo do Desenrola Adimplentes. Muda o Código de Defesa do Consumidor: multa de R$ 20 mil a R$ 500 milhões por aumento abusivo de preço de combustíveis.",
+   "quem_e_afetado": "Pessoas físicas com dívidas atrasadas, bancos e empresas credoras, Banco do Brasil e Caixa. Também atinge importadores, distribuidoras e postos de combustíveis, além de tomadores do Desenrola Adimplentes.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 16239,
+    "saida": 377
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "539be091d2ee7def",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-16T04:17:57+00:00"
+  },
   "MPV 1397/2026": {
    "titulo": "Crédito extraordinário de R$ 6,49 bilhões para financiar exportadoras",
    "o_que_muda": "Abre crédito extraordinário de R$ 6.494.296.446,00 em favor de Encargos Financeiros da União. O crédito extraordinário é uma autorização para gastar fora do orçamento previsto. O valor se destina a financiamentos a pessoas físicas e empresas exportadoras de bens e serviços, e a seus fornecedores, abrangidos pelo Plano Brasil Soberano. A medida entra em vigor na data da publicação, em 20 de outubro de 2026.",
@@ -948,6 +963,21 @@
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-12-15T06:26:25+00:00"
   },
+  "PL 1381/2026": {
+   "titulo": "Cria o Dia Nacional do Ceará e do Cearense e da Cearense",
+   "o_que_muda": "Institui o Dia Nacional do Ceará e do Cearense e da Cearense, celebrado todos os anos em 25 de março. A data coincide com a Data Magna do Ceará e lembra o pioneirismo cearense na abolição da escravidão. A data serve para reconhecer a importância histórica, cívica e cultural do Ceará e a contribuição dos cearenses ao País. A lei vale a partir da publicação.",
+   "quem_e_afetado": "A proposição cria uma data comemorativa nacional que homenageia o estado do Ceará e a população cearense, homens e mulheres. Não traz obrigações específicas para pessoas ou empresas.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 3332,
+    "saida": 269
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "531faf91dd69102b",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-16T04:18:05+00:00"
+  },
   "PL 1435/2023": {
    "titulo": "Campanha Recrutando Anjos e cartazes sobre como socorrer pessoas engasgadas",
    "o_que_muda": "Cria a campanha nacional permanente Recrutando Anjos e obriga estabelecimentos a afixar cartazes sobre manobras para desobstruir as vias respiratórias de pessoas engasgadas. Os cartazes devem ficar em local visível e mostrar, com ilustrações, o passo a passo da Manobra de Heimlich (compressões no abdômen para expulsar o objeto que causa o engasgo) em adultos e bebês, além dos telefones 192 (Samu) e 193. A proposta também altera o Estatuto da Criança e do Adolescente.",
@@ -1046,6 +1076,21 @@
    "fonte_hash": "eab135ba17482ac5",
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-12-15T06:26:39+00:00"
+  },
+  "PL 2366/2026": {
+   "titulo": "Investigação digital: dados de plataformas em emergências e novos crimes online",
+   "o_que_muda": "Permite que plataformas digitais forneçam dados a polícias em emergências, como risco à vida, abuso sexual infantil e maus-tratos a animais, com validação judicial em até 48 horas. Cria os crimes de software destinado a material de abuso sexual infantil (6 a 8 anos) e de fraude em pedidos oficiais de dados (3 a 6 anos). Condiciona recursos do Fundo Nacional de Segurança Pública a unidades estaduais de investigação digital. A lei valeria seis meses após a publicação.",
+   "quem_e_afetado": "Plataformas digitais e provedores de internet, Polícias Civis e Federal, secretarias estaduais de segurança, usuários da internet, agentes públicos e quem produz, compartilha ou opera ferramentas ligadas a material de abuso sexual infantil.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 12969,
+    "saida": 329
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "a6b911600458ab94",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-16T04:18:08+00:00"
   },
   "PL 2374/2023": {
    "titulo": "Escolas comunitárias e repasse direto de verbas da merenda e do Dinheiro Direto na Escola",
@@ -1362,6 +1407,36 @@
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-12-10T00:05:33+00:00"
   },
+  "PL 3024/2026": {
+   "titulo": "Registro em cartório de representações digitais de direitos sobre imóveis",
+   "o_que_muda": "Representações digitais de direitos sobre imóveis só passam a valer se forem registradas ou averbadas na matrícula do imóvel, no Registro de Imóveis. Isso vale para criar, alterar, ceder ou cancelar essas representações, que podem ser qualquer código, certificado ou unidade eletrônica, seja qual for a tecnologia. Até as leis estaduais tratarem do tema, o registro da criação e das cessões terá emolumentos (taxa do cartório) de no máximo 0,5% do valor do negócio. Alterações e cancelamentos serão considerados sem conteúdo econômico.",
+   "quem_e_afetado": "Quem emite, compra, vende ou usa representações digitais de direitos sobre imóveis, além dos cartórios de Registro de Imóveis. O Operador Nacional do Sistema de Registro Eletrônico de Imóveis (ONR) e o CNJ definem as regras técnicas.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 3529,
+    "saida": 364
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "2e443fc9de6547af",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-16T04:18:14+00:00"
+  },
+  "PL 3053/2015": {
+   "titulo": "Multa por crime de trânsito passa a incluir os gastos do SUS com a vítima",
+   "o_que_muda": "Quem for condenado por crime de trânsito terá de pagar, junto com a multa reparatória, um valor referente às despesas do SUS com o tratamento da vítima. Esse valor será inteiramente destinado ao orçamento do SUS. A regra é incluída como novo § 4º do art. 297 do Código de Trânsito Brasileiro e vale a partir da publicação da lei.",
+   "quem_e_afetado": "Pessoas condenadas por crimes de trânsito que causem danos a vítimas atendidas pelo SUS. Também é afetado o SUS, que passa a receber esse valor em seu orçamento.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 2046,
+    "saida": 259
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "39e09a3776d7f4e1",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-16T04:18:18+00:00"
+  },
   "PL 3099/2019": {
    "titulo": "Cria o Dia Nacional do Autocuidado, em 24 de julho",
    "o_que_muda": "Institui o Dia Nacional do Autocuidado, comemorado todo ano em 24 de julho. A data busca chamar a atenção da sociedade para as ações de cada pessoa na manutenção da vida, da saúde e do bem-estar. O texto prevê campanhas de conscientização, programas públicos e privados na Semana Nacional do Autocuidado e procedimentos e investimentos voltados a cada indivíduo. A lei passa a valer na data de sua publicação.",
@@ -1394,6 +1469,21 @@
    "fonte_hash": "fe4fd43bc827ba46",
    "modelo": "claude-opus-5-5",
    "gerado_em": "2026-11-10T12:17:45+00:00"
+  },
+  "PL 3229/2026": {
+   "titulo": "Mudanças em cartórios só quando o titular sair e após estudo de impacto",
+   "o_que_muda": "A divisão, a separação ou a mudança da área de atuação de cartórios só poderá ocorrer quando o cargo de titular ficar vago. Antes disso, o Tribunal de Justiça deverá fazer um estudo de impacto socioeconômico. O objetivo indicado é melhorar a eficiência do serviço à população. A lei começa a valer na data de sua publicação.",
+   "quem_e_afetado": "Titulares e candidatos a titular de cartórios de notas e de registros públicos, Tribunais de Justiça, que farão o estudo, e usuários desses serviços.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 2317,
+    "saida": 243
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "8fce8cf821c17e91",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-16T04:18:23+00:00"
   },
   "PL 3269/2025": {
    "titulo": "Descanso de 8 horas para motoristas profissionais e controle por aplicativo",
@@ -2508,6 +2598,21 @@
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-12-03T11:10:10+00:00"
   },
+  "PL 8085/2014": {
+   "titulo": "Prática de direção em vias públicas na formação de condutores",
+   "o_que_muda": "O projeto acrescenta ao Código de Trânsito um dispositivo que torna obrigatória a prática de direção em vias públicas durante a aprendizagem para dirigir. O Contran (Conselho Nacional de Trânsito) fixará a carga horária mínima dessa prática. O texto não informa o número de horas. A lei entraria em vigor na data de sua publicação.",
+   "quem_e_afetado": "Pessoas que estão aprendendo a dirigir para obter a habilitação, as autoescolas e centros de formação de condutores, e o Contran, que definirá a carga horária mínima.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 1848,
+    "saida": 240
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "73ddf97f0908f50a",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-16T04:18:28+00:00"
+  },
   "PL 8132/2014": {
    "titulo": "Criação de 82 cargos de juiz nos Tribunais Regionais Federais e de cargos de apoio",
    "o_que_muda": "Cria 82 cargos de Juiz de Tribunal Regional Federal: 33 na 1ª Região, 12 na 2ª, 17 na 3ª, 12 na 4ª e 8 na 5ª. Até 2019, os tribunais devem ter 60, 39, 60, 39 e 23 juízes, respectivamente, com nomeações conforme a disponibilidade de orçamento. Cria cargos efetivos, cargos em comissão e funções comissionadas para novos gabinetes, turmas, seções e áreas administrativas. Cada turma terá no mínimo 4 juízes, e o TRF da 3ª Região deverá criar ao menos duas turmas e uma seção só criminais.",
@@ -2808,6 +2913,21 @@
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-11-12T17:36:42+00:00"
   },
+  "PLN 31/2026": {
+   "titulo": "Crédito especial de R$ 2,7 milhões para contribuições a organismos internacionais e ao FAT",
+   "o_que_muda": "Abre crédito especial de R$ 2.758.001,00 no orçamento da União para quatro ministérios, com dinheiro remanejado de outras dotações do orçamento. Agricultura recebe R$ 603 mil para contribuição à Organização Mundial de Saúde Animal. Trabalho e Emprego recebe R$ 1 milhão no Fundo de Amparo ao Trabalhador para proteger direitos trabalhistas. Gestão recebe R$ 140.001 para a Rede Interamericana de Compras Governamentais, e Cidades recebe R$ 1.015.000 para o ONU Habitat.",
+   "quem_e_afetado": "Os Ministérios da Agricultura e Pecuária, do Trabalho e Emprego, da Gestão e da Inovação em Serviços Públicos e das Cidades, além dos organismos internacionais que receberão as contribuições.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 16783,
+    "saida": 360
+   },
+   "fonte": "texto integral",
+   "entrada": "pdf",
+   "fonte_hash": "6a4e7939c76c6476",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-16T04:20:18+00:00"
+  },
   "PLN 32/2026": {
    "titulo": "Crédito de R$ 223 mil para o Conselho Nacional do Ministério Público",
    "o_que_muda": "Abre crédito suplementar de R$ 223.198,00 no Orçamento de 2026 para o Conselho Nacional do Ministério Público (CNMP). O valor reforça a ação \"Ativos Civis da União\", em Brasília. O dinheiro vem do cancelamento de verba da ação de ajuda de custo para moradia ou auxílio-moradia a agentes públicos. A lei vale desde a publicação.",
@@ -2867,6 +2987,21 @@
    "fonte_hash": "98ef637a8ffd2244",
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-12-10T00:06:22+00:00"
+  },
+  "PLP 108/2021": {
+   "titulo": "Aumenta o limite de faturamento do MEI para R$ 130 mil e permite 2 empregados",
+   "o_que_muda": "O limite de receita anual para ser MEI passa a ser de até R$ 130.000,00. Para quem começa a atividade, o limite é de R$ 10.833,33 por mês de funcionamento no ano, contando fração de mês como mês inteiro. O MEI poderá ter até 2 empregados, cada um recebendo um salário-mínimo ou o piso da categoria. Se um empregado se afastar legalmente, poderá haver substituto. Vale a partir de 1º de janeiro de 2022.",
+   "quem_e_afetado": "Microempreendedores individuais e pessoas que queiram se enquadrar como MEI, inclusive no meio rural, e os empregados contratados por eles.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 2403,
+    "saida": 288
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "957434cc2e4d5848",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-16T04:20:22+00:00"
   },
   "PLP 109/2025": {
    "titulo": "ANP poderá acessar notas fiscais eletrônicas de empresas de combustíveis",
@@ -2969,6 +3104,51 @@
    "fonte_hash": "a971d429892d45ce",
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-11-19T18:06:35+00:00"
+  },
+  "PLP 321/2026": {
+   "titulo": "Mais crédito de IBS e CBS na compra de resíduos de coletores e adiamento do imposto",
+   "o_que_muda": "O projeto eleva o crédito presumido de IBS e CBS na compra de resíduos sólidos de coletores incentivados, que passa a igualar as alíquotas de referência: a do IBS a partir de 2029 e a da CBS a partir de 2027. Também adia a cobrança desses tributos na venda de resíduos e de serviços de coleta, triagem, transporte e logística reversa feitos por coletores incentivados a contribuintes do regime regular. O adiamento vale só para essa operação e acaba em certas situações, como venda sem nota fiscal. A lei entra em vigor na data da publicação.",
+   "quem_e_afetado": "Coletores incentivados, incluindo cooperativas, e empresas do regime regular de IBS e CBS que compram deles resíduos sólidos ou serviços de coleta, triagem, transporte e logística reversa.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 5858,
+    "saida": 344
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "22372fb71f716d2e",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-16T04:18:01+00:00"
+  },
+  "PLP 342/2026": {
+   "titulo": "Adia cobrança de IBS e CBS em vendas de produtos do campo entre contribuintes",
+   "o_que_muda": "O projeto permite que o fornecedor opte por adiar (diferir) o IBS e a CBS nas vendas de produtos agropecuários, de pesca, florestais e extrativistas vegetais in natura entre contribuintes do regime regular. O fornecedor não perde os créditos de tributos pagos em suas compras ligadas a essas vendas. A opção vale para cada operação e é indicada na nota fiscal eletrônica. A lei entra em vigor na data da publicação.",
+   "quem_e_afetado": "Produtores e fornecedores de produtos agropecuários, aquícolas, pesqueiros, florestais e extrativistas vegetais in natura, e as empresas contribuintes do regime regular que os compram.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 3904,
+    "saida": 295
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "8a692cf9c77634c8",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-16T04:20:27+00:00"
+  },
+  "PLP 45/2026": {
+   "titulo": "Mantém créditos de IBS e CBS para entidades filantrópicas e religiosas imunes",
+   "o_que_muda": "Entidades de educação, assistência social e religiosas com imunidade deixam de ter anulados os créditos de IBS e CBS das compras anteriores. Para isso, o projeto inclui o inciso III no §2º do art. 51 da Lei Complementar 214/2025. A regra atual anula esses créditos quando há imunidade ou isenção. A lei passa a valer na data de sua publicação.",
+   "quem_e_afetado": "Instituições de educação e de assistência social sem fins lucrativos, entidades beneficentes de assistência social e templos de qualquer culto, incluindo suas organizações assistenciais e beneficentes.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 4370,
+    "saida": 265
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "3911090a50208416",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-16T04:20:32+00:00"
   },
   "PLP 80/2026": {
    "titulo": "Prorroga até 2032 a isenção do adicional de frete naval no Norte e Nordeste",
