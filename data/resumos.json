@@ -1734,6 +1734,21 @@
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-11-16T19:28:59+00:00"
   },
+  "PL 4281/2023": {
+   "titulo": "Cria o Dia Nacional do Nascituro e a Semana de Defesa e Promoção da Vida",
+   "o_que_muda": "Institui o Dia Nacional do Nascituro, em 8 de outubro, e a Semana de Defesa e Promoção da Vida, na semana anterior. Nesse período, serão feitas atividades como iluminar prédios públicos de azul claro e promover palestras, eventos e campanhas educativas. Também haverá campanhas de mídia e distribuição de materiais como banners, folders e vídeos. A lei vale a partir da publicação.",
+   "quem_e_afetado": "Órgãos públicos, que devem realizar as atividades previstas, e a população em geral, que receberá as informações e campanhas sobre o tema. Nascituro é o ser humano já concebido que ainda não nasceu.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 1528,
+    "saida": 290
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "badfa3ae7d100ce0",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-16T19:29:05+00:00"
+  },
   "PL 4309/2021": {
    "titulo": "Política Nacional de Arborização Urbana e crimes contra árvores nas cidades",
    "o_que_muda": "Cria a Política Nacional de Arborização Urbana e o Sistema Nacional de Informações sobre Arborização Urbana. Municípios com mais de 20 mil habitantes e o Distrito Federal devem ter plano de arborização, com horizonte de 20 anos e atualização a cada 5. Retirar árvores exige autorização prévia e plantio compensatório. A Lei de Crimes Ambientais ganha penas de detenção de 1 mês a 1 ano, ou multa, para danos a árvores urbanas.",
@@ -1997,6 +2012,21 @@
    "fonte_hash": "7b793e27cc21d385",
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-12-03T11:09:17+00:00"
+  },
+  "PL 5086/2026": {
+   "titulo": "Regime jurídico para associações de assistência mútua sem fins lucrativos",
+   "o_que_muda": "Associações civis sem fins lucrativos e de utilidade pública que mantêm benefícios de assistência mútua só para seus associados não seriam consideradas operadoras de planos de saúde. Para isso, precisam cumprir sete requisitos, entre eles: ingresso por vínculo classista, ausência de lucro e contribuição sem valor individualizado por idade, produto ou serviço. A assistência à saúde só pode ser parte acessória do conjunto de benefícios. A lei vale apenas para associações criadas antes de sua entrada em vigor.",
+   "quem_e_afetado": "Associações civis de utilidade pública constituídas antes da lei que oferecem benefícios mútuos, seus associados e dependentes. Também envolve a regulação de planos de saúde.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 4644,
+    "saida": 306
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "3aaab3bd70996c01",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-16T19:29:09+00:00"
   },
   "PL 5127/2026": {
    "titulo": "Romaria do Divino Pai Eterno é reconhecida como cultura nacional",
@@ -2489,6 +2519,36 @@
    "fonte_hash": "8430771d33a0535d",
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-11-16T19:29:08+00:00"
+  },
+  "PL 6275/2026": {
+   "titulo": "Reajuste de servidores da Defensoria Pública da União e criação de 91 cargos em comissão",
+   "o_que_muda": "Reajusta em três parcelas o salário dos servidores de apoio da Defensoria Pública da União e dos cargos e funções de confiança. As parcelas valem a partir de 1º/9/2027, 1º/7/2028 e 1º/7/2029. Cria 91 cargos em comissão (de livre nomeação), com provimento condicionado à previsão na lei de diretrizes orçamentárias, na lei orçamentária anual e à disponibilidade financeira.",
+   "quem_e_afetado": "Servidores efetivos de nível superior e intermediário da Defensoria Pública da União e ocupantes de cargos em comissão e funções de confiança do órgão. Também afeta futuros nomeados para os 91 novos cargos.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 13304,
+    "saida": 301
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "c1e524c5dd49b0a0",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-16T19:29:16+00:00"
+  },
+  "PL 6339/2026": {
+   "titulo": "Reajuste de 5% ao ano para servidores da Câmara e nova tabela de cargos especiais",
+   "o_que_muda": "Reajusta em 5% as tabelas de remuneração dos servidores da Câmara dos Deputados na data de publicação da lei e em mais 5% em 1º de janeiro de cada ano, de 2028 a 2030. Define nova tabela para os cargos de natureza especial, de CD-01 (R$ 1.753,05) a CD-20 (R$ 17.845,18), válida a partir de 1º de fevereiro de 2027. Os ocupantes desses cargos recebem representação mensal igual ao vencimento. Os cargos atuais serão extintos e recriados por Ato da Mesa, sem aumento de despesa.",
+   "quem_e_afetado": "Servidores do Quadro de Pessoal da Câmara dos Deputados e ocupantes de cargos de natureza especial (CD) e de funções comissionadas (FC) da Casa. As despesas saem do orçamento da Câmara.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 3859,
+    "saida": 361
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "d3e1621fe63e77bb",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-16T19:29:20+00:00"
   },
   "PL 6461/2019": {
    "titulo": "Cria o Estatuto do Aprendiz com novas regras para contratar aprendizes",

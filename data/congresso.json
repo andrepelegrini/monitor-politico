@@ -1,13 +1,95 @@
 {
- "coletado_em": "2026-12-16T04:17:44+00:00",
+ "coletado_em": "2026-12-16T19:28:54+00:00",
  "periodo": {
   "votacoes_desde": "2026-11-16",
   "pauta_ate": "2026-12-22"
  },
  "pauta": [
   {
-   "casa": "Câmara",
+   "casa": "Senado",
    "data_hora": "2026-12-16T12:00",
+   "sessao": "Sessão deliberativa ordinária",
+   "itens": [
+    {
+     "chave": "PL 4675/2025",
+     "ementa": "Altera a Lei nº 12.529, de 30 de novembro de 2011, a fim de dispor sobre os processos administrativos para designação de agentes econômicos de relevância sistêmica em mercados digitais e para estabelecimento de obrigações especiais a esses agentes e de criar a Superintendência Especial de Relevância Sistêmica, Livre Concorrência e Defesa do Consumidor em Mercados Digitais no âmbito do Conselho Administrativo de Defesa Econômica (Cade).",
+     "fase": null
+    },
+    {
+     "chave": "PL 2231/2022",
+     "ementa": "Altera o Decreto-Lei nº 3.689, de 3 de outubro de 1941 (Código de Processo Penal), para permitir a realização de sustentação oral no julgamento de habeas corpus e no de agravo interno interposto contra decisão monocrática que extinguir habeas corpus ou lhe negar seguimento.",
+     "fase": null
+    },
+    {
+     "chave": "PL 6124/2026",
+     "ementa": "Altera a Lei nº 9.503, de 23 de setembro de 1997 (Código de Trânsito Brasileiro), para dispor sobre a circulação em vias públicas de tratores e demais aparelhos automotores destinados a puxar ou a arrastar maquinaria agrícola ou a executar trabalhos agrícolas e para disciplinar a emissão da Carteira Nacional de Habilitação; e altera o Regulamento a que se refere o Decreto nº 21.981, de 19 de outubro de 1932, para delimitar as atividades privativas dos leiloeiros.",
+     "fase": null
+    },
+    {
+     "chave": "PL 6601/2025",
+     "ementa": "Dispõe sobre normas de proteção das atividades desenvolvidas por trabalhadores em unidades de fornecimento de refeições coletivas; e altera a Consolidação das Leis do Trabalho, aprovada pelo Decreto-Lei nº 5.452, de 1º de maio de 1943.",
+     "fase": "Discussão, em turno único"
+    },
+    {
+     "chave": "PL 5621/2023",
+     "ementa": "Acrescenta o § 3º ao art. 8º da Lei nº 14.620, de 13 de julho de 2023, para estabelecer prioridade, no acesso ao Programa Minha Casa, Minha Vida, às famílias que tenham criança ou adolescente com câncer.",
+     "fase": null
+    },
+    {
+     "chave": "PL 1024/2020",
+     "ementa": "Altera a Lei nº 5.194, de 24 de dezembro de 1966, que regula o exercício das profissões de engenheiro, arquiteto e engenheiro-agronômo; e revoga a Lei nº 8.195, de 26 de junho de 1991.",
+     "fase": null
+    },
+    {
+     "chave": "PL 6088/2023",
+     "ementa": "Altera a Lei nº 5.868, de 12 de dezembro de 1972, para estabelecer em 5.000 m² (cinco mil metros quadrados) a fração mínima de parcelamento do imóvel rural.",
+     "fase": null
+    },
+    {
+     "chave": "PL 2413/2026",
+     "ementa": "Altera a Lei nº 12.764, de 27 de dezembro de 2012, para instituir a triagem precoce obrigatória do desenvolvimento infantil, até os 5 (cinco) anos de idade, com foco na identificação do Transtorno do Espectro Autista e de outros transtornos do neurodesenvolvimento, no âmbito do Sistema Único de Saúde.",
+     "fase": null
+    },
+    {
+     "chave": "PL 5987/2026",
+     "ementa": "Cria cargos de Juiz do Trabalho Substituto e cargos de provimento efetivo no Tribunal Regional do Trabalho da 7ª Região.",
+     "fase": null
+    },
+    {
+     "chave": "PL 5989/2026",
+     "ementa": "Cria cargos de Juiz do Trabalho Substituto, cargos em comissão e funções comissionadas no Tribunal Regional do Trabalho da 4ª Região; e transforma cargos em comissão vinculados aos gabinetes dos desembargadores.",
+     "fase": null
+    },
+    {
+     "chave": "PL 1290/2022",
+     "ementa": "Altera a Consolidação das Leis do Trabalho, aprovada pelo Decreto-Lei nº 5.452, de 1º de maio de 1943, para dispor sobre a atualização dos valores de custas e emolumentos devidos no âmbito da Justiça do Trabalho; e institui o Fundo Especial da Justiça do Trabalho (FEJT).",
+     "fase": null
+    },
+    {
+     "chave": "PL 2896/2022",
+     "ementa": "Altera a Lei nº 13.303, de 30 de junho de 2016, para dispor sobre as vedações a serem observadas na indicação de pessoas para o conselho de administração e para a diretoria das estatais e sobre os gastos com publicidade e patrocínio da empresa pública e da sociedade de economia mista e suas subsidiárias, e a Lei nº 9.986, de 18 de julho de 2000, para dispor sobre as vedações a serem observadas na indicação de pessoas para o conselho diretor ou a diretoria colegiada das agências reguladoras.",
+     "fase": "Continuação da discussão, em turno único"
+    },
+    {
+     "chave": "PLP 342/2026",
+     "ementa": "Altera a Lei Complementar nº 214, de 16 de janeiro de 2025, para estender o diferimento do Imposto sobre Bens e Serviços (IBS) e da Contribuição Social sobre Bens e Serviços (CBS) às operações com produtos agropecuários, aquícolas, pesqueiros, florestais e extrativistas vegetais in natura realizadas entre contribuintes sujeitos ao regime regular e para assegurar a manutenção dos créditos do fornecedor nas operações com diferimento.",
+     "fase": null
+    },
+    {
+     "chave": "PLP 45/2026",
+     "ementa": "Altera o art. 51 da Lei Complementar nº 214, de 16 de janeiro de 2025, acrescentando ao seu §2º o inciso III, a fim de resguardar o direito pleno de imunidade das instituições filantrópicas (com atuação na educação, saúde e assistência social, inclusive as organizações assistenciais e beneficentes das entidades religiosas) e evitar que haja substancial aumento de carga tributária para o segmento, na implementação da reforma da tributação.",
+     "fase": null
+    },
+    {
+     "chave": "PDL 557/2026",
+     "ementa": "Aprova o texto da Convenção Internacional de Hong Kong para a Reciclagem Segura e Ambientalmente Adequada de Navios de 2009 (HKC), para fins de adesão brasileira ao referido instrumento.",
+     "fase": "Discussão, em turno único"
+    }
+   ]
+  },
+  {
+   "casa": "Câmara",
+   "data_hora": "2026-12-16T12:36",
    "sessao": "Sessão Deliberativa",
    "itens": [
     {
@@ -33,6 +115,16 @@
     {
      "chave": "PL 2338/2023",
      "ementa": "Dispõe sobre o desenvolvimento, o fomento e o uso ético e responsável da inteligência artificial com base na centralidade da pessoa humana.",
+     "fase": "Requerimentos de Urgência Art. 155"
+    },
+    {
+     "chave": "PL 6275/2026",
+     "ementa": "Reajusta a remuneração dos servidores integrantes do Plano de Carreiras e Cargos de Provimento Efetivo dos Servidores da Defensoria Pública da União (PCCDPU) e dos cargos em comissão e das funções de confiança da Defensoria Pública da União, de que trata a Lei nº 14.377, de 22 de junho de 2022, e cria cargos em comissão no quadro permanente de pessoal da Defensoria Pública da União.",
+     "fase": "Requerimentos de Urgência Art. 155"
+    },
+    {
+     "chave": "PL 6339/2026",
+     "ementa": "Altera a Lei n. 15.349, de 17 de fevereiro de 2026, que dispõe sobre a modernização da Carreira Legislativa da Câmara dos Deputados.",
      "fase": "Requerimentos de Urgência Art. 155"
     },
     {
@@ -154,88 +246,31 @@
      "chave": "PLP 131/2026",
      "ementa": "Altera a Lei Complementar nº 214, de 16 de janeiro de 2025, para permitir a adesão ao regime de transição aplicável à alienação de imóvel decorrente de parcelamento do solo aos parcelamentos em relação aos quais haja contrato de parceria averbado na matrícula do imóvel.",
      "fase": "Discussão"
-    }
-   ]
-  },
-  {
-   "casa": "Senado",
-   "data_hora": "2026-12-16T12:00",
-   "sessao": "Sessão deliberativa ordinária",
-   "itens": [
-    {
-     "chave": "PL 4675/2025",
-     "ementa": "Altera a Lei nº 12.529, de 30 de novembro de 2011, a fim de dispor sobre os processos administrativos para designação de agentes econômicos de relevância sistêmica em mercados digitais e para estabelecimento de obrigações especiais a esses agentes e de criar a Superintendência Especial de Relevância Sistêmica, Livre Concorrência e Defesa do Consumidor em Mercados Digitais no âmbito do Conselho Administrativo de Defesa Econômica (Cade).",
-     "fase": null
     },
     {
-     "chave": "PL 2231/2022",
-     "ementa": "Altera o Decreto-Lei nº 3.689, de 3 de outubro de 1941 (Código de Processo Penal), para permitir a realização de sustentação oral no julgamento de habeas corpus e no de agravo interno interposto contra decisão monocrática que extinguir habeas corpus ou lhe negar seguimento.",
-     "fase": null
+     "chave": "PL 4281/2023",
+     "ementa": "Institui o Dia Nacional do Nascituro, a ser comemorado, anualmente, em 8 de outubro, e a Semana de Defesa e Promoção da Vida, a ser comemorada na semana que o antecede.",
+     "fase": "Discussão"
     },
     {
-     "chave": "PL 6124/2026",
-     "ementa": "Altera a Lei nº 9.503, de 23 de setembro de 1997 (Código de Trânsito Brasileiro), para dispor sobre a circulação em vias públicas de tratores e demais aparelhos automotores destinados a puxar ou a arrastar maquinaria agrícola ou a executar trabalhos agrícolas e para disciplinar a emissão da Carteira Nacional de Habilitação; e altera o Regulamento a que se refere o Decreto nº 21.981, de 19 de outubro de 1932, para delimitar as atividades privativas dos leiloeiros.",
-     "fase": null
+     "chave": "PL 2720/2023",
+     "ementa": "Esta Lei tipifica os crimes de discriminação contra pessoas politicamente expostas e altera a Lei nº 8.078, de 11 de setembro de 1990 (Código de Defesa do Consumidor), para prescrever os procedimentos a serem adotados pelas instituições financeiras nos casos de negativa de abertura ou manutenção de conta.\n\n NOVA EMENTA: Tipifica crimes de discriminação contra pessoas expostas politicamente, contra pessoas que estejam respondendo a investigação preliminar, a termo circunstanciado, a inquérito ou a qualquer outro procedimento investigatório de infração penal, civil ou administrativa ou contra pessoas que figurem como parte ré de processo judicial em curso; altera a Lei nº 13.506, de 13 de novembro de 2017, para  prescrever os procedimentos a serem adotados pelas instituições financeiras nos casos de negativa de abertura ou manutenção de conta ou de recusa na concessão de crédito; e dá outras providências.",
+     "fase": "Discussão"
     },
     {
-     "chave": "PL 6601/2025",
-     "ementa": "Dispõe sobre normas de proteção das atividades desenvolvidas por trabalhadores em unidades de fornecimento de refeições coletivas; e altera a Consolidação das Leis do Trabalho, aprovada pelo Decreto-Lei nº 5.452, de 1º de maio de 1943.",
-     "fase": "Discussão, em turno único"
+     "chave": "PL 5294/2025",
+     "ementa": "Institui a Política Nacional de Tecnologia e Inovação Social, define suas diretrizes e objetivos, estabelece atribuições para instituições de ciência e tecnologia, cria o Comitê Técnico de Avaliação de Conformidade, disciplina mecanismos de compras públicas e o regime de propriedade intelectual, e dá outras providências.",
+     "fase": "Discussão"
     },
     {
-     "chave": "PL 5621/2023",
-     "ementa": "Acrescenta o § 3º ao art. 8º da Lei nº 14.620, de 13 de julho de 2023, para estabelecer prioridade, no acesso ao Programa Minha Casa, Minha Vida, às famílias que tenham criança ou adolescente com câncer.",
-     "fase": null
+     "chave": "PL 6059/2026",
+     "ementa": "Dispõe sobre medidas de prevenção e segurança para a prática de atividades físicas em academias de ginástica, centros de treinamento físico e estabelecimentos similares.",
+     "fase": "Discussão"
     },
     {
-     "chave": "PL 1024/2020",
-     "ementa": "Altera a Lei nº 5.194, de 24 de dezembro de 1966, que regula o exercício das profissões de engenheiro, arquiteto e engenheiro-agronômo; e revoga a Lei nº 8.195, de 26 de junho de 1991.",
-     "fase": null
-    },
-    {
-     "chave": "PL 6088/2023",
-     "ementa": "Altera a Lei nº 5.868, de 12 de dezembro de 1972, para estabelecer em 5.000 m² (cinco mil metros quadrados) a fração mínima de parcelamento do imóvel rural.",
-     "fase": null
-    },
-    {
-     "chave": "PL 2413/2026",
-     "ementa": "Altera a Lei nº 12.764, de 27 de dezembro de 2012, para instituir a triagem precoce obrigatória do desenvolvimento infantil, até os 5 (cinco) anos de idade, com foco na identificação do Transtorno do Espectro Autista e de outros transtornos do neurodesenvolvimento, no âmbito do Sistema Único de Saúde.",
-     "fase": null
-    },
-    {
-     "chave": "PL 5987/2026",
-     "ementa": "Cria cargos de Juiz do Trabalho Substituto e cargos de provimento efetivo no Tribunal Regional do Trabalho da 7ª Região.",
-     "fase": null
-    },
-    {
-     "chave": "PL 5989/2026",
-     "ementa": "Cria cargos de Juiz do Trabalho Substituto, cargos em comissão e funções comissionadas no Tribunal Regional do Trabalho da 4ª Região; e transforma cargos em comissão vinculados aos gabinetes dos desembargadores.",
-     "fase": null
-    },
-    {
-     "chave": "PL 1290/2022",
-     "ementa": "Altera a Consolidação das Leis do Trabalho, aprovada pelo Decreto-Lei nº 5.452, de 1º de maio de 1943, para dispor sobre a atualização dos valores de custas e emolumentos devidos no âmbito da Justiça do Trabalho; e institui o Fundo Especial da Justiça do Trabalho (FEJT).",
-     "fase": null
-    },
-    {
-     "chave": "PL 2896/2022",
-     "ementa": "Altera a Lei nº 13.303, de 30 de junho de 2016, para dispor sobre as vedações a serem observadas na indicação de pessoas para o conselho de administração e para a diretoria das estatais e sobre os gastos com publicidade e patrocínio da empresa pública e da sociedade de economia mista e suas subsidiárias, e a Lei nº 9.986, de 18 de julho de 2000, para dispor sobre as vedações a serem observadas na indicação de pessoas para o conselho diretor ou a diretoria colegiada das agências reguladoras.",
-     "fase": "Continuação da discussão, em turno único"
-    },
-    {
-     "chave": "PLP 342/2026",
-     "ementa": "Altera a Lei Complementar nº 214, de 16 de janeiro de 2025, para estender o diferimento do Imposto sobre Bens e Serviços (IBS) e da Contribuição Social sobre Bens e Serviços (CBS) às operações com produtos agropecuários, aquícolas, pesqueiros, florestais e extrativistas vegetais in natura realizadas entre contribuintes sujeitos ao regime regular e para assegurar a manutenção dos créditos do fornecedor nas operações com diferimento.",
-     "fase": null
-    },
-    {
-     "chave": "PLP 45/2026",
-     "ementa": "Altera o art. 51 da Lei Complementar nº 214, de 16 de janeiro de 2025, acrescentando ao seu §2º o inciso III, a fim de resguardar o direito pleno de imunidade das instituições filantrópicas (com atuação na educação, saúde e assistência social, inclusive as organizações assistenciais e beneficentes das entidades religiosas) e evitar que haja substancial aumento de carga tributária para o segmento, na implementação da reforma da tributação.",
-     "fase": null
-    },
-    {
-     "chave": "PDL 557/2026",
-     "ementa": "Aprova o texto da Convenção Internacional de Hong Kong para a Reciclagem Segura e Ambientalmente Adequada de Navios de 2009 (HKC), para fins de adesão brasileira ao referido instrumento.",
-     "fase": "Discussão, em turno único"
+     "chave": "PL 5086/2026",
+     "ementa": "Dispõe sobre o regime jurídico específico das associações civis sem fins lucrativos de utilidade pública que instituam sistemas de beneficência e assistência mútua de interesse social.",
+     "fase": "Discussão"
     }
    ]
   },
@@ -701,8 +736,8 @@
     "Direitos Humanos e Minorias"
    ],
    "situacao": {
-    "descricao": "Aguardando Envio ao Senado Federal",
-    "data": "2026-12-15",
+    "descricao": "Aguardando Apreciação pelo Senado Federal",
+    "data": "2026-12-16",
     "casa": "Câmara",
     "norma": null
    },
@@ -4411,8 +4446,8 @@
    "casa_inicial": "Câmara",
    "temas": [],
    "situacao": {
-    "descricao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
-    "data": "2026-12-15",
+    "descricao": "Pronta para Pauta",
+    "data": "2026-12-16",
     "casa": "Câmara",
     "norma": null
    },
@@ -4646,8 +4681,8 @@
     "Relações Internacionais e Comércio Exterior"
    ],
    "situacao": {
-    "descricao": "Aprovado parecer na comissão",
-    "data": "2026-12-15",
+    "descricao": "Incluída em ordem do dia",
+    "data": "2026-12-16",
     "casa": "Senado",
     "norma": null
    },
@@ -4754,8 +4789,8 @@
     "Relações Internacionais e Comércio Exterior"
    ],
    "situacao": {
-    "descricao": "Aprovado parecer na comissão",
-    "data": "2026-12-15",
+    "descricao": "Pronto para deliberação do plenário",
+    "data": "2026-12-16",
     "casa": "Senado",
     "norma": null
    },
@@ -4838,8 +4873,8 @@
     "Relações Internacionais e Comércio Exterior"
    ],
    "situacao": {
-    "descricao": "Aprovado parecer na comissão",
-    "data": "2026-12-15",
+    "descricao": "Pronto para deliberação do plenário",
+    "data": "2026-12-16",
     "casa": "Senado",
     "norma": null
    },
@@ -54216,7 +54251,7 @@
    ],
    "situacao": {
     "descricao": "Incluída em ordem do dia",
-    "data": "2026-12-13",
+    "data": "2026-12-15",
     "casa": "Senado",
     "norma": null
    },
@@ -54246,7 +54281,7 @@
    ],
    "situacao": {
     "descricao": "Incluída em ordem do dia",
-    "data": "2026-12-13",
+    "data": "2026-12-15",
     "casa": "Senado",
     "norma": null
    },
@@ -54274,7 +54309,7 @@
    ],
    "situacao": {
     "descricao": "Aguardando Designação de Relator(a)",
-    "data": "2026-10-20",
+    "data": "2026-12-16",
     "casa": "Câmara",
     "norma": null
    },
@@ -54302,8 +54337,8 @@
     "Trabalho e Emprego"
    ],
    "situacao": {
-    "descricao": "Aguardando Deliberação",
-    "data": "2026-12-15",
+    "descricao": "Aguardando Envio ao Senado Federal",
+    "data": "2026-12-16",
     "casa": "Câmara",
     "norma": null
    },
@@ -57656,8 +57691,8 @@
     "Trabalho e Emprego"
    ],
    "situacao": {
-    "descricao": "Aguardando Parecer",
-    "data": "2026-12-15",
+    "descricao": "Pronta para Pauta",
+    "data": "2026-12-16",
     "casa": "Câmara",
     "norma": null
    },
@@ -58266,9 +58301,9 @@
     "Direito e Defesa do Consumidor"
    ],
    "situacao": {
-    "descricao": "Aprovada",
-    "data": "2026-12-15",
-    "casa": "Senado",
+    "descricao": "Designação de Relator(a)",
+    "data": "2026-12-16",
+    "casa": "Câmara",
     "norma": null
    },
    "url_camara": "https://www.camara.leg.br/propostas-legislativas/2364109",
@@ -59065,7 +59100,7 @@
    ],
    "situacao": {
     "descricao": "Incluída em ordem do dia",
-    "data": "2026-12-13",
+    "data": "2026-12-15",
     "casa": "Senado",
     "norma": null
    },
@@ -59193,8 +59228,8 @@
     "Saúde"
    ],
    "situacao": {
-    "descricao": "Tramitando em Conjunto",
-    "data": "2026-03-04",
+    "descricao": "Pronta para Pauta",
+    "data": "2026-12-16",
     "casa": "Câmara",
     "norma": null
    },
@@ -62399,6 +62434,36 @@
      "votos": []
     }
    ]
+  },
+  "PL 4281/2023": {
+   "chave": "PL 4281/2023",
+   "slug": "pl-4281-2023",
+   "sigla": "PL",
+   "numero": 4281,
+   "ano": 2023,
+   "tipo": "Projeto de Lei",
+   "ementa": "Institui o Dia Nacional do Nascituro, a ser comemorado, anualmente, em 8 de outubro, e a Semana de Defesa e Promoção da Vida, a ser comemorada na semana que o antecede.",
+   "apelido": null,
+   "autores": [
+    "Senado Federal - Eduardo Girão"
+   ],
+   "data_apresentacao": "2023-09-01",
+   "casa_inicial": "Senado",
+   "temas": [
+    "Direitos Humanos e Minorias",
+    "Homenagens e Datas Comemorativas",
+    "Saúde"
+   ],
+   "situacao": {
+    "descricao": "Aguardando Autorização do Despacho",
+    "data": "2026-12-15",
+    "casa": "Câmara",
+    "norma": null
+   },
+   "url_camara": "https://www.camara.leg.br/propostas-legislativas/2392991",
+   "url_senado": "https://www25.senado.leg.br/web/atividade/materias/-/materia/159680",
+   "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2339293",
+   "votacoes": []
   },
   "PL 4309/2021": {
    "chave": "PL 4309/2021",
@@ -72570,6 +72635,37 @@
     }
    ]
   },
+  "PL 5086/2026": {
+   "chave": "PL 5086/2026",
+   "slug": "pl-5086-2026",
+   "sigla": "PL",
+   "numero": 5086,
+   "ano": 2026,
+   "tipo": "Projeto de Lei",
+   "ementa": "Dispõe sobre o regime jurídico específico das associações civis sem fins lucrativos de utilidade pública que instituam sistemas de beneficência e assistência mútua de interesse social.",
+   "apelido": null,
+   "autores": [
+    "Doutor Luizinho"
+   ],
+   "data_apresentacao": "2026-08-14",
+   "casa_inicial": "Câmara",
+   "temas": [
+    "Direito Civil e Processual Civil",
+    "Previdência e Assistência Social",
+    "Saúde",
+    "Trabalho e Emprego"
+   ],
+   "situacao": {
+    "descricao": "Pronta para Pauta",
+    "data": "2026-12-14",
+    "casa": "Câmara",
+    "norma": null
+   },
+   "url_camara": "https://www.camara.leg.br/propostas-legislativas/2643842",
+   "url_senado": null,
+   "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3172575",
+   "votacoes": []
+  },
   "PL 5127/2026": {
    "chave": "PL 5127/2026",
    "slug": "pl-5127-2026",
@@ -72645,13 +72741,43 @@
    ],
    "situacao": {
     "descricao": "Aguardando Deliberação",
-    "data": "2026-12-15",
+    "data": "2026-12-16",
     "casa": "Câmara",
     "norma": null
    },
    "url_camara": "https://www.camara.leg.br/propostas-legislativas/2572690",
    "url_senado": null,
    "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3023426",
+   "votacoes": []
+  },
+  "PL 5294/2025": {
+   "chave": "PL 5294/2025",
+   "slug": "pl-5294-2025",
+   "sigla": "PL",
+   "numero": 5294,
+   "ano": 2025,
+   "tipo": "Projeto de Lei",
+   "ementa": "Institui a Política Nacional de Tecnologia e Inovação Social, define suas diretrizes e objetivos, estabelece atribuições para instituições de ciência e tecnologia, cria o Comitê Técnico de Avaliação de Conformidade, disciplina mecanismos de compras públicas e o regime de propriedade intelectual, e dá outras providências.",
+   "apelido": null,
+   "autores": [
+    "Jandira Feghali"
+   ],
+   "data_apresentacao": "2025-10-21",
+   "casa_inicial": "Câmara",
+   "temas": [
+    "Agricultura, Pecuária, Pesca e Extrativismo",
+    "Ciência, Tecnologia e Inovação",
+    "Previdência e Assistência Social"
+   ],
+   "situacao": {
+    "descricao": "Aguardando Encaminhamento",
+    "data": "2026-12-16",
+    "casa": "Câmara",
+    "norma": null
+   },
+   "url_camara": "https://www.camara.leg.br/propostas-legislativas/2573623",
+   "url_senado": null,
+   "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3025402",
    "votacoes": []
   },
   "PL 5389/2019": {
@@ -72793,13 +72919,13 @@
     "Saúde"
    ],
    "situacao": {
-    "descricao": "Aguardando Encaminhamento",
-    "data": "2026-12-10",
+    "descricao": "Aguardando Apreciação pelo Senado Federal",
+    "data": "2026-12-16",
     "casa": "Câmara",
     "norma": null
    },
    "url_camara": "https://www.camara.leg.br/propostas-legislativas/2578689",
-   "url_senado": null,
+   "url_senado": "https://www25.senado.leg.br/web/atividade/materias/-/materia/177077",
    "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3033767",
    "votacoes": [
     {
@@ -72970,7 +73096,7 @@
    ],
    "situacao": {
     "descricao": "Incluída em ordem do dia",
-    "data": "2026-12-13",
+    "data": "2026-12-15",
     "casa": "Senado",
     "norma": null
    },
@@ -73238,7 +73364,7 @@
    ],
    "situacao": {
     "descricao": "Incluída em ordem do dia",
-    "data": "2026-12-13",
+    "data": "2026-12-15",
     "casa": "Senado",
     "norma": null
    },
@@ -73267,7 +73393,7 @@
    ],
    "situacao": {
     "descricao": "Incluída em ordem do dia",
-    "data": "2026-12-13",
+    "data": "2026-12-15",
     "casa": "Senado",
     "norma": null
    },
@@ -73395,6 +73521,35 @@
     }
    ]
   },
+  "PL 6059/2026": {
+   "chave": "PL 6059/2026",
+   "slug": "pl-6059-2026",
+   "sigla": "PL",
+   "numero": 6059,
+   "ano": 2026,
+   "tipo": "Projeto de Lei",
+   "ementa": "Dispõe sobre medidas de prevenção e segurança para a prática de atividades físicas em academias de ginástica, centros de treinamento físico e estabelecimentos similares.",
+   "apelido": null,
+   "autores": [
+    "Átila Lira"
+   ],
+   "data_apresentacao": "2026-12-02",
+   "casa_inicial": "Câmara",
+   "temas": [
+    "Saúde",
+    "Esporte e Lazer"
+   ],
+   "situacao": {
+    "descricao": "Pronta para Pauta",
+    "data": "2026-12-15",
+    "casa": "Câmara",
+    "norma": null
+   },
+   "url_camara": "https://www.camara.leg.br/propostas-legislativas/2661182",
+   "url_senado": null,
+   "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3208346",
+   "votacoes": []
+  },
   "PL 6063/2026": {
    "chave": "PL 6063/2026",
    "slug": "pl-6063-2026",
@@ -73415,7 +73570,7 @@
    ],
    "situacao": {
     "descricao": "Aguardando Autorização do Despacho",
-    "data": "2026-12-02",
+    "data": "2026-12-16",
     "casa": "Câmara",
     "norma": null
    },
@@ -73446,7 +73601,7 @@
    ],
    "situacao": {
     "descricao": "Incluída em ordem do dia",
-    "data": "2026-12-13",
+    "data": "2026-12-15",
     "casa": "Senado",
     "norma": null
    },
@@ -73475,7 +73630,7 @@
    ],
    "situacao": {
     "descricao": "Incluída em ordem do dia",
-    "data": "2026-12-13",
+    "data": "2026-12-15",
     "casa": "Senado",
     "norma": null
    },
@@ -73504,7 +73659,7 @@
    ],
    "situacao": {
     "descricao": "Aguardando Deliberação",
-    "data": "2026-12-11",
+    "data": "2026-12-16",
     "casa": "Câmara",
     "norma": null
    },
@@ -73531,10 +73686,10 @@
     "Tributos"
    ],
    "situacao": {
-    "descricao": "Aguardando Encaminhamento",
-    "data": "2026-12-11",
-    "casa": "Câmara",
-    "norma": null
+    "descricao": "Transformada em norma jurídica",
+    "data": "2026-12-16",
+    "casa": "Senado",
+    "norma": "Lei nº 15.588 de 15/12/2026"
    },
    "url_camara": "https://www.camara.leg.br/propostas-legislativas/2662639",
    "url_senado": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176914",
@@ -77938,6 +78093,64 @@
     }
    ]
   },
+  "PL 6275/2026": {
+   "chave": "PL 6275/2026",
+   "slug": "pl-6275-2026",
+   "sigla": "PL",
+   "numero": 6275,
+   "ano": 2026,
+   "tipo": "Projeto de Lei",
+   "ementa": "Reajusta a remuneração dos servidores integrantes do Plano de Carreiras e Cargos de Provimento Efetivo dos Servidores da Defensoria Pública da União (PCCDPU) e dos cargos em comissão e das funções de confiança da Defensoria Pública da União, de que trata a Lei nº 14.377, de 22 de junho de 2022, e cria cargos em comissão no quadro permanente de pessoal da Defensoria Pública da União.",
+   "apelido": null,
+   "autores": [
+    "Defensoria Pública da União"
+   ],
+   "data_apresentacao": "2026-12-15",
+   "casa_inicial": "Câmara",
+   "temas": [
+    "Administração Pública",
+    "Finanças Públicas e Orçamento"
+   ],
+   "situacao": {
+    "descricao": "Aguardando Envio ao Senado Federal",
+    "data": "2026-12-16",
+    "casa": "Câmara",
+    "norma": null
+   },
+   "url_camara": "https://www.camara.leg.br/propostas-legislativas/2665227",
+   "url_senado": null,
+   "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3216143",
+   "votacoes": []
+  },
+  "PL 6339/2026": {
+   "chave": "PL 6339/2026",
+   "slug": "pl-6339-2026",
+   "sigla": "PL",
+   "numero": 6339,
+   "ano": 2026,
+   "tipo": "Projeto de Lei",
+   "ementa": "Altera a Lei n. 15.349, de 17 de fevereiro de 2026, que dispõe sobre a modernização da Carreira Legislativa da Câmara dos Deputados.",
+   "apelido": null,
+   "autores": [
+    "Mesa Diretora da Câmara dos Deputados"
+   ],
+   "data_apresentacao": "2026-12-16",
+   "casa_inicial": "Câmara",
+   "temas": [
+    "Finanças Públicas e Orçamento",
+    "Administração Pública"
+   ],
+   "situacao": {
+    "descricao": "Aguardando Apreciação pelo Senado Federal",
+    "data": "2026-12-16",
+    "casa": "Câmara",
+    "norma": null
+   },
+   "url_camara": "https://www.camara.leg.br/propostas-legislativas/2666639",
+   "url_senado": null,
+   "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3218080",
+   "votacoes": []
+  },
   "PL 6461/2019": {
    "chave": "PL 6461/2019",
    "slug": "pl-6461-2019",
@@ -77980,8 +78193,8 @@
     "Trabalho e Emprego"
    ],
    "situacao": {
-    "descricao": "Encerramentos",
-    "data": "2026-12-15",
+    "descricao": "Aguardando Remessa à Sanção",
+    "data": "2026-12-16",
     "casa": "Câmara",
     "norma": null
    },
@@ -78618,7 +78831,7 @@
    ],
    "situacao": {
     "descricao": "Aguardando Deliberação",
-    "data": "2026-12-15",
+    "data": "2026-12-16",
     "casa": "Câmara",
     "norma": null
    },
@@ -78647,7 +78860,7 @@
    ],
    "situacao": {
     "descricao": "Incluída em ordem do dia",
-    "data": "2026-12-13",
+    "data": "2026-12-15",
     "casa": "Senado",
     "norma": null
    },
@@ -78757,8 +78970,8 @@
     "Cidades e Desenvolvimento Urbano"
    ],
    "situacao": {
-    "descricao": "Aguardando Deliberação",
-    "data": "2026-12-15",
+    "descricao": "Aguardando Encaminhamento",
+    "data": "2026-12-16",
     "casa": "Câmara",
     "norma": null
    },
@@ -78786,7 +78999,7 @@
    ],
    "situacao": {
     "descricao": "Aguardando Deliberação",
-    "data": "2026-12-15",
+    "data": "2026-12-16",
     "casa": "Câmara",
     "norma": null
    },
@@ -126449,8 +126662,8 @@
     "Agropecuária e Abastecimento"
    ],
    "situacao": {
-    "descricao": "Aguardando despacho",
-    "data": "2026-12-09",
+    "descricao": "Incluída em ordem do dia",
+    "data": "2026-12-15",
     "casa": "Senado",
     "norma": null
    },
@@ -126478,8 +126691,8 @@
     "Tributos"
    ],
    "situacao": {
-    "descricao": "Aguardando designação do relator",
-    "data": "2026-11-11",
+    "descricao": "Incluída em ordem do dia",
+    "data": "2026-12-16",
     "casa": "Senado",
     "norma": null
    },

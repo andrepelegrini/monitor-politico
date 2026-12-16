@@ -1,5 +1,5 @@
 {
-  "coletado_em": "2026-12-16T04:13:32+00:00",
+  "coletado_em": "2026-12-16T19:23:30+00:00",
   "fonte": "https://legis.senado.leg.br/dadosabertos",
   "resumo": {
     "sexo": {
@@ -549,7 +549,11 @@
       "bloco": "Bloco Parlamentar Aliança",
       "fim_mandato": "2027-01-31",
       "email": null,
-      "telefones": [],
+      "telefones": [
+        "3303-6187",
+        "3303-6188",
+        "3303-6183"
+      ],
       "uri_api": "https://legis.senado.leg.br/dadosabertos/senador/5900",
       "url_site": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/5900"
     },
