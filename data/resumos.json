@@ -2283,6 +2283,21 @@
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-11-23T21:03:20+00:00"
   },
+  "PL 5808/2026": {
+   "titulo": "Novos valores das funções de confiança do Tribunal de Contas da União",
+   "o_que_muda": "Atualiza os valores das funções de confiança (FC-1 a FC-8) da Secretaria do Tribunal de Contas da União, a partir de 1º de janeiro de 2027. O valor da FC-1 passa a R$ 2.176,19 e o da FC-8, a R$ 12.132,98. O quadro mantém 913 funções, sem criar novas. A lei vale desde a publicação, com efeitos financeiros em 2027.",
+   "quem_e_afetado": "Servidores do Tribunal de Contas da União que ocupam funções de confiança, que são cargos de chefia, coordenação e assessoramento. Os valores são pagos pelo orçamento do próprio Tribunal.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 9199,
+    "saida": 278
+   },
+   "fonte": "texto integral",
+   "entrada": "pdf",
+   "fonte_hash": "300d0c56344bc14f",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-17T15:49:33+00:00"
+  },
   "PL 5815/2025": {
    "titulo": "Acompanhamento médico e psicológico anual obrigatório para crianças",
    "o_que_muda": "Cria acompanhamento médico e psicológico anual, obrigatório e gratuito, para todas as crianças de até 12 anos, pago pelo poder público, para prevenir abuso, violência e negligência. Se os responsáveis não levarem a criança em até 60 dias, o Ministério Público e o conselho tutelar são avisados, e benefícios como o Bolsa Família podem ser suspensos. A matrícula escolar exigirá as avaliações. Deixar de comunicar violência contra criança vira crime, com detenção de 6 meses a 3 anos, e é criado um cadastro público de condenados por abuso infantil.",
@@ -3507,6 +3522,21 @@
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-12-10T00:07:02+00:00"
   },
+  "VET 12/2024": {
+   "titulo": "Veto à avaliação pelo TCU da depreciação acelerada de máquinas e equipamentos",
+   "o_que_muda": "O veto retira da Lei nº 14.871/2024 o artigo 5º, que mandava o Tribunal de Contas da União avaliar a política de depreciação acelerada 12 meses após 31/12/2025. O restante da lei, que permite abater mais rápido o valor de máquinas novas no cálculo de IRPJ e CSLL (até 50% ao ano, em dois anos), foi sancionado. As razões do veto citam prazo incompatível com a maturação dos resultados e a avaliação que cabe ao Poder Executivo.",
+   "quem_e_afetado": "O Tribunal de Contas da União, que deixa de ter essa avaliação prevista em lei, e o Ministério do Desenvolvimento, Indústria, Comércio e Serviços, gestor responsável pela avaliação do benefício.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 7875,
+    "saida": 328
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "542a383a7b5888cc",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-17T15:51:41+00:00"
+  },
   "VET 12/2026": {
    "titulo": "Veto a trechos da lei do plano de carreira dos servidores do Senado",
    "o_que_muda": "O Presidente da República vetou partes do projeto que muda o plano de carreira dos servidores do Senado. Foram vetados os reajustes de vencimentos previstos a partir de 1º/07/2027, 2028 e 2029, além da licença compensatória (1 dia de folga a cada 10 a 3 dias trabalhados) e as regras de cálculo da gratificação nas aposentadorias. Os vetos ainda dependem de análise do Congresso Nacional.",
@@ -3792,6 +3822,21 @@
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-12-11T02:37:09+00:00"
   },
+  "VET 31/2026": {
+   "titulo": "Veto a trecho da lei que cria departamento de direitos humanos no CNJ",
+   "o_que_muda": "O veto retira da lei um dispositivo que daria ao novo departamento do CNJ o papel de zelar pelo cumprimento, pelo poder público, de decisões internacionais de direitos humanos. Esse trecho permitiria pedir informações a órgãos e entidades e emitir orientações e notas técnicas. O restante da Lei nº 15.434, de 16 de junho de 2026, que cria o departamento (DDH) no Conselho Nacional de Justiça, foi sancionado. O veto ainda será apreciado pelo Congresso Nacional.",
+   "quem_e_afetado": "O Conselho Nacional de Justiça e o departamento criado por ele, além dos órgãos e entidades públicas que poderiam receber pedidos de informação e orientações sobre decisões internacionais de direitos humanos.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 5468,
+    "saida": 323
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "f3d8695818d66a40",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-17T15:51:44+00:00"
+  },
   "VET 32/2025": {
    "titulo": "Veto parcial ao Estatuto Digital da Criança e do Adolescente",
    "o_que_muda": "O Presidente vetou três trechos do projeto que protege crianças e adolescentes em ambientes digitais. Foram vetados: o papel da Anatel de encaminhar ordens de bloqueio de serviços (§ 7º do art. 35), o destino das multas ao Fundo Nacional para a Criança e o Adolescente (art. 36) e o prazo de 1 ano para a lei entrar em vigor (art. 41). O restante virou a Lei nº 15.211, de 17 de setembro de 2025. O Congresso Nacional ainda aprecia os vetos.",
@@ -3821,6 +3866,21 @@
    "fonte_hash": "1855247e0206a5fb",
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-12-11T02:37:20+00:00"
+  },
+  "VET 34/2026": {
+   "titulo": "Veto total ao projeto que criava o contrato de primeiro emprego para jovens",
+   "o_que_muda": "O Presidente da República vetou integralmente o projeto que criava o contrato de primeiro emprego na CLT, para pessoas de 18 a 29 anos sem vínculo formal anterior. O projeto previa contrato de 6 a 24 meses, FGTS de 2% a 6% e contribuição patronal à Previdência de 10%. O veto se baseia em inconstitucionalidade e contrariedade ao interesse público. O Congresso Nacional ainda aprecia o veto.",
+   "quem_e_afetado": "Jovens de 18 a 29 anos em busca do primeiro emprego formal e empresas que poderiam contratá-los pela nova modalidade, que deixa de valer com o veto, a menos que o Congresso o derrube.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 6676,
+    "saida": 299
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "b39b47c62a7a0240",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-17T15:51:48+00:00"
   },
   "VET 38/2025": {
    "titulo": "Veto parcial à lei sobre a profissão de condutor de ambulância",
@@ -4001,6 +4061,51 @@
    "fonte_hash": "79b021cdc15ffb29",
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-12-11T02:38:00+00:00"
+  },
+  "VET 51/2026": {
+   "titulo": "Veto ao envio de laudo médico de vítima de violência à autoridade",
+   "o_que_muda": "O veto retira da lei o artigo que obrigava a unidade de saúde a enviar à autoridade competente o laudo médico de vítima de violência ou estupro. O restante da lei, que cria o Protocolo Intersetorial de Atendimento, foi sancionado como Lei nº 15.516, de 22 de setembro de 2026. O veto ainda será apreciado pelo Congresso Nacional. A justificativa cita a falta de consentimento da vítima, o sigilo profissional e a proteção de dados pessoais.",
+   "quem_e_afetado": "Vítimas de violência, em especial de estupro, atendidas em unidades de saúde, e os profissionais de saúde que as atendem. Também afeta as autoridades que receberiam o laudo.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 7952,
+    "saida": 299
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "485c6ca1d47ed72e",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-17T15:51:54+00:00"
+  },
+  "VET 52/2026": {
+   "titulo": "Veto parcial à lei sobre furto e roubo de combustíveis",
+   "o_que_muda": "O veto retira da lei sobre furto e roubo de combustíveis o trecho que aumentava a pena do roubo quando resultasse lesão corporal grave ou morte. O restante da lei, que virou a Lei nº 15.517, de 22/09/2026, foi mantido, inclusive pena de 4 a 10 anos para furto de combustíveis. O veto será analisado pelo Congresso Nacional. A justificativa é que o trecho abrandaria a pena já prevista no Código Penal para roubo seguido de morte.",
+   "quem_e_afetado": "Pessoas acusadas de roubo de combustíveis e derivados que cause lesão corporal grave ou morte, que continuam sujeitas às regras já previstas no Código Penal para roubo com esses resultados.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 9115,
+    "saida": 305
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "d4b46c56b2e5cf39",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-17T15:52:00+00:00"
+  },
+  "VET 56/2026": {
+   "titulo": "Veto à contrapartida de faculdades de Medicina que usam o SUS em estágios",
+   "o_que_muda": "O veto retira da lei o art. 9º, que limitaria a 2% do faturamento líquido do curso as contrapartidas das faculdades de Medicina pelo uso do SUS em estágios. O trecho criaria o inciso VII no art. 2º da Lei 12.871/2013, com contrapartidas financeiras, assistenciais, estruturais ou outras, formalizadas em contrato. O restante da lei foi sancionado como Lei 15.527/2026, que institui o Enamed, exame nacional da formação médica. O veto ainda será apreciado pelo Congresso Nacional.",
+   "quem_e_afetado": "Instituições que ofertam cursos de Medicina e usam o SUS em estágios e aulas práticas, e gestores do SUS que negociam contrapartidas com elas.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 21606,
+    "saida": 319
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "03b0b215bf6df293",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-17T15:52:05+00:00"
   },
   "VET 7/2026": {
    "titulo": "Veto parcial à lei que regulamenta a profissão de acupuntura",

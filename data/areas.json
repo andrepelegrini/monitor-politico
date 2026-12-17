@@ -2711,6 +2711,14 @@
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-11-18T17:46:23+00:00"
   },
+  "PL 1381/2026": {
+   "assuntos": [
+    "Homenagens e datas"
+   ],
+   "fonte_hash": "c1d590d904aa6407",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-17T15:52:15+00:00"
+  },
   "PL 1384/2011": {
    "assuntos": [
     "Agricultura e pesca"
@@ -3220,6 +3228,23 @@
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-11-18T17:46:31+00:00"
   },
+  "PL 1893/2026": {
+   "assuntos": [
+    "Servidores e órgãos públicos",
+    "Trabalho e emprego"
+   ],
+   "fonte_hash": "0fbe9794c54d6241",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-17T15:52:15+00:00"
+  },
+  "PL 1922/2022": {
+   "assuntos": [
+    "Moradia e saneamento"
+   ],
+   "fonte_hash": "05367ef7d287c348",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-17T15:52:15+00:00"
+  },
   "PL 1924/2025": {
    "assuntos": [
     "Crianças e adolescentes",
@@ -3648,6 +3673,16 @@
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-11-18T17:46:40+00:00"
   },
+  "PL 2366/2026": {
+   "assuntos": [
+    "Crimes e penas",
+    "Internet e telecomunicações",
+    "Polícias e segurança pública"
+   ],
+   "fonte_hash": "5d516bd24861c559",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-17T15:52:15+00:00"
+  },
   "PL 2374/2023": {
    "assuntos": [
     "Escolas e educação básica",
@@ -3902,6 +3937,14 @@
    "fonte_hash": "267dbb89ce5278cf",
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-11-18T17:46:48+00:00"
+  },
+  "PL 2616/2024": {
+   "assuntos": [
+    "Crimes e penas"
+   ],
+   "fonte_hash": "1445e23a2af33c81",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-17T15:52:15+00:00"
   },
   "PL 2617/2023": {
    "assuntos": [
@@ -4330,6 +4373,14 @@
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-11-18T17:46:56+00:00"
   },
+  "PL 294/2015": {
+   "assuntos": [
+    "Previdência e aposentadoria"
+   ],
+   "fonte_hash": "a47d72ee3b850334",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-17T15:52:15+00:00"
+  },
   "PL 2942/2024": {
    "assuntos": [
     "Mulheres",
@@ -4454,6 +4505,15 @@
    "fonte_hash": "1ddc86981bc1819b",
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-11-18T17:46:56+00:00"
+  },
+  "PL 3024/2026": {
+   "assuntos": [
+    "Moradia e saneamento",
+    "Justiça e tribunais"
+   ],
+   "fonte_hash": "a1d67030d3e6d0eb",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-17T15:52:15+00:00"
   },
   "PL 3025/2023": {
    "assuntos": [
@@ -5009,6 +5069,15 @@
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-11-18T17:47:05+00:00"
   },
+  "PL 3485/2024": {
+   "assuntos": [
+    "Trabalho e emprego",
+    "Meio ambiente e clima"
+   ],
+   "fonte_hash": "df70ccb58c1fee0d",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-17T15:52:15+00:00"
+  },
   "PL 3507/2026": {
    "assuntos": [
     "Cultura",
@@ -5196,6 +5265,14 @@
    "fonte_hash": "56143ccb85b2bf54",
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-11-18T17:47:13+00:00"
+  },
+  "PL 3716/2026": {
+   "assuntos": [
+    "Energia e mineração"
+   ],
+   "fonte_hash": "06a8f73cf1407159",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-17T15:52:15+00:00"
   },
   "PL 373/2015": {
    "assuntos": [
@@ -6749,6 +6826,15 @@
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-11-18T17:47:46+00:00"
   },
+  "PL 5229/2025": {
+   "assuntos": [
+    "Consumidor",
+    "Medicamentos e vacinas"
+   ],
+   "fonte_hash": "66f7b8f918c32922",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-17T15:52:15+00:00"
+  },
   "PL 5230/2023": {
    "assuntos": [
     "Escolas e educação básica",
@@ -6803,6 +6889,15 @@
    "fonte_hash": "e251ff57f29b6c05",
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-11-18T17:47:46+00:00"
+  },
+  "PL 5294/2025": {
+   "assuntos": [
+    "Universidades e pesquisa",
+    "Empresas, crédito e dívidas"
+   ],
+   "fonte_hash": "fd887ad8fec1a31f",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-17T15:52:15+00:00"
   },
   "PL 533/2024": {
    "assuntos": [
@@ -7254,6 +7349,14 @@
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-11-18T17:47:55+00:00"
   },
+  "PL 5808/2026": {
+   "assuntos": [
+    "Servidores e órgãos públicos"
+   ],
+   "fonte_hash": "de7421463e86fb3f",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-17T15:52:15+00:00"
+  },
   "PL 5809/2025": {
    "assuntos": [
     "Meio ambiente e clima",
@@ -7442,6 +7545,24 @@
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-11-18T17:47:55+00:00"
   },
+  "PL 5987/2026": {
+   "assuntos": [
+    "Justiça e tribunais",
+    "Trabalho e emprego"
+   ],
+   "fonte_hash": "89a2d81751b7d5c7",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-17T15:52:15+00:00"
+  },
+  "PL 5989/2026": {
+   "assuntos": [
+    "Justiça e tribunais",
+    "Trabalho e emprego"
+   ],
+   "fonte_hash": "a51da4624bfac83b",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-17T15:52:15+00:00"
+  },
   "PL 5990/2026": {
    "assuntos": [
     "Servidores e órgãos públicos",
@@ -7548,6 +7669,15 @@
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-11-18T17:48:04+00:00"
   },
+  "PL 6124/2026": {
+   "assuntos": [
+    "Transporte e trânsito",
+    "Agricultura e pesca"
+   ],
+   "fonte_hash": "bb32623afd4c18ee",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-17T15:52:15+00:00"
+  },
   "PL 6132/2025": {
    "assuntos": [
     "Universidades e pesquisa",
@@ -7582,6 +7712,14 @@
    "fonte_hash": "1689338407157cd6",
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-11-18T17:48:04+00:00"
+  },
+  "PL 6147/2026": {
+   "assuntos": [
+    "Crimes e penas"
+   ],
+   "fonte_hash": "2cf1f78f162e513e",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-17T15:52:15+00:00"
   },
   "PL 6149/2023": {
    "assuntos": [
@@ -7707,6 +7845,24 @@
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-11-18T17:48:04+00:00"
   },
+  "PL 6275/2026": {
+   "assuntos": [
+    "Servidores e órgãos públicos",
+    "Justiça e tribunais"
+   ],
+   "fonte_hash": "ab19384cb844be4b",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-17T15:52:15+00:00"
+  },
+  "PL 6339/2026": {
+   "assuntos": [
+    "Servidores e órgãos públicos",
+    "Funcionamento do Congresso"
+   ],
+   "fonte_hash": "15b5410907019535",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-17T15:52:15+00:00"
+  },
   "PL 6359/2025": {
    "assuntos": [
     "Justiça e tribunais"
@@ -7773,6 +7929,15 @@
    "fonte_hash": "82aa67621e2dda07",
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-11-18T17:48:04+00:00"
+  },
+  "PL 657/2025": {
+   "assuntos": [
+    "Escolas e educação básica",
+    "Pessoas com deficiência"
+   ],
+   "fonte_hash": "92175ea9b0dc0832",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-17T15:52:15+00:00"
   },
   "PL 6579/2019": {
    "assuntos": [
@@ -8025,6 +8190,15 @@
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-11-18T17:48:13+00:00"
   },
+  "PL 7687/2017": {
+   "assuntos": [
+    "Trabalho e emprego",
+    "Crimes e penas"
+   ],
+   "fonte_hash": "d69d48ce6e2017aa",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-17T15:52:15+00:00"
+  },
   "PL 769/2024": {
    "assuntos": [
     "Servidores e órgãos públicos",
@@ -8138,6 +8312,14 @@
    "fonte_hash": "d38921c18ab334f0",
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-11-18T17:48:13+00:00"
+  },
+  "PL 8085/2014": {
+   "assuntos": [
+    "Transporte e trânsito"
+   ],
+   "fonte_hash": "655f12636c544c88",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-17T15:52:15+00:00"
   },
   "PL 81/2022": {
    "assuntos": [
@@ -8876,6 +9058,15 @@
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-11-18T17:48:32+00:00"
   },
+  "PLP 342/2026": {
+   "assuntos": [
+    "Reforma tributária",
+    "Agricultura e pesca"
+   ],
+   "fonte_hash": "8719ce6fc2c8581a",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-17T15:52:15+00:00"
+  },
   "PLP 41/2026": {
    "assuntos": [
     "Mulheres",
@@ -8885,6 +9076,15 @@
    "fonte_hash": "d5f7069472921ff2",
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-11-18T17:48:32+00:00"
+  },
+  "PLP 45/2026": {
+   "assuntos": [
+    "Reforma tributária",
+    "Impostos e contribuições"
+   ],
+   "fonte_hash": "b147aadafc4dc737",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-17T15:52:15+00:00"
   },
   "PLP 453/2017": {
    "assuntos": [
@@ -9300,6 +9500,14 @@
    "fonte_hash": "0980885744d47c90",
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-11-18T17:48:39+00:00"
+  },
+  "PRC 71/2025": {
+   "assuntos": [
+    "Funcionamento do Congresso"
+   ],
+   "fonte_hash": "20453aebc25f15ea",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-17T15:52:15+00:00"
   },
   "PRC 75/2025": {
    "assuntos": [
