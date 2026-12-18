@@ -2943,6 +2943,21 @@
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-11-12T17:36:21+00:00"
   },
+  "PLN 24/2026": {
+   "titulo": "Orçamento da União para 2027",
+   "o_que_muda": "Estima quanto a União deve arrecadar em 2027 e fixa quanto o governo federal pode gastar nesse ano. É a Lei Orçamentária Anual (LOA), proposta pela Presidência da República e analisada pelo Congresso Nacional.",
+   "quem_e_afetado": "A administração pública federal, que só pode gastar dentro do que a lei fixar, e, de forma geral, quem depende de serviços e políticas financiados pelo orçamento da União.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 944,
+    "saida": 190
+   },
+   "fonte": "ementa",
+   "entrada": "ementa",
+   "fonte_hash": "d65d9c8e92786ea2",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-18T16:11:31+00:00"
+  },
   "PLN 25/2026": {
    "titulo": "Crédito de R$ 290 milhões para a Eletronuclear aplicar na usina Angra III",
    "o_que_muda": "Abre crédito suplementar de R$ 290.058.339,00 no Orçamento de Investimento de 2026 em favor da Eletronuclear S.A. O dinheiro reforça a ação de implantação da Usina Termonuclear Angra III, no Rio de Janeiro. Os recursos vêm da geração própria da empresa, não de outras fontes. A lei entra em vigor na data de sua publicação.",
