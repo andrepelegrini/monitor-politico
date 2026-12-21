@@ -6890,6 +6890,15 @@
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-11-18T17:47:46+00:00"
   },
+  "PL 5283/2026": {
+   "assuntos": [
+    "Justiça e tribunais",
+    "Trabalho e emprego"
+   ],
+   "fonte_hash": "52969bfda7c93ac3",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-21T19:02:39+00:00"
+  },
   "PL 5294/2025": {
    "assuntos": [
     "Universidades e pesquisa",
