@@ -1,5 +1,5 @@
 {
-  "coletado_em": "2026-12-17T15:43:17+00:00",
+  "coletado_em": "2026-12-22T16:34:27+00:00",
   "fonte": "https://legis.senado.leg.br/dadosabertos",
   "resumo": {
     "sexo": {
@@ -259,6 +259,24 @@
       ],
       "uri_api": "https://legis.senado.leg.br/dadosabertos/senador/5973",
       "url_site": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/5973"
+    },
+    {
+      "id": 739,
+      "nome": "Ciro Nogueira",
+      "partido": "PP",
+      "uf": "PI",
+      "url_foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador739.jpg",
+      "condicao": "Titular",
+      "bloco": "Bloco Parlamentar Aliança",
+      "fim_mandato": "2027-01-31",
+      "email": "sen.cironogueira@senado.leg.br",
+      "telefones": [
+        "3303-6187",
+        "3303-6188",
+        "3303-6183"
+      ],
+      "uri_api": "https://legis.senado.leg.br/dadosabertos/senador/739",
+      "url_site": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/739"
     },
     {
       "id": 6337,
@@ -538,24 +556,6 @@
       ],
       "uri_api": "https://legis.senado.leg.br/dadosabertos/senador/5894",
       "url_site": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/5894"
-    },
-    {
-      "id": 5900,
-      "nome": "Gil Paraibano",
-      "partido": "PP",
-      "uf": "PI",
-      "url_foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5900.jpg",
-      "condicao": "2º Suplente",
-      "bloco": "Bloco Parlamentar Aliança",
-      "fim_mandato": "2027-01-31",
-      "email": null,
-      "telefones": [
-        "3303-6187",
-        "3303-6188",
-        "3303-6183"
-      ],
-      "uri_api": "https://legis.senado.leg.br/dadosabertos/senador/5900",
-      "url_site": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/5900"
     },
     {
       "id": 6008,

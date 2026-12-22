@@ -2673,6 +2673,21 @@
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-12-03T11:10:10+00:00"
   },
+  "PL 805/2024": {
+   "titulo": "Obsolescência programada e direito ao reparo de produtos no Código do Consumidor",
+   "o_que_muda": "Proíbe fabricantes de programar a redução da vida útil de produtos e cria o direito do consumidor ao reparo. Fabricantes e importadores devem dar acesso a ferramentas, peças, informações e manuais de reparo, com oferta de peças por no mínimo 5 anos (regulamento pode ampliar até 20). Fica vedado recusar conserto de produto reparado fora da rede autorizada, salvo dano insolúvel comprovado. Desrespeitar o direito ao reparo gera multa de R$ 10 mil a R$ 50 milhões. A lei valeria 180 dias após a publicação.",
+   "quem_e_afetado": "Fabricantes, produtores, construtores e importadores de produtos, que passam a ter novas obrigações. Consumidores e oficinas de reparo independentes também são afetados.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 3679,
+    "saida": 330
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "0a0081ff4cb72341",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-22T16:38:00+00:00"
+  },
   "PL 8085/2014": {
    "titulo": "Prática de direção em vias públicas na formação de condutores",
    "o_que_muda": "O projeto acrescenta ao Código de Trânsito um dispositivo que torna obrigatória a prática de direção em vias públicas durante a aprendizagem para dirigir. O Contran (Conselho Nacional de Trânsito) fixará a carga horária mínima dessa prática. O texto não informa o número de horas. A lei entraria em vigor na data de sua publicação.",
@@ -3308,6 +3323,21 @@
    "fonte_hash": "43e429ae7d4349fa",
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-11-18T17:56:49+00:00"
+  },
+  "PRC 63/2026": {
+   "titulo": "Mesa da Câmara passa a redigir o texto final dos projetos aprovados",
+   "o_que_muda": "A Mesa da Câmara passa a ser o único órgão responsável por redigir o \"vencido\" (texto que resulta da votação em primeiro turno) e a redação final das proposições. Hoje essa tarefa cabe, em regra, à Comissão de Constituição e Justiça, ou a comissão específica em certos casos. A Mesa terá cinco sessões para elaborar a redação final de projetos com emendas aprovadas. A mudança vale a partir de 1º de fevereiro de 2027.",
+   "quem_e_afetado": "Afetam-se a Mesa da Câmara, a Comissão de Constituição e Justiça e as comissões especiais, além das proposições que aguardam redação na data de início da vigência, que seguirão para a Mesa.",
+   "uso": {
+    "modelo": "claude-sonnet-5-5",
+    "entrada": 4914,
+    "saida": 303
+   },
+   "fonte": "texto integral",
+   "entrada": "texto",
+   "fonte_hash": "a1c63032750e5aa0",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-22T16:38:03+00:00"
   },
   "PRC 71/2025": {
    "titulo": "Criação da Bancada Cristã na Câmara dos Deputados",

@@ -1,5 +1,5 @@
 {
-  "coletado_em": "2026-12-17T15:43:16+00:00",
+  "coletado_em": "2026-12-22T16:34:25+00:00",
   "fonte": "https://dadosabertos.camara.leg.br/api/v2",
   "resumo": {
     "sexo": {
@@ -621,9 +621,9 @@
       "condicao_eleitoral": "Titular",
       "gabinete": {
         "predio": "4",
-        "sala": "658",
-        "andar": "6",
-        "telefone": "3215-5658",
+        "sala": "943",
+        "andar": "9",
+        "telefone": "3215-5943",
         "email": "dep.anapaulaleao@camara.leg.br"
       },
       "uri_api": "https://dadosabertos.camara.leg.br/api/v2/deputados/107970",
@@ -2169,9 +2169,9 @@
       "condicao_eleitoral": "Titular",
       "gabinete": {
         "predio": "4",
-        "sala": "924",
+        "sala": "919",
         "andar": "9",
-        "telefone": "3215-5924",
+        "telefone": "3215-5919",
         "email": "dep.danieltrzeciak@camara.leg.br"
       },
       "uri_api": "https://dadosabertos.camara.leg.br/api/v2/deputados/204409",
@@ -2619,9 +2619,9 @@
       "condicao_eleitoral": "Titular",
       "gabinete": {
         "predio": "4",
-        "sala": "723",
+        "sala": "742",
         "andar": "7",
-        "telefone": "3215-5723",
+        "telefone": "3215-5742",
         "email": "dep.dilvandafaro@camara.leg.br"
       },
       "uri_api": "https://dadosabertos.camara.leg.br/api/v2/deputados/220671",
@@ -2702,7 +2702,7 @@
     {
       "id": 220573,
       "nome": "Dorinaldo Malafaia",
-      "partido": "PDT",
+      "partido": "PT",
       "uf": "AP",
       "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/220573.jpg",
       "situacao": "Exercício",
@@ -3771,9 +3771,9 @@
       "condicao_eleitoral": "Titular",
       "gabinete": {
         "predio": "4",
-        "sala": "919",
+        "sala": "924",
         "andar": "9",
-        "telefone": "3215-5919",
+        "telefone": "3215-5924",
         "email": "dep.generalpazuello@camara.leg.br"
       },
       "uri_api": "https://dadosabertos.camara.leg.br/api/v2/deputados/220611",
@@ -5265,9 +5265,9 @@
       "condicao_eleitoral": "Titular",
       "gabinete": {
         "predio": "4",
-        "sala": "742",
+        "sala": "723",
         "andar": "7",
-        "telefone": "3215-5742",
+        "telefone": "3215-5723",
         "email": "dep.ledaborges@camara.leg.br"
       },
       "uri_api": "https://dadosabertos.camara.leg.br/api/v2/deputados/220566",
@@ -6086,7 +6086,7 @@
     {
       "id": 220604,
       "nome": "Marcos Tavares",
-      "partido": "PDT",
+      "partido": "PODE",
       "uf": "RJ",
       "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/220604.jpg",
       "situacao": "Exercício",
@@ -6705,9 +6705,9 @@
       "condicao_eleitoral": "Titular",
       "gabinete": {
         "predio": "4",
-        "sala": "943",
-        "andar": "9",
-        "telefone": "3215-5943",
+        "sala": "658",
+        "andar": "6",
+        "telefone": "3215-5658",
         "email": "dep.nelyaquino@camara.leg.br"
       },
       "uri_api": "https://dadosabertos.camara.leg.br/api/v2/deputados/220622",
@@ -6716,7 +6716,7 @@
     {
       "id": 220703,
       "nome": "Neto Carletto",
-      "partido": "AVANTE",
+      "partido": "PODE",
       "uf": "BA",
       "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/220703.jpg",
       "situacao": "Exercício",

@@ -6790,6 +6790,15 @@
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-11-18T17:47:46+00:00"
   },
+  "PL 5086/2026": {
+   "assuntos": [
+    "Empresas, crédito e dívidas",
+    "Consumidor"
+   ],
+   "fonte_hash": "17c9b798335a2b30",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-22T16:38:09+00:00"
+  },
   "PL 509/2020": {
    "assuntos": [
     "Cultura",
@@ -7650,6 +7659,15 @@
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-11-18T17:48:04+00:00"
   },
+  "PL 6059/2026": {
+   "assuntos": [
+    "Esporte",
+    "Consumidor"
+   ],
+   "fonte_hash": "0a6091632123ae18",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-22T16:38:09+00:00"
+  },
   "PL 6064/2023": {
    "assuntos": [
     "Pessoas com deficiência",
@@ -8322,6 +8340,14 @@
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-11-18T17:48:13+00:00"
   },
+  "PL 805/2024": {
+   "assuntos": [
+    "Consumidor"
+   ],
+   "fonte_hash": "00468681d7763c69",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-22T16:38:09+00:00"
+  },
   "PL 8085/2014": {
    "assuntos": [
     "Transporte e trânsito"
@@ -8347,6 +8373,15 @@
    "fonte_hash": "506f7679220dadb7",
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-11-18T17:48:13+00:00"
+  },
+  "PL 8132/2014": {
+   "assuntos": [
+    "Justiça e tribunais",
+    "Servidores e órgãos públicos"
+   ],
+   "fonte_hash": "1022ed676e4c5043",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-22T16:38:09+00:00"
   },
   "PL 8184/2017": {
    "assuntos": [
@@ -8963,6 +8998,15 @@
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-11-18T17:48:32+00:00"
   },
+  "PLP 226/2025": {
+   "assuntos": [
+    "Emendas parlamentares",
+    "Orçamento e regras fiscais"
+   ],
+   "fonte_hash": "5107d08d139df533",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-22T16:38:09+00:00"
+  },
   "PLP 230/2025": {
    "assuntos": [
     "Orçamento e regras fiscais",
@@ -9501,6 +9545,14 @@
    "fonte_hash": "3fe08839e95162e5",
    "modelo": "claude-sonnet-5-5",
    "gerado_em": "2026-11-18T17:48:39+00:00"
+  },
+  "PRC 63/2026": {
+   "assuntos": [
+    "Funcionamento do Congresso"
+   ],
+   "fonte_hash": "5c53f15f2971537a",
+   "modelo": "claude-sonnet-5-5",
+   "gerado_em": "2026-12-22T16:38:09+00:00"
   },
   "PRC 70/2025": {
    "assuntos": [
