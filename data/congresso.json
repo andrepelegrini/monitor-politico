@@ -1,8 +1,8 @@
 {
- "coletado_em": "2026-12-22T16:37:46+00:00",
+ "coletado_em": "2026-12-23T16:29:21+00:00",
  "periodo": {
-  "votacoes_desde": "2026-11-22",
-  "pauta_ate": "2026-12-28"
+  "votacoes_desde": "2026-11-23",
+  "pauta_ate": "2026-12-29"
  },
  "pauta": [],
  "proposicoes": {
@@ -3686,13 +3686,13 @@
     "Relações Internacionais e Comércio Exterior"
    ],
    "situacao": {
-    "descricao": "Aguardando Autógrafos na Mesa",
-    "data": "2026-12-14",
+    "descricao": "Aguardando Apreciação pelo Senado Federal",
+    "data": "2026-12-22",
     "casa": "Câmara",
     "norma": null
    },
    "url_camara": "https://www.camara.leg.br/propostas-legislativas/2589379",
-   "url_senado": null,
+   "url_senado": "https://www25.senado.leg.br/web/atividade/materias/-/materia/177250",
    "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3054706",
    "votacoes": [
     {
@@ -3740,13 +3740,13 @@
     "Relações Internacionais e Comércio Exterior"
    ],
    "situacao": {
-    "descricao": "Aguardando Autógrafos na Mesa",
-    "data": "2026-12-14",
+    "descricao": "Aguardando Apreciação pelo Senado Federal",
+    "data": "2026-12-22",
     "casa": "Câmara",
     "norma": null
    },
    "url_camara": "https://www.camara.leg.br/propostas-legislativas/2612008",
-   "url_senado": null,
+   "url_senado": "https://www25.senado.leg.br/web/atividade/materias/-/materia/177249",
    "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3104914",
    "votacoes": [
     {
@@ -3851,13 +3851,13 @@
     "Relações Internacionais e Comércio Exterior"
    ],
    "situacao": {
-    "descricao": "Aguardando Autógrafos na Mesa",
-    "data": "2026-12-14",
+    "descricao": "Aguardando Apreciação pelo Senado Federal",
+    "data": "2026-12-22",
     "casa": "Câmara",
     "norma": null
    },
    "url_camara": "https://www.camara.leg.br/propostas-legislativas/2615671",
-   "url_senado": null,
+   "url_senado": "https://www25.senado.leg.br/web/atividade/materias/-/materia/177251",
    "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3112576",
    "votacoes": [
     {
@@ -53340,9 +53340,9 @@
     "Trabalho e Emprego"
    ],
    "situacao": {
-    "descricao": "Aprovada",
-    "data": "2026-12-21",
-    "casa": "Senado",
+    "descricao": "Aguardando Autógrafos na Mesa",
+    "data": "2026-12-22",
+    "casa": "Câmara",
     "norma": null
    },
    "url_camara": "https://www.camara.leg.br/propostas-legislativas/2617268",
@@ -59898,13 +59898,13 @@
     "Direitos Humanos e Minorias"
    ],
    "situacao": {
-    "descricao": "Aguardando Autógrafos na Mesa",
-    "data": "2026-12-15",
+    "descricao": "Aguardando Apreciação pelo Senado Federal",
+    "data": "2026-12-22",
     "casa": "Câmara",
     "norma": null
    },
    "url_camara": "https://www.camara.leg.br/propostas-legislativas/2626137",
-   "url_senado": null,
+   "url_senado": "https://www25.senado.leg.br/web/atividade/materias/-/materia/177248",
    "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3132976",
    "votacoes": [
     {
@@ -67705,8 +67705,8 @@
     "Trabalho e Emprego"
    ],
    "situacao": {
-    "descricao": "Aprovada",
-    "data": "2026-12-21",
+    "descricao": "Remetida à sanção",
+    "data": "2026-12-23",
     "casa": "Senado",
     "norma": null
    },
@@ -78737,13 +78737,13 @@
     "Direito Penal e Processual Penal"
    ],
    "situacao": {
-    "descricao": "Aguardando Autógrafos na Mesa",
-    "data": "2026-12-09",
+    "descricao": "Aguardando Apreciação pelo Senado Federal",
+    "data": "2026-12-22",
     "casa": "Câmara",
     "norma": null
    },
    "url_camara": "https://www.camara.leg.br/propostas-legislativas/2476909",
-   "url_senado": null,
+   "url_senado": "https://www25.senado.leg.br/web/atividade/materias/-/materia/177244",
    "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2836245",
    "votacoes": [
     {
@@ -83078,13 +83078,13 @@
     "Defesa e Segurança"
    ],
    "situacao": {
-    "descricao": "Aguardando Autógrafos na Mesa",
-    "data": "2026-12-16",
+    "descricao": "Aguardando Apreciação pelo Senado Federal",
+    "data": "2026-12-22",
     "casa": "Câmara",
     "norma": null
    },
    "url_camara": "https://www.camara.leg.br/propostas-legislativas/2662557",
-   "url_senado": null,
+   "url_senado": "https://www25.senado.leg.br/web/atividade/materias/-/materia/177252",
    "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3211125",
    "votacoes": [
     {
@@ -83132,7 +83132,7 @@
    ],
    "situacao": {
     "descricao": "Transformado em Norma Jurídica",
-    "data": "2026-12-17",
+    "data": "2026-12-22",
     "casa": "Câmara",
     "norma": "Lei nº 15.588 de 15/12/2026"
    },
@@ -96501,7 +96501,7 @@
    ],
    "situacao": {
     "descricao": "Aguardando Apreciação pelo Senado Federal",
-    "data": "2026-12-21",
+    "data": "2026-12-22",
     "casa": "Câmara",
     "norma": null
    },
@@ -150441,8 +150441,8 @@
     "Processo Legislativo e Atuação Parlamentar"
    ],
    "situacao": {
-    "descricao": "Aguardando Encaminhamento",
-    "data": "2026-12-21",
+    "descricao": "Encaminhada à Publicação",
+    "data": "2026-12-22",
     "casa": "Câmara",
     "norma": null
    },
