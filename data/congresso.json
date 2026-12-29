@@ -1,8 +1,8 @@
 {
- "coletado_em": "2026-12-28T19:58:40+00:00",
+ "coletado_em": "2026-12-29T17:05:32+00:00",
  "periodo": {
-  "votacoes_desde": "2026-11-28",
-  "pauta_ate": "2027-01-03"
+  "votacoes_desde": "2026-11-29",
+  "pauta_ate": "2027-01-04"
  },
  "pauta": [],
  "proposicoes": {
@@ -3879,12 +3879,8 @@
         4
        ],
        [
-        "Não Compareceu",
-        2
-       ],
-       [
         "Atividade parlamentar",
-        2
+        3
        ],
        [
         "Licença Particular",
@@ -3892,6 +3888,10 @@
        ],
        [
         "Presidente (art. 51 RISF)",
+        1
+       ],
+       [
+        "Não Compareceu",
         1
        ]
       ]
@@ -4309,7 +4309,7 @@
        "nome": "Professora Dorinha Seabra",
        "partido": "UNIÃO",
        "uf": "TO",
-       "voto": "Não Compareceu"
+       "voto": "Atividade parlamentar"
       },
       {
        "id": 5012,
@@ -4489,12 +4489,8 @@
         3
        ],
        [
-        "Não Compareceu",
-        2
-       ],
-       [
         "Atividade parlamentar",
-        2
+        3
        ],
        [
         "Licença Particular",
@@ -4502,6 +4498,10 @@
        ],
        [
         "Presidente (art. 51 RISF)",
+        1
+       ],
+       [
+        "Não Compareceu",
         1
        ]
       ]
@@ -4919,7 +4919,7 @@
        "nome": "Professora Dorinha Seabra",
        "partido": "UNIÃO",
        "uf": "TO",
-       "voto": "Não Compareceu"
+       "voto": "Atividade parlamentar"
       },
       {
        "id": 5012,
@@ -56886,10 +56886,10 @@
     "Homenagens e Datas Comemorativas"
    ],
    "situacao": {
-    "descricao": "Aguardando Sanção",
-    "data": "2026-12-18",
-    "casa": "Câmara",
-    "norma": null
+    "descricao": "Transformada em norma jurídica",
+    "data": "2026-12-29",
+    "casa": "Senado",
+    "norma": "Lei nº 15.606 de 28/12/2026"
    },
    "url_camara": "https://www.camara.leg.br/propostas-legislativas/2629121",
    "url_senado": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174351",
@@ -56964,8 +56964,8 @@
     "Direito e Defesa do Consumidor"
    ],
    "situacao": {
-    "descricao": "Aguardando Autógrafos na Mesa",
-    "data": "2026-12-16",
+    "descricao": "Aguardando Sanção",
+    "data": "2026-12-29",
     "casa": "Câmara",
     "norma": null
    },
@@ -61054,10 +61054,10 @@
     "Homenagens e Datas Comemorativas"
    ],
    "situacao": {
-    "descricao": "Remetida à sanção",
-    "data": "2026-12-18",
+    "descricao": "Transformada em norma jurídica",
+    "data": "2026-12-29",
     "casa": "Senado",
-    "norma": null
+    "norma": "Lei nº 15.607 de 28/12/2026"
    },
    "url_camara": "https://www.camara.leg.br/propostas-legislativas/2368275",
    "url_senado": "https://www25.senado.leg.br/web/atividade/materias/-/materia/171326",
@@ -67816,10 +67816,10 @@
     "Saúde"
    ],
    "situacao": {
-    "descricao": "Aguardando Sanção",
-    "data": "2026-12-15",
-    "casa": "Câmara",
-    "norma": null
+    "descricao": "Transformada em norma jurídica com veto parcial",
+    "data": "2026-12-29",
+    "casa": "Senado",
+    "norma": "Lei nº 15.615 de 28/12/2026"
    },
    "url_camara": "https://www.camara.leg.br/propostas-legislativas/2215994",
    "url_senado": "https://www25.senado.leg.br/web/atividade/materias/-/materia/159375",
@@ -76058,10 +76058,10 @@
     "Direitos Humanos e Minorias"
    ],
    "situacao": {
-    "descricao": "Aguardando Apreciação pelo Senado Federal",
-    "data": "2026-12-15",
-    "casa": "Câmara",
-    "norma": null
+    "descricao": "Transformada em norma jurídica",
+    "data": "2026-12-29",
+    "casa": "Senado",
+    "norma": "Lei nº 15.611 de 28/12/2026"
    },
    "url_camara": "https://www.camara.leg.br/propostas-legislativas/2655695",
    "url_senado": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176199",
@@ -80976,7 +80976,7 @@
         8
        ],
        [
-        "Não Compareceu",
+        "Atividade parlamentar",
         2
        ],
        [
@@ -80988,7 +80988,7 @@
         1
        ],
        [
-        "Atividade parlamentar",
+        "Não Compareceu",
         1
        ]
       ]
@@ -81406,7 +81406,7 @@
        "nome": "Professora Dorinha Seabra",
        "partido": "UNIÃO",
        "uf": "TO",
-       "voto": "Não Compareceu"
+       "voto": "Atividade parlamentar"
       },
       {
        "id": 5012,
@@ -86997,8 +86997,8 @@
     "Indústria, Comércio e Serviços"
    ],
    "situacao": {
-    "descricao": "Aguardando Remessa à Sanção",
-    "data": "2026-12-21",
+    "descricao": "Aguardando Sanção",
+    "data": "2026-12-29",
     "casa": "Câmara",
     "norma": null
    },
