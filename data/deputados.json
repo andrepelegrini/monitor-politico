@@ -1,17 +1,17 @@
 {
-  "coletado_em": "2026-12-29T17:02:35+00:00",
+  "coletado_em": "2026-12-30T18:21:43+00:00",
   "fonte": "https://dadosabertos.camara.leg.br/api/v2",
   "resumo": {
     "sexo": {
-      "mulheres": 89,
-      "homens": 424,
+      "mulheres": 90,
+      "homens": 423,
       "mulheres_por_partido": {
         "PL": 18,
         "PT": 16,
         "PSOL": 9,
         "REPUBLICANOS": 8,
         "PP": 7,
-        "MDB": 5,
+        "MDB": 6,
         "PCdoB": 5,
         "PSD": 5,
         "UNIÃO": 5,
@@ -4266,24 +4266,6 @@
       "url_site": "https://www.camara.leg.br/deputados/204539"
     },
     {
-      "id": 178884,
-      "nome": "Hildo Rocha",
-      "partido": "MDB",
-      "uf": "MA",
-      "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/178884.jpg",
-      "situacao": "Exercício",
-      "condicao_eleitoral": "Suplente",
-      "gabinete": {
-        "predio": "4",
-        "sala": "734",
-        "andar": "7",
-        "telefone": "3215-5734",
-        "email": "dep.hildorocha@camara.leg.br"
-      },
-      "uri_api": "https://dadosabertos.camara.leg.br/api/v2/deputados/178884",
-      "url_site": "https://www.camara.leg.br/deputados/178884"
-    },
-    {
       "id": 141450,
       "nome": "Hugo Leal",
       "partido": "PSD",
@@ -8188,6 +8170,24 @@
       },
       "uri_api": "https://dadosabertos.camara.leg.br/api/v2/deputados/220620",
       "url_site": "https://www.camara.leg.br/deputados/220620"
+    },
+    {
+      "id": 73806,
+      "nome": "Roseana Sarney",
+      "partido": "MDB",
+      "uf": "MA",
+      "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/73806.jpg",
+      "situacao": "Exercício",
+      "condicao_eleitoral": "Titular",
+      "gabinete": {
+        "predio": null,
+        "sala": null,
+        "andar": null,
+        "telefone": null,
+        "email": "dep.roseanasarney@camara.leg.br"
+      },
+      "uri_api": "https://dadosabertos.camara.leg.br/api/v2/deputados/73806",
+      "url_site": "https://www.camara.leg.br/deputados/73806"
     },
     {
       "id": 74371,

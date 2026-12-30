@@ -1027,6 +1027,25 @@
    "saiu_em": "2024-04-04"
   },
   {
+   "id": 178884,
+   "nome": "Hildo Rocha",
+   "partido": "MDB",
+   "uf": "MA",
+   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/178884.jpg",
+   "situacao": "Exercício",
+   "condicao_eleitoral": "Suplente",
+   "gabinete": {
+    "predio": "4",
+    "sala": "734",
+    "andar": "7",
+    "telefone": "3215-5734",
+    "email": "dep.hildorocha@camara.leg.br"
+   },
+   "uri_api": "https://dadosabertos.camara.leg.br/api/v2/deputados/178884",
+   "url_site": "https://www.camara.leg.br/deputados/178884",
+   "saiu_em": "2026-12-30"
+  },
+  {
    "id": 100689,
    "nome": "Hildo do Candango",
    "partido": "REPUBLICANOS",
@@ -2260,25 +2279,6 @@
    "uri_api": "https://dadosabertos.camara.leg.br/api/v2/deputados/163321",
    "url_site": "https://www.camara.leg.br/deputados/163321",
    "saiu_em": "2026-02-05"
-  },
-  {
-   "id": 73806,
-   "nome": "Roseana Sarney",
-   "partido": "MDB",
-   "uf": "MA",
-   "url_foto": "https://www.camara.leg.br/internet/deputado/bandep/73806.jpg",
-   "situacao": "Licença",
-   "condicao_eleitoral": "Titular",
-   "gabinete": {
-    "predio": null,
-    "sala": null,
-    "andar": null,
-    "telefone": null,
-    "email": null
-   },
-   "uri_api": "https://dadosabertos.camara.leg.br/api/v2/deputados/73806",
-   "url_site": "https://www.camara.leg.br/deputados/73806",
-   "saiu_em": "2026-08-31"
   },
   {
    "id": 233598,
