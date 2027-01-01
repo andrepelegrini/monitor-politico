@@ -1,5 +1,5 @@
 {
-  "coletado_em": "2026-12-31T17:03:40+00:00",
+  "coletado_em": "2027-01-01T17:13:27+00:00",
   "fonte": "https://legis.senado.leg.br/dadosabertos",
   "resumo": {
     "sexo": {
@@ -376,6 +376,20 @@
       ],
       "uri_api": "https://legis.senado.leg.br/dadosabertos/senador/5793",
       "url_site": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/5793"
+    },
+    {
+      "id": 6021,
+      "nome": "Dr. Samuel Araújo",
+      "partido": "PSD",
+      "uf": "RO",
+      "url_foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador6021.jpg",
+      "condicao": "1º Suplente",
+      "bloco": "Bloco Parlamentar da Resistência Democrática",
+      "fim_mandato": "2027-01-31",
+      "email": "sen.drsamuelaraujo@senado.leg.br",
+      "telefones": [],
+      "uri_api": "https://legis.senado.leg.br/dadosabertos/senador/6021",
+      "url_site": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/6021"
     },
     {
       "id": 5906,
@@ -910,22 +924,6 @@
       ],
       "uri_api": "https://legis.senado.leg.br/dadosabertos/senador/285",
       "url_site": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/285"
-    },
-    {
-      "id": 5422,
-      "nome": "Marcos Rogério",
-      "partido": "PL",
-      "uf": "RO",
-      "url_foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5422.jpg",
-      "condicao": "Titular",
-      "bloco": "Bloco Parlamentar Vanguarda",
-      "fim_mandato": "2027-01-31",
-      "email": "sen.marcosrogerio@senado.leg.br",
-      "telefones": [
-        "3303-6148"
-      ],
-      "uri_api": "https://legis.senado.leg.br/dadosabertos/senador/5422",
-      "url_site": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/5422"
     },
     {
       "id": 5942,

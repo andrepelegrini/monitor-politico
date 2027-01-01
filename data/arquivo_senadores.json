@@ -91,21 +91,6 @@
    "saiu_em": null
   },
   {
-   "id": 6021,
-   "nome": "Dr. Samuel Araújo",
-   "partido": "PSD",
-   "uf": "",
-   "url_foto": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador6021.jpg",
-   "condicao": null,
-   "bloco": null,
-   "fim_mandato": null,
-   "email": null,
-   "telefones": [],
-   "uri_api": "https://legis.senado.leg.br/dadosabertos/senador/6021",
-   "url_site": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/6021",
-   "saiu_em": null
-  },
-  {
    "id": 6345,
    "nome": "Fernando Farias",
    "partido": "MDB",
@@ -258,6 +243,23 @@
    "uri_api": "https://legis.senado.leg.br/dadosabertos/senador/6359",
    "url_site": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/6359",
    "saiu_em": null
+  },
+  {
+   "id": 5422,
+   "nome": "Marcos Rogério",
+   "partido": "PL",
+   "uf": "RO",
+   "url_foto": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5422.jpg",
+   "condicao": "Titular",
+   "bloco": "Bloco Parlamentar Vanguarda",
+   "fim_mandato": "2027-01-31",
+   "email": "sen.marcosrogerio@senado.leg.br",
+   "telefones": [
+    "3303-6148"
+   ],
+   "uri_api": "https://legis.senado.leg.br/dadosabertos/senador/5422",
+   "url_site": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/5422",
+   "saiu_em": "2027-01-01"
   },
   {
    "id": 6304,
